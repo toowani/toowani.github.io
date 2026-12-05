@@ -1,101 +1,35 @@
 {
- "generatedAt": "2026-12-05T07:50:02.053Z",
- "today": "2026-12-05",
+ "generatedAt": "2026-12-05T20:31:39.208Z",
+ "today": "2026-12-06",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 51,
-   "fetchedAt": "2026-12-05T07:50:01.847Z"
+   "fetchedAt": "2026-12-05T20:31:39.056Z"
   },
   "hola": {
    "ok": true,
-   "count": 30,
-   "fetchedAt": "2026-12-05T07:50:01.847Z"
+   "count": 29,
+   "fetchedAt": "2026-12-05T20:31:39.056Z"
   },
   "wevity": {
    "ok": true,
    "count": 32,
-   "fetchedAt": "2026-12-05T07:50:01.847Z"
+   "fetchedAt": "2026-12-05T20:31:39.056Z"
   },
   "devevent": {
    "ok": true,
-   "count": 22,
-   "fetchedAt": "2026-12-05T07:50:01.847Z"
+   "count": 20,
+   "fetchedAt": "2026-12-05T20:31:39.056Z"
   },
   "kstartup": {
    "ok": true,
    "count": 3,
-   "fetchedAt": "2026-12-05T07:50:01.847Z"
+   "fetchedAt": "2026-12-05T20:31:39.056Z"
   }
  },
- "count": 89,
+ "count": 87,
  "items": [
-  {
-   "id": "hola:6b0263096de791e55740961b",
-   "source": "hola",
-   "title": "[총상금 12,000 USDT] HSK Chain Horizon Hackathon · Seoul (AI 에이전트 × DeFi)",
-   "host": "해시키 체인 (HashKey Chain)",
-   "url": "https://holaworld.io/hola-it/6b0263096de791e55740961b",
-   "officialUrl": "https://dorahacks.io/hackathon/hskchainseoul/detail",
-   "applyStart": "2026-11-20",
-   "applyEnd": "2026-12-03",
-   "eventStart": "2026-11-20",
-   "eventEnd": "2026-12-05",
-   "postedAt": "2026-11-22",
-   "prize": null,
-   "place": "오프라인 · 온라인(DoraHacks) + 데모데이: 스페이스쉐어 강남센터 주피터홀",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b0263096de791e55740961b"
-    },
-    {
-     "source": "devevent",
-     "url": "https://dorahacks.io/hackathon/hskchainseoul/detail"
-    }
-   ],
-   "firstSeen": "2026-11-23",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "devevent:https://edu.bccard.ai/contest",
-   "source": "devevent",
-   "title": "eat.pl 잇플 수익화 챌린지 (K-SKILL × EAT.PL)",
-   "host": "BC카드",
-   "url": "https://edu.bccard.ai/contest",
-   "officialUrl": "https://edu.bccard.ai/contest",
-   "applyStart": "2026-11-09",
-   "applyEnd": "2026-12-03",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "대회, AI",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://edu.bccard.ai/contest"
-    }
-   ],
-   "firstSeen": "2026-11-10",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "hola:6aff143f41142deba6279339",
    "source": "hola",
@@ -226,34 +160,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:367661",
-   "source": "linkareer",
-   "title": "YAPP × 구름 2026 얍커톤",
-   "host": "YAPP",
-   "url": "https://linkareer.com/activity/367661",
-   "officialUrl": "https://www.yapp.co.kr/hackathon",
-   "applyStart": "2026-11-28",
-   "applyEnd": "2026-12-05",
-   "postedAt": "2026-11-29",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 창업",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367661"
-    }
-   ],
-   "firstSeen": "2026-11-30",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:368061",
@@ -2157,6 +2063,34 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:365596",
+   "source": "linkareer",
+   "title": "[그린대로] AI 서비스 오픈 기념 이벤트",
+   "host": "크리스피드",
+   "url": "https://linkareer.com/activity/365596",
+   "officialUrl": "https://www.greendaero.go.kr/svc/rfph/guide/front/news/noticeDetail.do?seq=198490",
+   "applyStart": "2026-11-19",
+   "applyEnd": "2026-12-22",
+   "postedAt": "2026-11-19",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "기타",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/365596"
+    }
+   ],
+   "firstSeen": "2026-12-06",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112295",
