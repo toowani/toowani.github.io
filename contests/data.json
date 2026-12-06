@@ -1,101 +1,35 @@
 {
- "generatedAt": "2026-12-06T07:37:27.585Z",
- "today": "2026-12-06",
+ "generatedAt": "2026-12-06T20:33:34.542Z",
+ "today": "2026-12-07",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 51,
-   "fetchedAt": "2026-12-06T07:37:27.401Z"
+   "count": 48,
+   "fetchedAt": "2026-12-06T20:33:34.360Z"
   },
   "hola": {
    "ok": true,
-   "count": 29,
-   "fetchedAt": "2026-12-06T07:37:27.401Z"
+   "count": 26,
+   "fetchedAt": "2026-12-06T20:33:34.360Z"
   },
   "wevity": {
    "ok": true,
-   "count": 32,
-   "fetchedAt": "2026-12-06T07:37:27.401Z"
+   "count": 30,
+   "fetchedAt": "2026-12-06T20:33:34.360Z"
   },
   "devevent": {
    "ok": true,
-   "count": 20,
-   "fetchedAt": "2026-12-06T07:37:27.401Z"
+   "count": 19,
+   "fetchedAt": "2026-12-06T20:33:34.360Z"
   },
   "kstartup": {
    "ok": true,
    "count": 3,
-   "fetchedAt": "2026-12-06T07:37:27.401Z"
+   "fetchedAt": "2026-12-06T20:33:34.360Z"
   }
  },
- "count": 87,
+ "count": 84,
  "items": [
-  {
-   "id": "hola:6aff143f41142deba6279339",
-   "source": "hola",
-   "title": "2027 MOBIS Robotics Challenge",
-   "host": "현대모비스",
-   "url": "https://holaworld.io/hola-it/6aff143f41142deba6279339",
-   "officialUrl": "https://mobis-robotics-challenge.com/",
-   "applyStart": "2026-11-09",
-   "applyEnd": "2026-12-04",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-20",
-   "prize": null,
-   "place": "오프라인 · ",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6aff143f41142deba6279339"
-    },
-    {
-     "source": "devevent",
-     "url": "https://mobis-robotics-challenge.com/"
-    }
-   ],
-   "firstSeen": "2026-12-05",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6aff13fe41142deba62792b2",
-   "source": "hola",
-   "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
-   "host": "김두환",
-   "url": "https://holaworld.io/hola-it/6aff13fe41142deba62792b2",
-   "officialUrl": "https://event-us.kr/sns2/event/140415",
-   "applyStart": "2026-11-17",
-   "applyEnd": "2026-12-04",
-   "eventStart": "2026-11-17",
-   "eventEnd": "2026-12-04",
-   "postedAt": "2026-11-20",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6aff13fe41142deba62792b2"
-    }
-   ],
-   "firstSeen": "2026-12-02",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
   {
    "id": "devevent:https://extriver.com/event1",
    "source": "devevent",
@@ -162,60 +96,26 @@
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:368061",
-   "source": "linkareer",
-   "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
-   "host": "서울사이버대학교",
-   "url": "https://linkareer.com/activity/368061",
-   "officialUrl": null,
-   "applyStart": "2026-11-04",
-   "applyEnd": "2026-12-06",
-   "postedAt": "2026-12-01",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "사진/영상/UCC, 디자인/순수미술/공예",
-   "tags": [
-    "ai",
-    "dev",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368061"
-    }
-   ],
-   "firstSeen": "2026-12-01",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "wevity:112565",
-   "source": "wevity",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "host": "한국수자원공사",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112565",
+   "id": "hola:6b079031bd87a98d6711facb",
+   "source": "hola",
+   "title": "2026 제5회 대국민 K-water AI 경진대회 신규",
+   "host": "한국수자원공사 / 상상력집단",
+   "url": "https://holaworld.io/hola-it/6b079031bd87a98d6711facb",
    "officialUrl": "https://hackathon.imaginationgroup.co.kr/kwater/",
    "applyStart": "2026-11-25",
    "applyEnd": "2026-12-06",
-   "postedAt": "2026-11-25",
-   "prize": "1천만원이하 · 1등 300만원",
+   "eventStart": "2026-11-24",
+   "eventEnd": "2026-12-06",
+   "postedAt": "2026-11-26",
+   "prize": null,
    "place": "온라인",
-   "target": "제한없음",
-   "sourceCategory": "웹/모바일/IT",
+   "target": null,
+   "sourceCategory": "공모전",
    "tags": [
     "ai",
     "dev"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367086"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b079031bd87a98d6711facb"
@@ -225,105 +125,46 @@
      "url": "https://holaworld.io/hola-it/6b05c626638860094c2aa18d"
     },
     {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112565",
-     "_detail": {
-      "applyStart": "2026-11-25",
-      "applyEnd": "2026-12-06",
-      "prize": "1천만원이하 · 1등 300만원",
-      "officialUrl": "https://hackathon.imaginationgroup.co.kr/kwater/",
-      "target": "제한없음"
-     }
-    },
-    {
      "source": "devevent",
      "url": "https://hackathon.imaginationgroup.co.kr/kwater/"
     }
    ],
-   "eventStart": "2026-11-24",
-   "eventEnd": "2026-12-06",
-   "firstSeen": "2026-11-25",
+   "firstSeen": "2026-12-07",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:368354",
-   "source": "linkareer",
-   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-   "host": "KISTI 한국과학기술정보연구원",
-   "url": "https://linkareer.com/activity/368354",
-   "officialUrl": "https://sw.cju.ac.kr/bbs/1/bbsctt/41?mn=38",
-   "applyStart": "2026-11-12",
-   "applyEnd": "2026-12-06",
-   "postedAt": "2026-12-02",
-   "prize": null,
-   "place": "온라인",
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어, 과학/공학",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368354"
-    },
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b0e269591095d76f652466f"
-    }
-   ],
-   "firstSeen": "2026-12-02",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112519",
-   "source": "wevity",
-   "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
+   "id": "hola:6b0972e5bd87a98d67156db9",
+   "source": "hola",
+   "title": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)",
    "host": "한전KPS",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112519",
-   "officialUrl": "https://www.kps.co.kr/web/Board/47820/detailView.do?pageIndex=1&menu=2467",
+   "url": "https://holaworld.io/hola-it/6b0972e5bd87a98d67156db9",
+   "officialUrl": "https://form.naver.com/response/C0grjmTXx4W",
    "applyStart": "2026-11-23",
    "applyEnd": "2026-12-06",
-   "postedAt": "2026-11-25",
-   "prize": "1천만원이하 · 1등 100만원",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-11-27",
+   "prize": null,
    "place": "온라인",
-   "target": "제한없음, 기타",
-   "sourceCategory": "기획/아이디어",
+   "target": null,
+   "sourceCategory": "공모전",
    "tags": [
     "ai",
     "dev"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/366888"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b0972e5bd87a98d67156db9"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112519",
-     "_detail": {
-      "applyStart": "2026-11-23",
-      "applyEnd": "2026-12-06",
-      "prize": "1천만원이하 · 1등 100만원",
-      "officialUrl": "https://www.kps.co.kr/web/Board/47820/detailView.do?pageIndex=1&menu=2467",
-      "target": "제한없음, 기타"
-     }
     },
     {
      "source": "devevent",
      "url": "https://form.naver.com/response/C0grjmTXx4W"
     }
    ],
-   "firstSeen": "2026-11-26",
+   "firstSeen": "2026-12-07",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -2891,6 +2732,36 @@
     "지역 불가"
    ],
    "reasonText": "'경남' 지역 한정으로 보여요."
+  },
+  {
+   "id": "linkareer:369097",
+   "source": "linkareer",
+   "title": "LOTTE Design Challenge 2027",
+   "host": "롯데지주",
+   "url": "https://linkareer.com/activity/369097",
+   "officialUrl": "https://www.lottedesignchallenge.com/",
+   "applyStart": "2027-01-18",
+   "applyEnd": "2027-02-03",
+   "postedAt": "2026-12-04",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "건축/건설/인테리어, 디자인/순수미술/공예",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369097"
+    }
+   ],
+   "firstSeen": "2026-12-07",
+   "grade": "비추천",
+   "reasonTags": [
+    "분야 불일치"
+   ],
+   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
   },
   {
    "id": "wevity:112650",
