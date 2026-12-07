@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-06T20:33:34.542Z",
+ "generatedAt": "2026-12-07T08:16:42.317Z",
  "today": "2026-12-07",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 48,
-   "fetchedAt": "2026-12-06T20:33:34.360Z"
+   "fetchedAt": "2026-12-07T08:16:42.142Z"
   },
   "hola": {
    "ok": true,
    "count": 26,
-   "fetchedAt": "2026-12-06T20:33:34.360Z"
+   "fetchedAt": "2026-12-07T08:16:42.142Z"
   },
   "wevity": {
    "ok": true,
    "count": 30,
-   "fetchedAt": "2026-12-06T20:33:34.360Z"
+   "fetchedAt": "2026-12-07T08:16:42.142Z"
   },
   "devevent": {
    "ok": true,
-   "count": 19,
-   "fetchedAt": "2026-12-06T20:33:34.360Z"
+   "count": 23,
+   "fetchedAt": "2026-12-07T08:16:42.142Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 3,
-   "fetchedAt": "2026-12-06T20:33:34.360Z"
+   "count": 5,
+   "fetchedAt": "2026-12-07T08:16:42.142Z"
   }
  },
- "count": 84,
+ "count": 87,
  "items": [
   {
    "id": "devevent:https://extriver.com/event1",
@@ -168,6 +168,41 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "hola:6b11b27753fa2d80aed32d01",
+   "source": "hola",
+   "title": "Physical AI Hackathon Korea 2026",
+   "host": "Agora · Rokid",
+   "url": "https://holaworld.io/hola-it/6b11b27753fa2d80aed32d01",
+   "officialUrl": "https://luma.com/wjdcuwk4",
+   "applyStart": null,
+   "applyEnd": "2026-12-06",
+   "eventStart": "2026-12-06",
+   "eventEnd": "2026-12-06",
+   "postedAt": "2026-12-04",
+   "prize": null,
+   "place": "오프라인 · ",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b11b27753fa2d80aed32d01"
+    },
+    {
+     "source": "devevent",
+     "url": "https://luma.com/wjdcuwk4"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:366908",
@@ -413,6 +448,34 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "kstartup:179958",
+   "source": "kstartup",
+   "title": "10분 안에 설득하는 IR 피칭 자료 작성법 특강",
+   "host": "한국기술교육대학교 산학협력단",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179958",
+   "officialUrl": null,
+   "applyStart": "2026-12-04",
+   "applyEnd": "2026-12-08",
+   "postedAt": "2026-12-07",
+   "prize": null,
+   "place": null,
+   "target": null,
+   "sourceCategory": "창업교육",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179958"
+    }
+   ],
+   "firstSeen": "2026-12-07",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112572",
@@ -1037,7 +1100,7 @@
    "applyEnd": "2026-12-13",
    "postedAt": "2026-11-30",
    "prize": null,
-   "place": null,
+   "place": "오프라인(대전)",
    "target": "대학생, 직장인/일반인",
    "sourceCategory": "기획/아이디어, 창업",
    "tags": [
@@ -1049,12 +1112,18 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/367844"
+    },
+    {
+     "source": "devevent",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSculdM5dSvWcp9zjHInYFtysTGQHDpr-p9CJgKm1xqXNd7CRw/viewform"
     }
    ],
    "firstSeen": "2026-11-30",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'대전' 지역 한정으로 보여요."
   },
   {
    "id": "wevity:112616",
@@ -1506,6 +1575,34 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "kstartup:179964",
+   "source": "kstartup",
+   "title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
+   "host": "(주) 콜즈다이나믹스",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964",
+   "officialUrl": null,
+   "applyStart": "2026-12-05",
+   "applyEnd": "2026-12-16",
+   "postedAt": "2026-12-07",
+   "prize": null,
+   "place": null,
+   "target": null,
+   "sourceCategory": "민간, 행사ㆍ네트워크",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964"
+    }
+   ],
+   "firstSeen": "2026-12-07",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:112528",
    "source": "wevity",
    "title": "제1회 AI 영상 공모전 (AI가 상상하는 중국) (내용변경)",
@@ -1572,6 +1669,39 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "devevent:https://selectstar.ai/redteamchallenge/",
+   "source": "devevent",
+   "title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
+   "host": "과학기술정보통신부 · 인공지능안전연구소 · 셀렉트스타",
+   "url": "https://selectstar.ai/redteamchallenge/",
+   "officialUrl": "https://selectstar.ai/redteamchallenge/",
+   "applyStart": "2026-12-02",
+   "applyEnd": "2026-12-19",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
+   "prize": null,
+   "place": "오프라인(서울 강남구)",
+   "target": null,
+   "sourceCategory": "대회, AI",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://selectstar.ai/redteamchallenge/"
+    }
+   ],
+   "firstSeen": "2026-12-07",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
    "id": "wevity:112629",
@@ -1888,7 +2018,8 @@
    "target": "대상 제한 없음",
    "sourceCategory": "기획/아이디어, 과학/공학",
    "tags": [
-    "dev"
+    "dev",
+    "ai"
    ],
    "sources": [
     {
@@ -1898,40 +2029,16 @@
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b1303ad53fa2d80aed6bc65"
+    },
+    {
+     "source": "devevent",
+     "url": "https://aifactory.space/ko/competitions/9326"
     }
    ],
    "firstSeen": "2026-12-05",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:365596",
-   "source": "linkareer",
-   "title": "[그린대로] AI 서비스 오픈 기념 이벤트",
-   "host": "크리스피드",
-   "url": "https://linkareer.com/activity/365596",
-   "officialUrl": "https://www.greendaero.go.kr/svc/rfph/guide/front/news/noticeDetail.do?seq=198490",
-   "applyStart": "2026-11-19",
-   "applyEnd": "2026-12-22",
-   "postedAt": "2026-11-19",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기타",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/365596"
-    }
-   ],
-   "firstSeen": "2026-12-06",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112295",
@@ -2608,6 +2715,35 @@
    "reasonText": "'문학' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
   },
   {
+   "id": "linkareer:369449",
+   "source": "linkareer",
+   "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+   "host": "꽃사자",
+   "url": "https://linkareer.com/activity/369449",
+   "officialUrl": "https://45000.co.kr/",
+   "applyStart": "2026-12-10",
+   "applyEnd": "2027-01-10",
+   "postedAt": "2026-12-07",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "사진/영상/UCC, 광고/마케팅",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369449"
+    }
+   ],
+   "firstSeen": "2026-12-07",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:369081",
    "source": "linkareer",
    "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
@@ -2922,37 +3058,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6b11b27753fa2d80aed32d01",
-   "source": "hola",
-   "title": "Physical AI Hackathon Korea 2026",
-   "host": "Agora · Rokid",
-   "url": "https://holaworld.io/hola-it/6b11b27753fa2d80aed32d01",
-   "officialUrl": "https://luma.com/wjdcuwk4",
-   "applyStart": null,
-   "applyEnd": null,
-   "eventStart": "2026-12-06",
-   "eventEnd": "2026-12-06",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": "오프라인 · ",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b11b27753fa2d80aed32d01"
-    }
-   ],
-   "firstSeen": "2026-12-04",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   }
  ]
 }
