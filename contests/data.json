@@ -1,148 +1,35 @@
 {
- "generatedAt": "2026-12-08T02:02:18.944Z",
- "today": "2026-12-08",
+ "generatedAt": "2026-12-08T18:30:29.170Z",
+ "today": "2026-12-09",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 47,
-   "fetchedAt": "2026-12-08T02:02:18.636Z"
+   "count": 43,
+   "fetchedAt": "2026-12-08T18:30:28.793Z"
   },
   "hola": {
    "ok": true,
-   "count": 26,
-   "fetchedAt": "2026-12-08T02:02:18.636Z"
+   "count": 24,
+   "fetchedAt": "2026-12-08T18:30:28.793Z"
   },
   "wevity": {
    "ok": true,
-   "count": 30,
-   "fetchedAt": "2026-12-08T02:02:18.636Z"
+   "count": 32,
+   "fetchedAt": "2026-12-08T18:30:28.793Z"
   },
   "devevent": {
    "ok": true,
-   "count": 22,
-   "fetchedAt": "2026-12-08T02:02:18.636Z"
+   "count": 19,
+   "fetchedAt": "2026-12-08T18:30:28.793Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-08T02:02:18.636Z"
+   "fetchedAt": "2026-12-08T18:30:28.793Z"
   }
  },
- "count": 86,
+ "count": 80,
  "items": [
-  {
-   "id": "hola:6b079031bd87a98d6711facb",
-   "source": "hola",
-   "title": "2026 제5회 대국민 K-water AI 경진대회 신규",
-   "host": "한국수자원공사 / 상상력집단",
-   "url": "https://holaworld.io/hola-it/6b079031bd87a98d6711facb",
-   "officialUrl": "https://hackathon.imaginationgroup.co.kr/kwater/",
-   "applyStart": "2026-11-25",
-   "applyEnd": "2026-12-06",
-   "eventStart": "2026-11-24",
-   "eventEnd": "2026-12-06",
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b079031bd87a98d6711facb"
-    },
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b05c626638860094c2aa18d"
-    },
-    {
-     "source": "devevent",
-     "url": "https://hackathon.imaginationgroup.co.kr/kwater/"
-    }
-   ],
-   "firstSeen": "2026-12-07",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6b11b27753fa2d80aed32d01",
-   "source": "hola",
-   "title": "Physical AI Hackathon Korea 2026",
-   "host": "Agora · Rokid",
-   "url": "https://holaworld.io/hola-it/6b11b27753fa2d80aed32d01",
-   "officialUrl": "https://luma.com/wjdcuwk4",
-   "applyStart": null,
-   "applyEnd": "2026-12-06",
-   "eventStart": "2026-12-06",
-   "eventEnd": "2026-12-06",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": "오프라인 · ",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b11b27753fa2d80aed32d01"
-    },
-    {
-     "source": "devevent",
-     "url": "https://luma.com/wjdcuwk4"
-    }
-   ],
-   "firstSeen": "2026-12-04",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6b16e823acfe427f74a5d627",
-   "source": "hola",
-   "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
-   "host": "한전KPS",
-   "url": "https://holaworld.io/hola-it/6b16e823acfe427f74a5d627",
-   "officialUrl": "https://www.kps.co.kr/web/Board/47820/detailView.do?pageIndex=1&menu=2467",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-06",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-12-08",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b16e823acfe427f74a5d627"
-    },
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b0972e5bd87a98d67156db9"
-    },
-    {
-     "source": "devevent",
-     "url": "https://form.naver.com/response/C0grjmTXx4W"
-    }
-   ],
-   "firstSeen": "2026-12-08",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "hola:6b05c67a638860094c2aa204",
    "source": "hola",
@@ -216,102 +103,6 @@
     "지역 불가"
    ],
    "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "linkareer:367368",
-   "source": "linkareer",
-   "title": "[스팟워크] SPOT PITCH 2026 – 한 장으로 승부하는 홍보 기획안 공모전",
-   "host": "주식회사 밸류아이콘",
-   "url": "https://linkareer.com/activity/367368",
-   "officialUrl": "https://spotwork.valueicon.co.kr",
-   "applyStart": "2026-11-27",
-   "applyEnd": "2026-12-08",
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어, 광고/마케팅",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367368"
-    }
-   ],
-   "firstSeen": "2026-11-27",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:368833",
-   "source": "linkareer",
-   "title": "[조달청] 2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
-   "host": "조달청",
-   "url": "https://linkareer.com/activity/368833",
-   "officialUrl": "https://modu.go.kr/front/epilogue/epilogueNewViewPage.do?menu_id=527&bbs_id=ef661585a3144393bdf1d6d3cae88069&pagetype=bbs",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-08",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기타",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368833"
-    }
-   ],
-   "firstSeen": "2026-12-03",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112572",
-   "source": "wevity",
-   "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전 (내용 수정)",
-   "host": "삼색이수상권상인 협동조합",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112572",
-   "officialUrl": "https://www.instagram.com/samsaekisu/p/DgJtxU3mQ4M/",
-   "applyStart": "2026-11-25",
-   "applyEnd": "2026-12-08",
-   "postedAt": "2026-11-25",
-   "prize": "1천만원이하 · 1등 50만원",
-   "place": null,
-   "target": "제한없음",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367083"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112572",
-     "_detail": {
-      "applyStart": "2026-11-25",
-      "applyEnd": "2026-12-08",
-      "prize": "1천만원이하 · 1등 50만원",
-      "officialUrl": "https://www.instagram.com/samsaekisu/p/DgJtxU3mQ4M/",
-      "target": "제한없음"
-     }
-    }
-   ],
-   "firstSeen": "2026-11-25",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112601",
@@ -1149,41 +940,6 @@
    "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
-   "id": "linkareer:368053",
-   "source": "linkareer",
-   "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-   "host": "서울대학교 ANCHOR 사업단",
-   "url": "https://linkareer.com/activity/368053",
-   "officialUrl": "https://forms.gle/vw5qxDLS2HKqjioB6",
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-14",
-   "postedAt": "2026-12-01",
-   "prize": null,
-   "place": "오프라인(서울 관악구)",
-   "target": "대학생",
-   "sourceCategory": "과학/공학",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368053"
-    },
-    {
-     "source": "devevent",
-     "url": "https://forms.gle/vw5qxDLS2HKqjioB6"
-    }
-   ],
-   "firstSeen": "2026-12-01",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
    "id": "wevity:112299",
    "source": "wevity",
    "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
@@ -1226,6 +982,45 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:369648",
+   "source": "linkareer",
+   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
+   "host": "서울대학교 ANCHOR 사업단",
+   "url": "https://linkareer.com/activity/369648",
+   "officialUrl": "https://rise.snu.ac.kr/boards/notice?md=v&bbsidx=3796",
+   "applyStart": "2026-11-30",
+   "applyEnd": "2026-12-14",
+   "postedAt": "2026-12-07",
+   "prize": null,
+   "place": "오프라인(서울 관악구)",
+   "target": "대학생",
+   "sourceCategory": "과학/공학, 학술",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369648"
+    },
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/368053"
+    },
+    {
+     "source": "devevent",
+     "url": "https://forms.gle/vw5qxDLS2HKqjioB6"
+    }
+   ],
+   "firstSeen": "2026-12-09",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
    "id": "wevity:112665",
@@ -1502,32 +1297,36 @@
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "devevent:https://selectstar.ai/redteamchallenge/",
-   "source": "devevent",
+   "id": "hola:6b176a43f9dd820b34e40901",
+   "source": "hola",
    "title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
    "host": "과학기술정보통신부 · 인공지능안전연구소 · 셀렉트스타",
-   "url": "https://selectstar.ai/redteamchallenge/",
+   "url": "https://holaworld.io/hola-it/6b176a43f9dd820b34e40901",
    "officialUrl": "https://selectstar.ai/redteamchallenge/",
    "applyStart": "2026-12-02",
    "applyEnd": "2026-12-19",
    "eventStart": null,
    "eventEnd": null,
-   "postedAt": null,
+   "postedAt": "2026-12-08",
    "prize": null,
-   "place": "오프라인(서울 강남구)",
+   "place": "오프라인 · 그랜드 인터컨티넨탈 서울 파르나스 오키드홀",
    "target": null,
-   "sourceCategory": "대회, AI",
+   "sourceCategory": "공모전",
    "tags": [
-    "dev",
-    "ai"
+    "ai",
+    "dev"
    ],
    "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b176a43f9dd820b34e40901"
+    },
     {
      "source": "devevent",
      "url": "https://selectstar.ai/redteamchallenge/"
     }
    ],
-   "firstSeen": "2026-12-07",
+   "firstSeen": "2026-12-09",
    "grade": "비추천",
    "reasonTags": [
     "지역 불가"
@@ -1613,37 +1412,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:365707",
-   "source": "linkareer",
-   "title": "[월드 AI 사운드 마스터즈 협회] 제1회 제주어 AI 음악 경진대회",
-   "host": "월드 AI 사운드 마스터즈 협회",
-   "url": "https://linkareer.com/activity/365707",
-   "officialUrl": "https://aimusicstudio.store/contest.html#apply",
-   "applyStart": "2026-11-18",
-   "applyEnd": "2026-12-20",
-   "postedAt": "2026-11-19",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기타",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/365707"
-    }
-   ],
-   "firstSeen": "2026-11-19",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'제주' 지역 한정으로 보여요."
   },
   {
    "id": "wevity:112277",
@@ -2251,6 +2019,44 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
+   "id": "wevity:112785",
+   "source": "wevity",
+   "title": "봄날엔 Ai런 맛 어때 공모전",
+   "host": "봄날엔",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112785",
+   "officialUrl": "https://www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/",
+   "applyStart": "2026-12-07",
+   "applyEnd": "2026-12-31",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 200만원",
+   "place": null,
+   "target": "일반인, 대학생, 청소년, 기타",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112785",
+     "_detail": {
+      "applyStart": "2026-12-07",
+      "applyEnd": "2026-12-31",
+      "prize": "1천만원이하 · 1등 200만원",
+      "officialUrl": "https://www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/",
+      "target": "일반인, 대학생, 청소년, 기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-09",
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
    "id": "wevity:109368",
    "source": "wevity",
    "title": "세종사이버대학교 정보보호학과 나를 지키는 1분 디지털 호신술 챌린지 공모전",
@@ -2524,19 +2330,19 @@
    "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
-   "id": "linkareer:369646",
-   "source": "linkareer",
+   "id": "wevity:112723",
+   "source": "wevity",
    "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
-   "host": "아도바 주식회사",
-   "url": "https://linkareer.com/activity/369646",
-   "officialUrl": null,
+   "host": "아도바",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112723",
+   "officialUrl": "https://aigc.adobaro.com/events",
    "applyStart": "2026-12-09",
    "applyEnd": "2027-01-10",
    "postedAt": "2026-12-07",
-   "prize": null,
+   "prize": "1천만원이하 · 1등 200만원",
    "place": null,
-   "target": "대학생, 직장인/일반인",
-   "sourceCategory": "사진/영상/UCC",
+   "target": "일반인, 대학생, 기타",
+   "sourceCategory": "영상/UCC/사진",
    "tags": [
     "ai",
     "video"
@@ -2545,9 +2351,20 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/369646"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112723",
+     "_detail": {
+      "applyStart": "2026-12-09",
+      "applyEnd": "2027-01-10",
+      "prize": "1천만원이하 · 1등 200만원",
+      "officialUrl": "https://aigc.adobaro.com/events",
+      "target": "일반인, 대학생, 기타"
+     }
     }
    ],
-   "firstSeen": "2026-12-08",
+   "firstSeen": "2026-12-09",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -2747,6 +2564,48 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
+   "id": "wevity:112772",
+   "source": "wevity",
+   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지",
+   "host": "크리에이터클럽",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112772",
+   "officialUrl": "https://share.cre8orclub.com/event?go=weeklybest-wevity",
+   "applyStart": "2026-12-08",
+   "applyEnd": "2027-01-31",
+   "postedAt": "2026-12-08",
+   "prize": "다양한 혜택",
+   "place": null,
+   "target": "일반인, 대학생, 청소년, 기타",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "dev",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369880"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112772",
+     "_detail": {
+      "applyStart": "2026-12-08",
+      "applyEnd": "2027-01-31",
+      "prize": "다양한 혜택",
+      "officialUrl": "https://share.cre8orclub.com/event?go=weeklybest-wevity",
+      "target": "일반인, 대학생, 청소년, 기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-09",
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
    "id": "linkareer:368790",
    "source": "linkareer",
    "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
@@ -2830,36 +2689,6 @@
     }
    ],
    "firstSeen": "2026-12-07",
-   "grade": "비추천",
-   "reasonTags": [
-    "분야 불일치"
-   ],
-   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
-  },
-  {
-   "id": "linkareer:369710",
-   "source": "linkareer",
-   "title": "롯데 디자인 챌린지 2027",
-   "host": "롯데지주",
-   "url": "https://linkareer.com/activity/369710",
-   "officialUrl": null,
-   "applyStart": "2027-01-08",
-   "applyEnd": "2027-02-03",
-   "postedAt": "2026-12-07",
-   "prize": null,
-   "place": null,
-   "target": "대학생, 직장인/일반인",
-   "sourceCategory": "디자인/순수미술/공예",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369710"
-    }
-   ],
-   "firstSeen": "2026-12-08",
    "grade": "비추천",
    "reasonTags": [
     "분야 불일치"
