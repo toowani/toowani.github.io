@@ -106,8 +106,8 @@ section.block { padding: 64px 0 24px; scroll-margin-top: 40px; }
 .org { width: 40px; height: 40px; border-radius: 12px; object-fit: contain; background: #fff; border: 1px solid var(--g100); }
 .org.txt { display: grid; place-items: center; font-size: 15px; font-weight: 800; color: var(--blue); background: var(--blue-weak); border: 0; }
 .ev h3 { margin-top: 2px; font-size: 17px; font-weight: 700; letter-spacing: -.02em; line-height: 1.45; text-wrap: balance; }
-.ev h3 a { text-decoration: underline; text-decoration-color: var(--g200); text-underline-offset: 4px; text-decoration-thickness: 2px; }
-.ev h3 a:hover { color: var(--blue); text-decoration-color: var(--blue); }
+.ev h3 a, .fact strong a { text-decoration: underline; text-decoration-color: var(--g200); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.ev h3 a:hover, .fact strong a:hover { color: var(--blue); text-decoration-color: var(--blue); }
 .ev p { margin-top: 2px; font-size: 14px; color: var(--g700); line-height: 1.55; }
 .ev .acts { margin-top: 10px; }
 .acts { display: flex; gap: 6px; }
