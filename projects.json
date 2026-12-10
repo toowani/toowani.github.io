@@ -27,19 +27,5 @@
     "access": "public",
     "thumbnail": null,
     "public": true
-  },
-  {
-    "id": "dbdreamleader",
-    "name": "DB드림리더",
-    "url": "https://dbdreamleader.toowani.com",
-    "description": "DB드림리더 봉사활동 아카이브 (예정)",
-    "tags": [
-      "service",
-      "archive"
-    ],
-    "status": "dev",
-    "access": "public",
-    "thumbnail": null,
-    "public": true
   }
 ]
