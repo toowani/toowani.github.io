@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-10T03:04:49.657Z",
- "today": "2026-12-10",
+ "generatedAt": "2026-12-10T22:48:38.952Z",
+ "today": "2026-12-11",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 41,
-   "fetchedAt": "2026-12-10T03:04:49.461Z"
+   "fetchedAt": "2026-12-10T22:48:38.806Z"
   },
   "hola": {
    "ok": true,
-   "count": 23,
-   "fetchedAt": "2026-12-10T03:04:49.461Z"
+   "count": 24,
+   "fetchedAt": "2026-12-10T22:48:38.806Z"
   },
   "wevity": {
    "ok": true,
    "count": 30,
-   "fetchedAt": "2026-12-10T03:04:49.461Z"
+   "fetchedAt": "2026-12-10T22:48:38.806Z"
   },
   "devevent": {
    "ok": true,
    "count": 18,
-   "fetchedAt": "2026-12-10T03:04:49.461Z"
+   "fetchedAt": "2026-12-10T22:48:38.806Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 5,
-   "fetchedAt": "2026-12-10T03:04:49.461Z"
+   "count": 4,
+   "fetchedAt": "2026-12-10T22:48:38.806Z"
   }
  },
  "count": 82,
@@ -68,114 +68,36 @@
    "reasonText": "지역 조건이 공고에서 분명하지 않아요."
   },
   {
-   "id": "kstartup:179829",
-   "source": "kstartup",
-   "title": "「2027년 농촌창업 경진대회」 참가자 모집",
-   "host": "한국농어촌공사 농어촌자원개발원",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179829",
-   "officialUrl": null,
-   "applyStart": "2026-11-13",
-   "applyEnd": "2026-12-10",
-   "postedAt": "2026-11-18",
-   "prize": null,
-   "place": null,
-   "target": null,
-   "sourceCategory": "공공, 사업화",
-   "tags": [
-    "startup",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "kstartup",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179829"
-    }
-   ],
-   "firstSeen": "2026-12-10",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:111869",
-   "source": "wevity",
-   "title": "2026 춘천MBC AI영상 공모전",
-   "host": "춘천MBC",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111869",
-   "officialUrl": "https://chmbc.co.kr/board/xIvIVD3L-sLOuri_C9M/single/RDm4i-4inc",
-   "applyStart": "2026-10-27",
-   "applyEnd": "2026-12-10",
-   "postedAt": null,
-   "prize": "1천만원이하 · 1등 200만원",
-   "place": null,
-   "target": "제한없음",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111869",
-     "_detail": {
-      "applyStart": "2026-10-27",
-      "applyEnd": "2026-12-10",
-      "prize": "1천만원이하 · 1등 200만원",
-      "officialUrl": "https://chmbc.co.kr/board/xIvIVD3L-sLOuri_C9M/single/RDm4i-4inc",
-      "target": "제한없음"
-     }
-    }
-   ],
-   "firstSeen": "2026-10-28",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112568",
-   "source": "wevity",
+   "id": "hola:6b079032bd87a98d6711fad9",
+   "source": "hola",
    "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
    "host": "국토안전관리원",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112568",
+   "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fad9",
    "officialUrl": "https://bigtori.kalis.or.kr/contest/ai-idea-contest",
    "applyStart": "2026-11-23",
    "applyEnd": "2026-12-10",
-   "postedAt": "2026-11-25",
-   "prize": "1천만원이하 · 1등 20만원",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-11-26",
+   "prize": null,
    "place": "온라인",
-   "target": "제한없음",
-   "sourceCategory": "웹/모바일/IT",
+   "target": null,
+   "sourceCategory": "공모전",
    "tags": [
     "ai",
     "dev"
    ],
    "sources": [
     {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367085"
-    },
-    {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fad9"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112568",
-     "_detail": {
-      "applyStart": "2026-11-23",
-      "applyEnd": "2026-12-10",
-      "prize": "1천만원이하 · 1등 20만원",
-      "officialUrl": "https://bigtori.kalis.or.kr/contest/ai-idea-contest",
-      "target": "제한없음"
-     }
     },
     {
      "source": "devevent",
      "url": "https://bigtori.kalis.or.kr/contest/ai-idea-contest"
     }
    ],
-   "firstSeen": "2026-11-25",
+   "firstSeen": "2026-12-11",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -212,43 +134,6 @@
     "지역 불가"
    ],
    "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "hola:6b013e61225b408d6c2415ec",
-   "source": "hola",
-   "title": "📢AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』",
-   "host": "세종사이버대학교 AI학과",
-   "url": "https://holaworld.io/hola-it/6b013e61225b408d6c2415ec",
-   "officialUrl": "https://buly.kr/31WMJCW",
-   "applyStart": "2026-10-06",
-   "applyEnd": "2026-12-11",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-21",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b013e61225b408d6c2415ec"
-    },
-    {
-     "source": "devevent",
-     "url": "https://cms.sjcu.ac.kr/artificial-intelligence/community/data.do?mode=view&articleNo=138524"
-    }
-   ],
-   "firstSeen": "2026-12-10",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
    "id": "linkareer:367616",
@@ -330,6 +215,45 @@
     "지역 불가"
    ],
    "reasonText": "'서울' 지역 한정으로 보여요."
+  },
+  {
+   "id": "linkareer:366278",
+   "source": "linkareer",
+   "title": "AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』",
+   "host": "세종사이버대학교 AI학과",
+   "url": "https://linkareer.com/activity/366278",
+   "officialUrl": "https://cms.sjcu.ac.kr/artificial-intelligence/",
+   "applyStart": "2026-10-06",
+   "applyEnd": "2026-12-11",
+   "postedAt": "2026-11-23",
+   "prize": null,
+   "place": "온라인",
+   "target": "대상 제한 없음",
+   "sourceCategory": "기획/아이디어",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/366278"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b013e61225b408d6c2415ec"
+    },
+    {
+     "source": "devevent",
+     "url": "https://cms.sjcu.ac.kr/artificial-intelligence/community/data.do?mode=view&articleNo=138524"
+    }
+   ],
+   "firstSeen": "2026-12-11",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
    "id": "devevent:https://luma.com/aisecurityseoul",
@@ -516,6 +440,36 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "hola:6b1aed83407cafc321bc082a",
+   "source": "hola",
+   "title": "Ewha Medical Ralphthon🦞 w/ AWS 이화 메디컬 랄프톤",
+   "host": "이화의료아카데미",
+   "url": "https://holaworld.io/hola-it/6b1aed83407cafc321bc082a",
+   "officialUrl": "https://event-us.kr/ewhamedu/event/142038",
+   "applyStart": "2026-12-09",
+   "applyEnd": "2026-12-12",
+   "eventStart": "2026-12-19",
+   "eventEnd": "2026-12-19",
+   "postedAt": "2026-12-11",
+   "prize": null,
+   "place": "오프라인 · 지하2층 컨벤션센터",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b1aed83407cafc321bc082a"
+    }
+   ],
+   "firstSeen": "2026-12-11",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:367844",
@@ -2088,6 +2042,42 @@
    "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
+   "id": "wevity:112817",
+   "source": "wevity",
+   "title": "아르콘의 AI디어 어워즈",
+   "host": "컴투스",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112817",
+   "officialUrl": "https://zeus.com2us.com/events/aidea-awards",
+   "applyStart": "2026-12-10",
+   "applyEnd": "2026-12-31",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 300만원",
+   "place": null,
+   "target": "일반인, 대학생, 기타",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112817",
+     "_detail": {
+      "applyStart": "2026-12-10",
+      "applyEnd": "2026-12-31",
+      "prize": "1천만원이하 · 1등 300만원",
+      "officialUrl": "https://zeus.com2us.com/events/aidea-awards",
+      "target": "일반인, 대학생, 기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-11",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "kstartup:176810",
    "source": "kstartup",
    "title": "창원시 벤처투자 『매칭&피칭데이』참여기업 모집 공고",
@@ -2564,19 +2554,19 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
-   "id": "linkareer:369880",
-   "source": "linkareer",
-   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지 - 매주 최대 20명 상품권 증정!",
+   "id": "wevity:112772",
+   "source": "wevity",
+   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지 - 매주 최대 20명에게 상품권",
    "host": "크리에이터클럽",
-   "url": "https://linkareer.com/activity/369880",
-   "officialUrl": "https://share.cre8orclub.com/event?go=weeklybest-linkareer",
-   "applyStart": "2026-12-08",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112772",
+   "officialUrl": "https://abr.ge/0jv6nnn",
+   "applyStart": "2026-12-10",
    "applyEnd": "2027-01-31",
    "postedAt": "2026-12-08",
-   "prize": null,
+   "prize": "다양한 혜택",
    "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "디자인/순수미술/공예, 사진/영상/UCC",
+   "target": "일반인, 대학생, 청소년",
+   "sourceCategory": "영상/UCC/사진",
    "tags": [
     "dev",
     "video"
@@ -2585,14 +2575,25 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/369880"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112772",
+     "_detail": {
+      "applyStart": "2026-12-10",
+      "applyEnd": "2027-01-31",
+      "prize": "다양한 혜택",
+      "officialUrl": "https://abr.ge/0jv6nnn",
+      "target": "일반인, 대학생, 청소년"
+     }
     }
    ],
-   "firstSeen": "2026-12-09",
+   "firstSeen": "2026-12-11",
    "grade": "비추천",
    "reasonTags": [
-    "분야 불일치"
+    "대상 불가"
    ],
-   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "linkareer:368790",
