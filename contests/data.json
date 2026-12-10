@@ -1,190 +1,100 @@
 {
- "generatedAt": "2026-12-09T11:27:10.062Z",
- "today": "2026-12-09",
+ "generatedAt": "2026-12-10T03:04:49.657Z",
+ "today": "2026-12-10",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 43,
-   "fetchedAt": "2026-12-09T11:27:09.669Z"
+   "count": 41,
+   "fetchedAt": "2026-12-10T03:04:49.461Z"
   },
   "hola": {
    "ok": true,
-   "count": 25,
-   "fetchedAt": "2026-12-09T11:27:09.669Z"
+   "count": 23,
+   "fetchedAt": "2026-12-10T03:04:49.461Z"
   },
   "wevity": {
    "ok": true,
-   "count": 32,
-   "fetchedAt": "2026-12-09T11:27:09.669Z"
+   "count": 30,
+   "fetchedAt": "2026-12-10T03:04:49.461Z"
   },
   "devevent": {
    "ok": true,
    "count": 18,
-   "fetchedAt": "2026-12-09T11:27:09.669Z"
+   "fetchedAt": "2026-12-10T03:04:49.461Z"
   },
   "kstartup": {
    "ok": true,
    "count": 5,
-   "fetchedAt": "2026-12-09T11:27:09.669Z"
+   "fetchedAt": "2026-12-10T03:04:49.461Z"
   }
  },
- "count": 83,
+ "count": 82,
  "items": [
   {
-   "id": "hola:6b05c67a638860094c2aa204",
+   "id": "hola:6b079032bd87a98d6711fad5",
    "source": "hola",
-   "title": "2026 강원 AI 창업아이디어 경진대회",
-   "host": "상지대학교 앵커사업단 · 상상력집단",
-   "url": "https://holaworld.io/hola-it/6b05c67a638860094c2aa204",
-   "officialUrl": "https://sangji-ai-startup-2026.workspace-700806.chatgpt.site/",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-07",
-   "eventStart": "2026-12-16",
-   "eventEnd": "2026-12-16",
-   "postedAt": "2026-11-25",
+   "title": "대구광역시 남구 AI 행정혁신 경진대회",
+   "host": "대구광역시 남구청,계명대학교 창업지원단",
+   "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fad5",
+   "officialUrl": "https://kubic.kmu.ac.kr/kubic2025/35015/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa3ViaWMyMDI1JTJGMjQ0MSUyRjI0MTkxNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJnc0VuZGRlU3RyJTNEJTI2cGFzc3dvcmQlM0QlMjY%3D",
+   "applyStart": "2026-11-24",
+   "applyEnd": "2026-12-09",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-11-26",
    "prize": null,
-   "place": "오프라인 · 원주 시티호텔 기업도시점 애스톤포레홀",
+   "place": "온라인",
    "target": null,
    "sourceCategory": "공모전",
    "tags": [
     "ai",
-    "dev",
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b05c67a638860094c2aa204"
-    }
-   ],
-   "firstSeen": "2026-12-08",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'강원' 지역 한정으로 보여요."
-  },
-  {
-   "id": "hola:6b013e43225b408d6c241550",
-   "source": "hola",
-   "title": "2026 서울 야간경제 활성화 해커톤(Dopamine 24)",
-   "host": "서울특별시/서울창업허브·SBA(서울경제진흥원)",
-   "url": "https://holaworld.io/hola-it/6b013e43225b408d6c241550",
-   "officialUrl": "https://aifactory.space/ko/competitions/9320",
-   "applyStart": "2026-11-18",
-   "applyEnd": "2026-12-07",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-21",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
     "dev"
    ],
    "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b013e43225b408d6c241550"
-    }
-   ],
-   "firstSeen": "2026-12-08",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "wevity:112601",
-   "source": "wevity",
-   "title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
-   "host": "사립학교교직원연금공단",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112601",
-   "officialUrl": "https://www.tp.or.kr/tp-kr/bbs/i-151/detail.do?ntt_sn=3882",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-09",
-   "postedAt": "2026-12-04",
-   "prize": "1천만원이하 · 1등 100만원",
-   "place": null,
-   "target": "기타",
-   "sourceCategory": "웹/모바일/IT",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369046"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112601",
-     "_detail": {
-      "applyStart": "2026-12-01",
-      "applyEnd": "2026-12-09",
-      "prize": "1천만원이하 · 1등 100만원",
-      "officialUrl": "https://www.tp.or.kr/tp-kr/bbs/i-151/detail.do?ntt_sn=3882",
-      "target": "기타"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-01",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112549",
-   "source": "wevity",
-   "title": "대구광역시 남구 AI 행정혁신 경진대회",
-   "host": "대구광역시 남구청, 계명대학교 창업지원단",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112549",
-   "officialUrl": "https://kubic.kmu.ac.kr/kubic2025/35015/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa3ViaWMyMDI1JTJGMjQ0MSUyRjI0MTkxNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJn",
-   "applyStart": "2026-11-24",
-   "applyEnd": "2026-12-09",
-   "postedAt": "2026-11-25",
-   "prize": "5천만원~3천만원",
-   "place": "온라인",
-   "target": "일반인, 대학생, 기타",
-   "sourceCategory": "웹/모바일/IT",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367037"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fad5"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112549",
-     "_detail": {
-      "applyStart": "2026-11-24",
-      "applyEnd": "2026-12-09",
-      "prize": "5천만원~3천만원",
-      "officialUrl": "https://kubic.kmu.ac.kr/kubic2025/35015/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa3ViaWMyMDI1JTJGMjQ0MSUyRjI0MTkxNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJn",
-      "target": "일반인, 대학생, 기타"
-     }
     },
     {
      "source": "devevent",
      "url": "https://kubic.kmu.ac.kr/bbs/kubic2025/2441/241917/artclView.do"
     }
    ],
-   "firstSeen": "2026-11-25",
+   "firstSeen": "2026-12-10",
    "grade": "확인 필요",
    "reasonTags": [
     "지역 확인 필요"
    ],
    "reasonText": "지역 조건이 공고에서 분명하지 않아요."
+  },
+  {
+   "id": "kstartup:179829",
+   "source": "kstartup",
+   "title": "「2027년 농촌창업 경진대회」 참가자 모집",
+   "host": "한국농어촌공사 농어촌자원개발원",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179829",
+   "officialUrl": null,
+   "applyStart": "2026-11-13",
+   "applyEnd": "2026-12-10",
+   "postedAt": "2026-11-18",
+   "prize": null,
+   "place": null,
+   "target": null,
+   "sourceCategory": "공공, 사업화",
+   "tags": [
+    "startup",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179829"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:111869",
@@ -221,39 +131,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:366236",
-   "source": "linkareer",
-   "title": "2027 농촌창업 경진대회",
-   "host": "더컴퍼니씨 협동조합(The Company C)",
-   "url": "https://linkareer.com/activity/366236",
-   "officialUrl": "http://www.농촌창업경진대회.com",
-   "applyStart": "2026-11-13",
-   "applyEnd": "2026-12-10",
-   "postedAt": "2026-11-23",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 창업",
-   "tags": [
-    "startup",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/366236"
-    },
-    {
-     "source": "kstartup",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179829"
-    }
-   ],
-   "firstSeen": "2026-11-23",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112568",
@@ -337,6 +214,43 @@
    "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
+   "id": "hola:6b013e61225b408d6c2415ec",
+   "source": "hola",
+   "title": "📢AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』",
+   "host": "세종사이버대학교 AI학과",
+   "url": "https://holaworld.io/hola-it/6b013e61225b408d6c2415ec",
+   "officialUrl": "https://buly.kr/31WMJCW",
+   "applyStart": "2026-10-06",
+   "applyEnd": "2026-12-11",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-11-21",
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "sourceCategory": "공모전",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b013e61225b408d6c2415ec"
+    },
+    {
+     "source": "devevent",
+     "url": "https://cms.sjcu.ac.kr/artificial-intelligence/community/data.do?mode=view&articleNo=138524"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'세종' 지역 한정으로 보여요."
+  },
+  {
    "id": "linkareer:367616",
    "source": "linkareer",
    "title": "2026 비 마이 에이전트(Be My Agent) 공모전",
@@ -416,45 +330,6 @@
     "지역 불가"
    ],
    "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "linkareer:366278",
-   "source": "linkareer",
-   "title": "AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』",
-   "host": "세종사이버대학교 AI학과",
-   "url": "https://linkareer.com/activity/366278",
-   "officialUrl": "https://cms.sjcu.ac.kr/artificial-intelligence/",
-   "applyStart": "2026-10-06",
-   "applyEnd": "2026-12-11",
-   "postedAt": "2026-11-23",
-   "prize": null,
-   "place": "온라인",
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/366278"
-    },
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b013e61225b408d6c2415ec"
-    },
-    {
-     "source": "devevent",
-     "url": "https://cms.sjcu.ac.kr/artificial-intelligence/community/data.do?mode=view&articleNo=138524"
-    }
-   ],
-   "firstSeen": "2026-11-23",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
    "id": "devevent:https://luma.com/aisecurityseoul",
@@ -1264,6 +1139,35 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:370296",
+   "source": "linkareer",
+   "title": "HAIRSTRO 숏폼 챌린지 공모전",
+   "host": "한국테라케어",
+   "url": "https://linkareer.com/activity/370296",
+   "officialUrl": null,
+   "applyStart": "2026-12-09",
+   "applyEnd": "2026-12-17",
+   "postedAt": "2026-12-09",
+   "prize": null,
+   "place": null,
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "사진/영상/UCC",
+   "tags": [
+    "dev",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/370296"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:367143",
    "source": "linkareer",
    "title": "2026 YUnicorn 지역문제발굴 및 해결사례 공모전",
@@ -1475,6 +1379,38 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "linkareer:370362",
+   "source": "linkareer",
+   "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+   "host": "호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
+   "url": "https://linkareer.com/activity/370362",
+   "officialUrl": "https://forms.gle/zziMGLmTNeZjZqwPA",
+   "applyStart": "2026-12-10",
+   "applyEnd": "2026-12-20",
+   "postedAt": "2026-12-10",
+   "prize": null,
+   "place": null,
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "기획/아이디어, 과학/공학",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/370362"
+    },
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/370280"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(랩·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112685",
