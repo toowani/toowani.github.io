@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-11T15:09:51.432Z",
+ "generatedAt": "2026-12-12T09:37:27.955Z",
  "today": "2026-12-12",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 40,
-   "fetchedAt": "2026-12-11T15:09:51.230Z"
+   "fetchedAt": "2026-12-12T09:37:27.804Z"
   },
   "hola": {
    "ok": true,
-   "count": 23,
-   "fetchedAt": "2026-12-11T15:09:51.230Z"
+   "count": 24,
+   "fetchedAt": "2026-12-12T09:37:27.804Z"
   },
   "wevity": {
    "ok": true,
-   "count": 29,
-   "fetchedAt": "2026-12-11T15:09:51.230Z"
+   "count": 31,
+   "fetchedAt": "2026-12-12T09:37:27.804Z"
   },
   "devevent": {
    "ok": true,
    "count": 17,
-   "fetchedAt": "2026-12-11T15:09:51.230Z"
+   "fetchedAt": "2026-12-12T09:37:27.804Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-11T15:09:51.230Z"
+   "fetchedAt": "2026-12-12T09:37:27.804Z"
   }
  },
- "count": 84,
+ "count": 85,
  "items": [
   {
    "id": "hola:6b079032bd87a98d6711fad9",
@@ -1311,19 +1311,19 @@
    "reasonText": "관심 분야(랩·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:370690",
-   "source": "linkareer",
-   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+   "id": "wevity:112810",
+   "source": "wevity",
+   "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
    "host": "베이글코드",
-   "url": "https://linkareer.com/activity/370690",
-   "officialUrl": null,
-   "applyStart": "2026-12-08",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
+   "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
+   "applyStart": "2026-12-07",
    "applyEnd": "2026-12-20",
    "postedAt": "2026-12-11",
-   "prize": null,
-   "place": null,
-   "target": "대학생, 직장인/일반인",
-   "sourceCategory": "캐릭터/만화/게임, 과학/공학",
+   "prize": "3천만원~1천만원 · 1등 500만원",
+   "place": "온라인",
+   "target": "기타",
+   "sourceCategory": "게임/소프트웨어",
    "tags": [
     "ai",
     "dev"
@@ -1332,6 +1332,21 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/370690"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b1c401c407cafc321be7327"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
+     "_detail": {
+      "applyStart": "2026-12-07",
+      "applyEnd": "2026-12-20",
+      "prize": "3천만원~1천만원 · 1등 500만원",
+      "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
+      "target": "기타"
+     }
     }
    ],
    "firstSeen": "2026-12-12",
@@ -2747,6 +2762,44 @@
     "분야 불일치"
    ],
    "reasonText": "제목·분야에 '게임 공모전' 키워드가 있어요."
+  },
+  {
+   "id": "wevity:112816",
+   "source": "wevity",
+   "title": "2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+   "host": "진도군",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112816",
+   "officialUrl": "https://www.jindo.go.kr/home/main.cs",
+   "applyStart": "2026-12-09",
+   "applyEnd": "2027-02-28",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 150만원",
+   "place": null,
+   "target": "제한없음",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112816",
+     "_detail": {
+      "applyStart": "2026-12-09",
+      "applyEnd": "2027-02-28",
+      "prize": "1천만원이하 · 1등 150만원",
+      "officialUrl": "https://www.jindo.go.kr/home/main.cs",
+      "target": "제한없음"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-12",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'진도군' 지역 한정으로 보여요."
   },
   {
    "id": "devevent:https://bdai.co.kr/lectures/contest/18/",
