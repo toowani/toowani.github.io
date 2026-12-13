@@ -1,103 +1,35 @@
 {
- "generatedAt": "2026-12-12T09:37:27.955Z",
- "today": "2026-12-12",
+ "generatedAt": "2026-12-13T04:29:17.135Z",
+ "today": "2026-12-13",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 40,
-   "fetchedAt": "2026-12-12T09:37:27.804Z"
+   "count": 39,
+   "fetchedAt": "2026-12-13T04:29:16.920Z"
   },
   "hola": {
    "ok": true,
-   "count": 24,
-   "fetchedAt": "2026-12-12T09:37:27.804Z"
+   "count": 23,
+   "fetchedAt": "2026-12-13T04:29:16.920Z"
   },
   "wevity": {
    "ok": true,
-   "count": 31,
-   "fetchedAt": "2026-12-12T09:37:27.804Z"
+   "count": 32,
+   "fetchedAt": "2026-12-13T04:29:16.920Z"
   },
   "devevent": {
    "ok": true,
-   "count": 17,
-   "fetchedAt": "2026-12-12T09:37:27.804Z"
+   "count": 15,
+   "fetchedAt": "2026-12-13T04:29:16.920Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-12T09:37:27.804Z"
+   "fetchedAt": "2026-12-13T04:29:16.920Z"
   }
  },
  "count": 85,
  "items": [
-  {
-   "id": "hola:6b079032bd87a98d6711fad9",
-   "source": "hola",
-   "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
-   "host": "국토안전관리원",
-   "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fad9",
-   "officialUrl": "https://bigtori.kalis.or.kr/contest/ai-idea-contest",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-10",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fad9"
-    },
-    {
-     "source": "devevent",
-     "url": "https://bigtori.kalis.or.kr/contest/ai-idea-contest"
-    }
-   ],
-   "firstSeen": "2026-12-11",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "devevent:https://luma.com/supabase-builder-day-seoul",
-   "source": "devevent",
-   "title": "Supabase Builder Day: Seoul",
-   "host": "Supabase / Dev Korea",
-   "url": "https://luma.com/supabase-builder-day-seoul",
-   "officialUrl": "https://luma.com/supabase-builder-day-seoul",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-10",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "오프라인(서울 강남구)",
-   "target": null,
-   "sourceCategory": "대회, AI",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://luma.com/supabase-builder-day-seoul"
-    }
-   ],
-   "firstSeen": "2026-12-02",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
   {
    "id": "hola:6b0972e5bd87a98d67156da5",
    "source": "hola",
@@ -294,66 +226,35 @@
    "reasonText": "'인천' 지역 한정으로 보여요."
   },
   {
-   "id": "linkareer:368794",
-   "source": "linkareer",
+   "id": "hola:6b16e823acfe427f74a5d61b",
+   "source": "hola",
    "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
-   "host": "해커온",
-   "url": "https://linkareer.com/activity/368794",
+   "host": "HACK:ON(해커온)",
+   "url": "https://holaworld.io/hola-it/6b16e823acfe427f74a5d61b",
    "officialUrl": "https://hackon.kr/e/d0c8a7e5?from=yozm",
    "applyStart": "2026-12-03",
    "applyEnd": "2026-12-12",
-   "postedAt": "2026-12-03",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-08",
    "prize": null,
    "place": "온라인",
-   "target": "대상 제한 없음",
-   "sourceCategory": "과학/공학, 사진/영상/UCC",
+   "target": null,
+   "sourceCategory": "해커톤",
    "tags": [
-    "ai",
     "dev",
-    "video"
+    "ai"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368794"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b16e823acfe427f74a5d61b"
     }
    ],
-   "firstSeen": "2026-12-03",
+   "firstSeen": "2026-12-13",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:367572",
-   "source": "linkareer",
-   "title": "[대상 100만원]   ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
-   "host": "theloginlab | 로그인 연구소",
-   "url": "https://linkareer.com/activity/367572",
-   "officialUrl": "https://theloginlab.co.kr",
-   "applyStart": "2026-11-17",
-   "applyEnd": "2026-12-12",
-   "postedAt": "2026-11-27",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어, 네이밍/슬로건",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367572"
-    }
-   ],
-   "firstSeen": "2026-11-30",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b1aed83407cafc321bc082a",
@@ -503,7 +404,7 @@
    "officialUrl": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142007&mode=view",
    "applyStart": "2026-11-09",
    "applyEnd": "2026-12-13",
-   "postedAt": "2026-11-24",
+   "postedAt": "2026-11-26",
    "prize": "1천만원이하 · 1등 100만원",
    "place": "온라인",
    "target": "대학생, 기타",
@@ -513,10 +414,6 @@
     "video"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/366610"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fadd"
@@ -1884,6 +1781,34 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:366375",
+   "source": "linkareer",
+   "title": "2026 청년 전세사기 피해예방, 예방 아이디어 수기 공모전 「전세사기 ZERO 챌린지」 (~12/31)",
+   "host": "사피엔스4.0",
+   "url": "https://linkareer.com/activity/366375",
+   "officialUrl": "https://www.sapiens.or.kr/zero/",
+   "applyStart": "2026-11-23",
+   "applyEnd": "2026-12-31",
+   "postedAt": "2026-11-23",
+   "prize": null,
+   "place": null,
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "기타",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/366375"
+    }
+   ],
+   "firstSeen": "2026-12-13",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:367475",
    "source": "linkareer",
    "title": "2027 BATCH 공개 오디션 예비 창업자 모집",
@@ -1912,6 +1837,42 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "wevity:112818",
+   "source": "wevity",
+   "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+   "host": "교육부, 한국장학재단",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112818",
+   "officialUrl": "https://dream-challenge.baze.cloud/",
+   "applyStart": "2026-11-24",
+   "applyEnd": "2026-12-31",
+   "postedAt": null,
+   "prize": "3천만원~1천만원 · 1등 500만원",
+   "place": null,
+   "target": "기타",
+   "sourceCategory": "게임/소프트웨어",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112818",
+     "_detail": {
+      "applyStart": "2026-11-24",
+      "applyEnd": "2026-12-31",
+      "prize": "3천만원~1천만원 · 1등 500만원",
+      "officialUrl": "https://dream-challenge.baze.cloud/",
+      "target": "기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-13",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112330",
@@ -2365,6 +2326,37 @@
     "대상 불가"
    ],
    "reasonText": "'대전' 지역 한정으로 보여요. '청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "linkareer:366445",
+   "source": "linkareer",
+   "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
+   "host": "(주)케이미디어진흥원",
+   "url": "https://linkareer.com/activity/366445",
+   "officialUrl": null,
+   "applyStart": "2026-11-23",
+   "applyEnd": "2027-01-07",
+   "postedAt": "2026-11-23",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "사진/영상/UCC, 광고/마케팅",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/366445"
+    }
+   ],
+   "firstSeen": "2026-12-13",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
    "id": "wevity:112723",
