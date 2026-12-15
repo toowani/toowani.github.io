@@ -1,96 +1,35 @@
 {
- "generatedAt": "2026-12-14T14:10:24.847Z",
- "today": "2026-12-14",
+ "generatedAt": "2026-12-15T13:58:25.203Z",
+ "today": "2026-12-15",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 40,
-   "fetchedAt": "2026-12-14T14:10:24.543Z"
+   "count": 38,
+   "fetchedAt": "2026-12-15T13:58:25.010Z"
   },
   "hola": {
    "ok": true,
-   "count": 20,
-   "fetchedAt": "2026-12-14T14:10:24.543Z"
+   "count": 19,
+   "fetchedAt": "2026-12-15T13:58:25.010Z"
   },
   "wevity": {
    "ok": true,
-   "count": 28,
-   "fetchedAt": "2026-12-14T14:10:24.543Z"
+   "count": 26,
+   "fetchedAt": "2026-12-15T13:58:25.010Z"
   },
   "devevent": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-14T14:10:24.543Z"
+   "fetchedAt": "2026-12-15T13:58:25.010Z"
   },
   "kstartup": {
    "ok": true,
    "count": 3,
-   "fetchedAt": "2026-12-14T14:10:24.543Z"
+   "fetchedAt": "2026-12-15T13:58:25.010Z"
   }
  },
- "count": 76,
+ "count": 74,
  "items": [
-  {
-   "id": "hola:6b16e823acfe427f74a5d61b",
-   "source": "hola",
-   "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
-   "host": "HACK:ON(해커온)",
-   "url": "https://holaworld.io/hola-it/6b16e823acfe427f74a5d61b",
-   "officialUrl": "https://hackon.kr/e/d0c8a7e5?from=yozm",
-   "applyStart": "2026-12-03",
-   "applyEnd": "2026-12-12",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-12-08",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b16e823acfe427f74a5d61b"
-    }
-   ],
-   "firstSeen": "2026-12-13",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6b1aed83407cafc321bc082a",
-   "source": "hola",
-   "title": "Ewha Medical Ralphthon🦞 w/ AWS 이화 메디컬 랄프톤",
-   "host": "이화의료아카데미",
-   "url": "https://holaworld.io/hola-it/6b1aed83407cafc321bc082a",
-   "officialUrl": "https://event-us.kr/ewhamedu/event/142038",
-   "applyStart": "2026-12-09",
-   "applyEnd": "2026-12-12",
-   "eventStart": "2026-12-19",
-   "eventEnd": "2026-12-19",
-   "postedAt": "2026-12-11",
-   "prize": null,
-   "place": "오프라인 · 지하2층 컨벤션센터",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b1aed83407cafc321bc082a"
-    }
-   ],
-   "firstSeen": "2026-12-11",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "hola:6b079032bd87a98d6711fadd",
    "source": "hola",
@@ -156,19 +95,21 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "wevity:112299",
-   "source": "wevity",
+   "id": "hola:6aff145a41142deba627938f",
+   "source": "hola",
    "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
    "host": "국토교통부",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112299",
+   "url": "https://holaworld.io/hola-it/6aff145a41142deba627938f",
    "officialUrl": "https://smartcity-ai.kr/",
    "applyStart": "2026-11-16",
    "applyEnd": "2026-12-14",
+   "eventStart": null,
+   "eventEnd": null,
    "postedAt": "2026-11-20",
-   "prize": "1천만원이하 · 1등 300만원",
+   "prize": null,
    "place": "온라인",
-   "target": "제한없음",
-   "sourceCategory": "과학/공학",
+   "target": null,
+   "sourceCategory": "공모전",
    "tags": [
     "ai",
     "dev"
@@ -179,59 +120,42 @@
      "url": "https://holaworld.io/hola-it/6aff145a41142deba627938f"
     },
     {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112299",
-     "_detail": {
-      "applyStart": "2026-11-16",
-      "applyEnd": "2026-12-14",
-      "prize": "1천만원이하 · 1등 300만원",
-      "officialUrl": "https://smartcity-ai.kr/",
-      "target": "제한없음"
-     }
-    },
-    {
      "source": "devevent",
      "url": "https://smartcity-ai.kr/"
     }
    ],
-   "firstSeen": "2026-11-17",
+   "firstSeen": "2026-12-15",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:369648",
-   "source": "linkareer",
-   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
+   "id": "devevent:https://forms.gle/vw5qxDLS2HKqjioB6",
+   "source": "devevent",
+   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
    "host": "서울대학교 ANCHOR 사업단",
-   "url": "https://linkareer.com/activity/369648",
-   "officialUrl": "https://rise.snu.ac.kr/boards/notice?md=v&bbsidx=3796",
+   "url": "https://forms.gle/vw5qxDLS2HKqjioB6",
+   "officialUrl": "https://forms.gle/vw5qxDLS2HKqjioB6",
    "applyStart": "2026-11-30",
    "applyEnd": "2026-12-14",
-   "postedAt": "2026-12-07",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
    "prize": null,
    "place": "오프라인(서울 관악구)",
-   "target": "대학생",
-   "sourceCategory": "과학/공학, 학술",
+   "target": null,
+   "sourceCategory": "대회, AI",
    "tags": [
     "dev",
     "ai"
    ],
    "sources": [
     {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369648"
-    },
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368053"
-    },
-    {
      "source": "devevent",
      "url": "https://forms.gle/vw5qxDLS2HKqjioB6"
     }
    ],
-   "firstSeen": "2026-12-09",
+   "firstSeen": "2026-12-15",
    "grade": "비추천",
    "reasonTags": [
     "지역 불가"
@@ -239,107 +163,34 @@
    "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
-   "id": "wevity:112665",
-   "source": "wevity",
-   "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
-   "host": "국립한국교통대학교 앵커사업단",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112665",
+   "id": "hola:6b0e88ea91095d76f653327b",
+   "source": "hola",
+   "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집 신규",
+   "host": "국립한국교통대학교 앵커사업단 / 국립한국교통대학교 앵커사업단 (운영: 뉴키즈인베스트먼트)",
+   "url": "https://holaworld.io/hola-it/6b0e88ea91095d76f653327b",
    "officialUrl": "https://newkidsinvest.kr/program/flip48-chungju-2026",
    "applyStart": "2026-12-03",
    "applyEnd": "2026-12-14",
-   "postedAt": "2026-12-02",
-   "prize": "1천만원이하 · 1등 200만원",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-01",
+   "prize": null,
    "place": "오프라인 · 온·오프라인",
-   "target": "일반인, 대학생",
-   "sourceCategory": "기획/아이디어",
+   "target": null,
+   "sourceCategory": "해커톤",
    "tags": [
-    "startup",
     "dev"
    ],
    "sources": [
     {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368351"
-    },
-    {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b0e88ea91095d76f653327b"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112665",
-     "_detail": {
-      "applyStart": "2026-12-03",
-      "applyEnd": "2026-12-14",
-      "prize": "1천만원이하 · 1등 200만원",
-      "officialUrl": "https://newkidsinvest.kr/program/flip48-chungju-2026",
-      "target": "일반인, 대학생"
-     }
     }
    ],
-   "firstSeen": "2026-12-02",
+   "firstSeen": "2026-12-15",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:368742",
-   "source": "linkareer",
-   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
-   "host": "디지틀조선",
-   "url": "https://linkareer.com/activity/368742",
-   "officialUrl": null,
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-14",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "사진/영상/UCC, 기획/아이디어",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368742"
-    }
-   ],
-   "firstSeen": "2026-12-03",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'경남' 지역 한정으로 보여요."
-  },
-  {
-   "id": "linkareer:368357",
-   "source": "linkareer",
-   "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
-   "host": "선봄(SEONBOM)",
-   "url": "https://linkareer.com/activity/368357",
-   "officialUrl": null,
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-14",
-   "postedAt": "2026-12-02",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 과학/공학",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368357"
-    }
-   ],
-   "firstSeen": "2026-12-02",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112632",
@@ -1152,6 +1003,35 @@
    "reasonText": "관심 분야(작곡·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:371391",
+   "source": "linkareer",
+   "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
+   "host": "스마트크리에이터",
+   "url": "https://linkareer.com/activity/371391",
+   "officialUrl": null,
+   "applyStart": "2026-12-14",
+   "applyEnd": "2026-12-27",
+   "postedAt": "2026-12-15",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "기획/아이디어, 창업",
+   "tags": [
+    "startup",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371391"
+    }
+   ],
+   "firstSeen": "2026-12-15",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:111222",
    "source": "wevity",
    "title": "NEXMUSE AI Music Video Contest 2027",
@@ -1884,24 +1764,28 @@
    "reasonText": "'대전' 지역 한정으로 보여요. '청소년' 조건이라 지원 대상이 아니에요."
   },
   {
-   "id": "linkareer:370965",
+   "id": "linkareer:371415",
    "source": "linkareer",
-   "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
-   "host": "과학기술정보통신부",
-   "url": "https://linkareer.com/activity/370965",
-   "officialUrl": "https://aifactory.space/ko/competitions/9333",
+   "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+   "host": "(주)인공지능팩토리",
+   "url": "https://linkareer.com/activity/371415",
+   "officialUrl": "https://aifactory.space/ko",
    "applyStart": "2026-12-11",
    "applyEnd": "2027-01-07",
-   "postedAt": "2026-12-14",
+   "postedAt": "2026-12-15",
    "prize": null,
    "place": "온라인",
    "target": "대상 제한 없음",
-   "sourceCategory": "과학/공학",
+   "sourceCategory": "과학/공학, 학술",
    "tags": [
     "ai",
     "dev"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371415"
+    },
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/370965"
@@ -1919,7 +1803,7 @@
      "url": "https://aifactory.space/ko/competitions/9333"
     }
    ],
-   "firstSeen": "2026-12-14",
+   "firstSeen": "2026-12-15",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -2054,6 +1938,35 @@
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:371109",
+   "source": "linkareer",
+   "title": "[왕건카레] 전국 AI 숏폼 공모전",
+   "host": "수라메이커즈",
+   "url": "https://linkareer.com/activity/371109",
+   "officialUrl": "https://www.instagram.com/wanggeon_curry/",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2027-01-11",
+   "postedAt": "2026-12-14",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "광고/마케팅, 사진/영상/UCC",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371109"
+    }
+   ],
+   "firstSeen": "2026-12-15",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:112853",
    "source": "wevity",
    "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
@@ -2129,6 +2042,40 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "hola:6b2032f825e336691f3ccef5",
+   "source": "hola",
+   "title": "Speed Demon II: Golden Gate Grand Prix — 느린 언어 최적화 온라인 해커톤",
+   "host": "Hackathon Raptors",
+   "url": "https://holaworld.io/hola-it/6b2032f825e336691f3ccef5",
+   "officialUrl": "https://speeddemon.dev/2027/kr/",
+   "applyStart": "2026-12-14",
+   "applyEnd": "2027-01-29",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-15",
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b2032f825e336691f3ccef5"
+    },
+    {
+     "source": "devevent",
+     "url": "https://speeddemon.dev/2027/kr/"
+    }
+   ],
+   "firstSeen": "2026-12-15",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:369081",
@@ -2492,36 +2439,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "devevent:https://speeddemon.dev/2027/kr/",
-   "source": "devevent",
-   "title": "Speed Demon II: Golden Gate Grand Prix — 느린 언어 최적화 온라인 해커톤",
-   "host": "Hackathon Raptors",
-   "url": "https://speeddemon.dev/2027/kr/",
-   "officialUrl": "https://speeddemon.dev/2027/kr/",
-   "applyStart": "2027-12-14",
-   "applyEnd": "2028-01-29",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "대회, 기술일반",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://speeddemon.dev/2027/kr/"
-    }
-   ],
-   "firstSeen": "2026-12-14",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b0972e5bd87a98d67156dbd",
