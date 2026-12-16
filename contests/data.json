@@ -1,99 +1,35 @@
 {
- "generatedAt": "2026-12-15T13:58:25.203Z",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-16T08:36:47.459Z",
+ "today": "2026-12-16",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 38,
-   "fetchedAt": "2026-12-15T13:58:25.010Z"
+   "count": 35,
+   "fetchedAt": "2026-12-16T08:36:47.273Z"
   },
   "hola": {
    "ok": true,
-   "count": 19,
-   "fetchedAt": "2026-12-15T13:58:25.010Z"
+   "count": 18,
+   "fetchedAt": "2026-12-16T08:36:47.274Z"
   },
   "wevity": {
    "ok": true,
-   "count": 26,
-   "fetchedAt": "2026-12-15T13:58:25.010Z"
+   "count": 27,
+   "fetchedAt": "2026-12-16T08:36:47.274Z"
   },
   "devevent": {
    "ok": true,
-   "count": 16,
-   "fetchedAt": "2026-12-15T13:58:25.010Z"
+   "count": 15,
+   "fetchedAt": "2026-12-16T08:36:47.274Z"
   },
   "kstartup": {
    "ok": true,
    "count": 3,
-   "fetchedAt": "2026-12-15T13:58:25.010Z"
+   "fetchedAt": "2026-12-16T08:36:47.274Z"
   }
  },
- "count": 74,
+ "count": 72,
  "items": [
-  {
-   "id": "hola:6b079032bd87a98d6711fadd",
-   "source": "hola",
-   "title": "AI x Seoul 혁신 콘텐츠 공모전",
-   "host": "문화예술미디어융합원, 성균관대 앵커사업단 서울앵커센터, AI중심대학사업단",
-   "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fadd",
-   "officialUrl": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142007&mode=view",
-   "applyStart": "2026-11-09",
-   "applyEnd": "2026-12-13",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b079032bd87a98d6711fadd"
-    }
-   ],
-   "firstSeen": "2026-12-14",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "devevent:https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
-   "source": "devevent",
-   "title": "Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)",
-   "host": "Parsewave",
-   "url": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
-   "officialUrl": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
-   "applyStart": "2026-11-24",
-   "applyEnd": "2026-12-13",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "대회, AI",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event"
-    }
-   ],
-   "firstSeen": "2026-12-08",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "hola:6aff145a41142deba627938f",
    "source": "hola",
@@ -193,81 +129,6 @@
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "wevity:112632",
-   "source": "wevity",
-   "title": "상상초월 무비대작전 - 제1회 RAYPLE AI 콘텐츠 공모전",
-   "host": "주식회사 님에이아이(서비스명 : 레이플 RAYPLE)",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112632",
-   "officialUrl": "https://rayple.ai/contest",
-   "applyStart": "2026-11-27",
-   "applyEnd": "2026-12-15",
-   "postedAt": "2026-11-30",
-   "prize": "1천만원이하 · 1등 100만원",
-   "place": null,
-   "target": "일반인, 대학생, 청소년",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367864"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112632",
-     "_detail": {
-      "applyStart": "2026-11-27",
-      "applyEnd": "2026-12-15",
-      "prize": "1천만원이하 · 1등 100만원",
-      "officialUrl": "https://rayple.ai/contest",
-      "target": "일반인, 대학생, 청소년"
-     }
-    }
-   ],
-   "firstSeen": "2026-11-30",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
-  },
-  {
-   "id": "linkareer:367212",
-   "source": "linkareer",
-   "title": "숏만연구소X칼로데이터 AI 제품광고 공모전",
-   "host": "숏만연구소",
-   "url": "https://linkareer.com/activity/367212",
-   "officialUrl": "https://www.instagram.com/short10k_lab/",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-15",
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 사진/영상/UCC",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367212"
-    },
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/366884"
-    }
-   ],
-   "firstSeen": "2026-11-26",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
    "id": "kstartup:179964",
    "source": "kstartup",
    "title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
@@ -304,7 +165,7 @@
    "officialUrl": "https://www.kongzi.co.kr/?c1=2&c2=1511&uid=1497",
    "applyStart": "2026-11-25",
    "applyEnd": "2026-12-16",
-   "postedAt": "2026-11-24",
+   "postedAt": null,
    "prize": "1천만원이하 · 1등 50만원",
    "place": null,
    "target": "제한없음",
@@ -314,10 +175,6 @@
     "video"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/366665"
-    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112528",
@@ -1135,6 +992,42 @@
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "wevity:112945",
+   "source": "wevity",
+   "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
+   "host": "Dobogo (Fana AI)",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112945",
+   "officialUrl": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
+   "applyStart": "2026-12-04",
+   "applyEnd": "2026-12-30",
+   "postedAt": null,
+   "prize": "5천만원~3천만원 · 1등 15,000달러",
+   "place": null,
+   "target": "일반인, 대학생",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112945",
+     "_detail": {
+      "applyStart": "2026-12-04",
+      "applyEnd": "2026-12-30",
+      "prize": "5천만원~3천만원 · 1등 15,000달러",
+      "officialUrl": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
+      "target": "일반인, 대학생"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:111800",
    "source": "wevity",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
@@ -1878,6 +1771,42 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "wevity:112881",
+   "source": "wevity",
+   "title": "제 1회 에임무비 AI 영화 공모전",
+   "host": "에임무비",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112881",
+   "officialUrl": "https://awards.aimmovie.com/",
+   "applyStart": "2026-12-18",
+   "applyEnd": "2027-01-10",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 300만원",
+   "place": null,
+   "target": "일반인, 대학생, 기타",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112881",
+     "_detail": {
+      "applyStart": "2026-12-18",
+      "applyEnd": "2027-01-10",
+      "prize": "1천만원이하 · 1등 300만원",
+      "officialUrl": "https://awards.aimmovie.com/",
+      "target": "일반인, 대학생, 기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:369449",
