@@ -1,197 +1,35 @@
 {
- "generatedAt": "2026-12-16T08:36:47.459Z",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-16T21:05:43.052Z",
+ "today": "2026-12-17",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 35,
-   "fetchedAt": "2026-12-16T08:36:47.273Z"
+   "count": 38,
+   "fetchedAt": "2026-12-16T21:05:42.906Z"
   },
   "hola": {
    "ok": true,
-   "count": 18,
-   "fetchedAt": "2026-12-16T08:36:47.274Z"
+   "count": 16,
+   "fetchedAt": "2026-12-16T21:05:42.907Z"
   },
   "wevity": {
    "ok": true,
-   "count": 27,
-   "fetchedAt": "2026-12-16T08:36:47.274Z"
+   "count": 26,
+   "fetchedAt": "2026-12-16T21:05:42.907Z"
   },
   "devevent": {
    "ok": true,
-   "count": 15,
-   "fetchedAt": "2026-12-16T08:36:47.274Z"
+   "count": 13,
+   "fetchedAt": "2026-12-16T21:05:42.907Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 3,
-   "fetchedAt": "2026-12-16T08:36:47.274Z"
+   "count": 2,
+   "fetchedAt": "2026-12-16T21:05:42.907Z"
   }
  },
- "count": 72,
+ "count": 68,
  "items": [
-  {
-   "id": "hola:6aff145a41142deba627938f",
-   "source": "hola",
-   "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-   "host": "국토교통부",
-   "url": "https://holaworld.io/hola-it/6aff145a41142deba627938f",
-   "officialUrl": "https://smartcity-ai.kr/",
-   "applyStart": "2026-11-16",
-   "applyEnd": "2026-12-14",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-20",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6aff145a41142deba627938f"
-    },
-    {
-     "source": "devevent",
-     "url": "https://smartcity-ai.kr/"
-    }
-   ],
-   "firstSeen": "2026-12-15",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "devevent:https://forms.gle/vw5qxDLS2HKqjioB6",
-   "source": "devevent",
-   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
-   "host": "서울대학교 ANCHOR 사업단",
-   "url": "https://forms.gle/vw5qxDLS2HKqjioB6",
-   "officialUrl": "https://forms.gle/vw5qxDLS2HKqjioB6",
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-14",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "오프라인(서울 관악구)",
-   "target": null,
-   "sourceCategory": "대회, AI",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://forms.gle/vw5qxDLS2HKqjioB6"
-    }
-   ],
-   "firstSeen": "2026-12-15",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "hola:6b0e88ea91095d76f653327b",
-   "source": "hola",
-   "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집 신규",
-   "host": "국립한국교통대학교 앵커사업단 / 국립한국교통대학교 앵커사업단 (운영: 뉴키즈인베스트먼트)",
-   "url": "https://holaworld.io/hola-it/6b0e88ea91095d76f653327b",
-   "officialUrl": "https://newkidsinvest.kr/program/flip48-chungju-2026",
-   "applyStart": "2026-12-03",
-   "applyEnd": "2026-12-14",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-12-01",
-   "prize": null,
-   "place": "오프라인 · 온·오프라인",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b0e88ea91095d76f653327b"
-    }
-   ],
-   "firstSeen": "2026-12-15",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "kstartup:179964",
-   "source": "kstartup",
-   "title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
-   "host": "(주) 콜즈다이나믹스",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964",
-   "officialUrl": null,
-   "applyStart": "2026-12-05",
-   "applyEnd": "2026-12-16",
-   "postedAt": "2026-12-07",
-   "prize": null,
-   "place": null,
-   "target": null,
-   "sourceCategory": "민간, 행사ㆍ네트워크",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "kstartup",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964"
-    }
-   ],
-   "firstSeen": "2026-12-07",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112528",
-   "source": "wevity",
-   "title": "제1회 AI 영상 공모전 (AI가 상상하는 중국) (내용변경)",
-   "host": "공자아카데미㈜",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112528",
-   "officialUrl": "https://www.kongzi.co.kr/?c1=2&c2=1511&uid=1497",
-   "applyStart": "2026-11-25",
-   "applyEnd": "2026-12-16",
-   "postedAt": null,
-   "prize": "1천만원이하 · 1등 50만원",
-   "place": null,
-   "target": "제한없음",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112528",
-     "_detail": {
-      "applyStart": "2026-11-25",
-      "applyEnd": "2026-12-16",
-      "prize": "1천만원이하 · 1등 50만원",
-      "officialUrl": "https://www.kongzi.co.kr/?c1=2&c2=1511&uid=1497",
-      "target": "제한없음"
-     }
-    }
-   ],
-   "firstSeen": "2026-11-24",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "linkareer:370903",
    "source": "linkareer",
@@ -523,6 +361,35 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(랩·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:371730",
+   "source": "linkareer",
+   "title": "2027 K-IBC 대학생 국제 창업 경진대회",
+   "host": "국제지도자연합",
+   "url": "https://linkareer.com/activity/371730",
+   "officialUrl": null,
+   "applyStart": "2026-12-16",
+   "applyEnd": "2026-12-20",
+   "postedAt": "2026-12-16",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "기획/아이디어, 창업",
+   "tags": [
+    "startup",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371730"
+    }
+   ],
+   "firstSeen": "2026-12-17",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112810",
@@ -1000,7 +867,7 @@
    "officialUrl": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
    "applyStart": "2026-12-04",
    "applyEnd": "2026-12-30",
-   "postedAt": null,
+   "postedAt": "2026-12-16",
    "prize": "5천만원~3천만원 · 1등 15,000달러",
    "place": null,
    "target": "일반인, 대학생",
@@ -1010,6 +877,10 @@
     "video"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371712"
+    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112945",
@@ -1667,7 +1538,7 @@
    "applyEnd": "2027-01-07",
    "postedAt": "2026-12-15",
    "prize": null,
-   "place": "온라인",
+   "place": "오프라인 · ",
    "target": "대상 제한 없음",
    "sourceCategory": "과학/공학, 학술",
    "tags": [
@@ -1682,6 +1553,10 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/370965"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b22d5a879cc89a667ac822c"
     },
     {
      "source": "hola",
@@ -1781,7 +1656,7 @@
    "officialUrl": "https://awards.aimmovie.com/",
    "applyStart": "2026-12-18",
    "applyEnd": "2027-01-10",
-   "postedAt": null,
+   "postedAt": "2026-12-16",
    "prize": "1천만원이하 · 1등 300만원",
    "place": null,
    "target": "일반인, 대학생, 기타",
@@ -1791,6 +1666,10 @@
     "video"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371727"
+    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112881",
