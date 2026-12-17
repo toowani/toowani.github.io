@@ -1,92 +1,35 @@
 {
- "generatedAt": "2026-12-17T13:09:33.932Z",
- "today": "2026-12-17",
+ "generatedAt": "2026-12-17T22:07:56.278Z",
+ "today": "2026-12-18",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 36,
-   "fetchedAt": "2026-12-17T13:09:33.608Z"
+   "fetchedAt": "2026-12-17T22:07:56.170Z"
   },
   "hola": {
    "ok": true,
-   "count": 16,
-   "fetchedAt": "2026-12-17T13:09:33.608Z"
+   "count": 17,
+   "fetchedAt": "2026-12-17T22:07:56.170Z"
   },
   "wevity": {
    "ok": true,
    "count": 28,
-   "fetchedAt": "2026-12-17T13:09:33.608Z"
+   "fetchedAt": "2026-12-17T22:07:56.170Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-17T13:09:33.608Z"
+   "fetchedAt": "2026-12-17T22:07:56.170Z"
   },
   "kstartup": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-17T13:09:33.608Z"
+   "fetchedAt": "2026-12-17T22:07:56.170Z"
   }
  },
  "count": 69,
  "items": [
-  {
-   "id": "linkareer:370903",
-   "source": "linkareer",
-   "title": "ax해커톤 1기",
-   "host": "나무서원(홈그라운드247)",
-   "url": "https://linkareer.com/activity/370903",
-   "officialUrl": "https://homeground247.co.kr/",
-   "applyStart": "2026-12-13",
-   "applyEnd": "2026-12-17",
-   "postedAt": "2026-12-13",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370903"
-    }
-   ],
-   "firstSeen": "2026-12-14",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:370296",
-   "source": "linkareer",
-   "title": "HAIRSTRO 숏폼 챌린지 공모전",
-   "host": "한국테라케어",
-   "url": "https://linkareer.com/activity/370296",
-   "officialUrl": null,
-   "applyStart": "2026-12-09",
-   "applyEnd": "2026-12-17",
-   "postedAt": "2026-12-09",
-   "prize": null,
-   "place": null,
-   "target": "대학생, 직장인/일반인",
-   "sourceCategory": "사진/영상/UCC",
-   "tags": [
-    "dev",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370296"
-    }
-   ],
-   "firstSeen": "2026-12-10",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "linkareer:370494",
    "source": "linkareer",
@@ -404,6 +347,35 @@
     "분야 확인 필요"
    ],
    "reasonText": "'게임잼' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
+  },
+  {
+   "id": "linkareer:372080",
+   "source": "linkareer",
+   "title": "감다쌀 릴스 챌린지",
+   "host": "사단법인 한국쌀산업연합회",
+   "url": "https://linkareer.com/activity/372080",
+   "officialUrl": null,
+   "applyStart": "2026-12-18",
+   "applyEnd": "2026-12-20",
+   "postedAt": "2026-12-18",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "사진/영상/UCC",
+   "tags": [
+    "dev",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/372080"
+    }
+   ],
+   "firstSeen": "2026-12-18",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112685",
@@ -1525,9 +1497,9 @@
    "officialUrl": "https://challenge.deepx.ai",
    "applyStart": "2026-12-28",
    "applyEnd": "2027-01-08",
-   "postedAt": null,
+   "postedAt": "2026-12-18",
    "prize": "5천만원~3천만원 · 1등 1,000만원",
-   "place": null,
+   "place": "오프라인 · 온·오프라인",
    "target": "대학생",
    "sourceCategory": "웹/모바일/IT",
    "tags": [
@@ -1535,6 +1507,10 @@
     "dev"
    ],
    "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b24290279cc89a667af007e"
+    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112961",
@@ -2147,6 +2123,34 @@
     "분야 불일치"
    ],
    "reasonText": "제목·분야에 '공예' 키워드가 있어요."
+  },
+  {
+   "id": "linkareer:372077",
+   "source": "linkareer",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "host": "컴투스",
+   "url": "https://linkareer.com/activity/372077",
+   "officialUrl": null,
+   "applyStart": "2026-12-18",
+   "applyEnd": "2027-02-25",
+   "postedAt": "2026-12-18",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "캐릭터/만화/게임",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/372077"
+    }
+   ],
+   "firstSeen": "2026-12-18",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112650",
