@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-17T05:54:56.422Z",
+ "generatedAt": "2026-12-17T13:09:33.932Z",
  "today": "2026-12-17",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 38,
-   "fetchedAt": "2026-12-17T05:54:56.198Z"
+   "count": 36,
+   "fetchedAt": "2026-12-17T13:09:33.608Z"
   },
   "hola": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-17T05:54:56.198Z"
+   "fetchedAt": "2026-12-17T13:09:33.608Z"
   },
   "wevity": {
    "ok": true,
-   "count": 26,
-   "fetchedAt": "2026-12-17T05:54:56.198Z"
+   "count": 28,
+   "fetchedAt": "2026-12-17T13:09:33.608Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-17T05:54:56.198Z"
+   "fetchedAt": "2026-12-17T13:09:33.608Z"
   },
   "kstartup": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-17T05:54:56.198Z"
+   "fetchedAt": "2026-12-17T13:09:33.608Z"
   }
  },
- "count": 68,
+ "count": 69,
  "items": [
   {
    "id": "linkareer:370903",
@@ -118,34 +118,6 @@
    "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
-   "id": "linkareer:367143",
-   "source": "linkareer",
-   "title": "2026 YUnicorn 지역문제발굴 및 해결사례 공모전",
-   "host": "더컴퍼니씨 협동조합(The Company C)",
-   "url": "https://linkareer.com/activity/367143",
-   "officialUrl": "https://thecompanyc.com/",
-   "applyStart": "2026-11-26",
-   "applyEnd": "2026-12-18",
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "창업, 기타",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367143"
-    }
-   ],
-   "firstSeen": "2026-11-26",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
    "id": "devevent:https://www.craftora.tech/hackathons/children-in-stem/",
    "source": "devevent",
    "title": "Children in STEM · Online Hackathon",
@@ -221,7 +193,7 @@
    "officialUrl": "https://www.ybmbooksam.com/s/i8g",
    "applyStart": "2026-11-26",
    "applyEnd": "2026-12-20",
-   "postedAt": "2026-11-26",
+   "postedAt": null,
    "prize": "1천만원이하 · 1등 100만원",
    "place": null,
    "target": "일반인, 대학생, 청소년",
@@ -231,10 +203,6 @@
     "video"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367363"
-    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112629",
@@ -621,6 +589,37 @@
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:371971",
+   "source": "linkareer",
+   "title": "세종사이버대학교 유튜버학과 AI숏폼 공모전",
+   "host": "세종사이버대 유튜버학과",
+   "url": "https://linkareer.com/activity/371971",
+   "officialUrl": "https://ce.sjcu.ac.kr/youtuber/news/notice.do?articleNo=141682&mode=view&utm_source=chatgpt.com",
+   "applyStart": "2026-12-07",
+   "applyEnd": "2026-12-21",
+   "postedAt": "2026-12-17",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "기획/아이디어",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371971"
+    }
+   ],
+   "firstSeen": "2026-12-17",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'세종' 지역 한정으로 보여요."
+  },
+  {
    "id": "wevity:112766",
    "source": "wevity",
    "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
@@ -882,6 +881,10 @@
      "url": "https://linkareer.com/activity/371712"
     },
     {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371697"
+    },
+    {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112945",
      "_detail": {
@@ -999,36 +1002,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:367475",
-   "source": "linkareer",
-   "title": "2027 BATCH 공개 오디션 예비 창업자 모집",
-   "host": "창업천재단 주식회사",
-   "url": "https://linkareer.com/activity/367475",
-   "officialUrl": "https://startupgenius.xyz/audition",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-31",
-   "postedAt": "2026-11-27",
-   "prize": null,
-   "place": null,
-   "target": "청소년, 대학생",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367475"
-    }
-   ],
-   "firstSeen": "2026-11-27",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "wevity:112818",
@@ -1456,39 +1429,6 @@
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:367347",
-   "source": "linkareer",
-   "title": "[Newtake x AI-Kive] 뉴테이크 AI 영상 공모전 ― NEW TAKE ON AI",
-   "host": "(주)스튜디오프리윌루전",
-   "url": "https://linkareer.com/activity/367347",
-   "officialUrl": "https://aikive.com/",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2027-01-05",
-   "postedAt": "2026-11-26",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "광고/마케팅, 사진/영상/UCC",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367347"
-    },
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/367286"
-    }
-   ],
-   "firstSeen": "2026-11-27",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
    "id": "wevity:111713",
    "source": "wevity",
    "title": "[방송미디어통신위원회] 제12회 한국문화AI영상대전",
@@ -1572,6 +1512,42 @@
     }
    ],
    "firstSeen": "2026-12-15",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "wevity:112961",
+   "source": "wevity",
+   "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+   "host": "(주)딥엑스",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112961",
+   "officialUrl": "https://challenge.deepx.ai",
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-08",
+   "postedAt": null,
+   "prize": "5천만원~3천만원 · 1등 1,000만원",
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "웹/모바일/IT",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112961",
+     "_detail": {
+      "applyStart": "2026-12-28",
+      "applyEnd": "2027-01-08",
+      "prize": "5천만원~3천만원 · 1등 1,000만원",
+      "officialUrl": "https://challenge.deepx.ai",
+      "target": "대학생"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-17",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -1775,6 +1751,44 @@
    "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "wevity:112974",
+   "source": "wevity",
+   "title": "GenRank.com 개발·영상 공모전 2027",
+   "host": "주식회사 어크로스",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112974",
+   "officialUrl": "https://www.genrank.com/ko-kr/contest",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2027-01-11",
+   "postedAt": null,
+   "prize": "3천만원~1천만원 · 1등 300만원",
+   "place": null,
+   "target": "일반인, 대학생, 청소년",
+   "sourceCategory": "게임/소프트웨어",
+   "tags": [
+    "dev",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112974",
+     "_detail": {
+      "applyStart": "2026-12-21",
+      "applyEnd": "2027-01-11",
+      "prize": "3천만원~1천만원 · 1등 300만원",
+      "officialUrl": "https://www.genrank.com/ko-kr/contest",
+      "target": "일반인, 대학생, 청소년"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-17",
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
    "id": "wevity:112853",
    "source": "wevity",
    "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
@@ -1813,6 +1827,35 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:371394",
+   "source": "linkareer",
+   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+   "host": "키움증권",
+   "url": "https://linkareer.com/activity/371394",
+   "officialUrl": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0",
+   "applyStart": "2026-12-17",
+   "applyEnd": "2027-01-22",
+   "postedAt": "2026-12-15",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "과학/공학, 기획/아이디어",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371394"
+    }
+   ],
+   "firstSeen": "2026-12-17",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112714",
