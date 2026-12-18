@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-18T05:26:29.460Z",
+ "generatedAt": "2026-12-18T12:49:26.696Z",
  "today": "2026-12-18",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 38,
-   "fetchedAt": "2026-12-18T05:26:29.058Z"
+   "fetchedAt": "2026-12-18T12:49:26.512Z"
   },
   "hola": {
    "ok": true,
    "count": 17,
-   "fetchedAt": "2026-12-18T05:26:29.058Z"
+   "fetchedAt": "2026-12-18T12:49:26.512Z"
   },
   "wevity": {
    "ok": true,
-   "count": 28,
-   "fetchedAt": "2026-12-18T05:26:29.058Z"
+   "count": 30,
+   "fetchedAt": "2026-12-18T12:49:26.512Z"
   },
   "devevent": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-18T05:26:29.058Z"
+   "fetchedAt": "2026-12-18T12:49:26.512Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 3,
-   "fetchedAt": "2026-12-18T05:26:29.058Z"
+   "count": 4,
+   "fetchedAt": "2026-12-18T12:49:26.512Z"
   }
  },
- "count": 76,
+ "count": 78,
  "items": [
   {
    "id": "linkareer:370494",
@@ -696,6 +696,34 @@
     "지역 불가"
    ],
    "reasonText": "'부산' 지역 한정으로 보여요."
+  },
+  {
+   "id": "kstartup:180005",
+   "source": "kstartup",
+   "title": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집",
+   "host": "주식회사 내비온",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
+   "officialUrl": null,
+   "applyStart": "2026-12-16",
+   "applyEnd": "2026-12-23",
+   "postedAt": "2026-12-18",
+   "prize": null,
+   "place": null,
+   "target": null,
+   "sourceCategory": "민간, 행사ㆍ네트워크",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005"
+    }
+   ],
+   "firstSeen": "2026-12-18",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:370823",
@@ -1537,6 +1565,10 @@
    "sources": [
     {
      "source": "linkareer",
+     "url": "https://linkareer.com/activity/372277"
+    },
+    {
+     "source": "linkareer",
      "url": "https://linkareer.com/activity/372187"
     },
     {
@@ -1799,6 +1831,44 @@
     }
    ],
    "firstSeen": "2026-12-17",
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "wevity:112993",
+   "source": "wevity",
+   "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+   "host": "(주)아캐인",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112993",
+   "officialUrl": "https://vivid.ing/contest?utm_source=wevity&utm_medium=referral&utm_campaign=vivid_contest_2_5",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2027-01-11",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 50만원",
+   "place": null,
+   "target": "일반인, 대학생, 청소년",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112993",
+     "_detail": {
+      "applyStart": "2026-12-21",
+      "applyEnd": "2027-01-11",
+      "prize": "1천만원이하 · 1등 50만원",
+      "officialUrl": "https://vivid.ing/contest?utm_source=wevity&utm_medium=referral&utm_campaign=vivid_contest_2_5",
+      "target": "일반인, 대학생, 청소년"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-18",
    "grade": "비추천",
    "reasonTags": [
     "대상 불가"
@@ -2258,19 +2328,19 @@
    "reasonText": "제목·분야에 '공예' 키워드가 있어요."
   },
   {
-   "id": "linkareer:372077",
-   "source": "linkareer",
-   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "id": "wevity:112947",
+   "source": "wevity",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
-   "url": "https://linkareer.com/activity/372077",
-   "officialUrl": null,
-   "applyStart": "2026-12-18",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112947",
+   "officialUrl": "https://contest.com2us.com/gamecontest/guide",
+   "applyStart": "2026-12-23",
    "applyEnd": "2027-02-25",
    "postedAt": "2026-12-18",
-   "prize": null,
+   "prize": "5천만원~3천만원 · 1등 2,000만원",
    "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "캐릭터/만화/게임",
+   "target": "일반인, 대학생, 청소년, 기타",
+   "sourceCategory": "게임/소프트웨어",
    "tags": [
     "dev"
    ],
@@ -2278,12 +2348,25 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/372077"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112947",
+     "_detail": {
+      "applyStart": "2026-12-23",
+      "applyEnd": "2027-02-25",
+      "prize": "5천만원~3천만원 · 1등 2,000만원",
+      "officialUrl": "https://contest.com2us.com/gamecontest/guide",
+      "target": "일반인, 대학생, 청소년, 기타"
+     }
     }
    ],
    "firstSeen": "2026-12-18",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "wevity:112650",
