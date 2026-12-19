@@ -115,7 +115,7 @@
   const words = [ // 29~35자로 길이를 비슷하게 맞춤
     'my handle is @toowani everywhere', 'building llm agents & ai products', 'making hip-hop & electronic music',
     'into forward-deployed engineering', 'studying EECS at GIST in gwangju', 'rapper & producer in party-for-life',
-    'research intern at IRR lab in 2026', 'two-time hackathon award winner', 'half on land, half in water 🐊'];
+    'research intern at IRR lab in 2026', 'three-time hackathon award winner', 'half on land, half in water 🐊'];
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   (async () => {
     for (let i = 0; ; i = (i + 1) % words.length) {
