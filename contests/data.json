@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-19T12:12:33.337Z",
- "today": "2026-12-19",
+ "generatedAt": "2026-12-19T17:07:32.306Z",
+ "today": "2026-12-20",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 37,
-   "fetchedAt": "2026-12-19T12:12:33.187Z"
+   "count": 38,
+   "fetchedAt": "2026-12-19T17:07:32.165Z"
   },
   "hola": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-19T12:12:33.187Z"
+   "fetchedAt": "2026-12-19T17:07:32.165Z"
   },
   "wevity": {
    "ok": true,
    "count": 31,
-   "fetchedAt": "2026-12-19T12:12:33.187Z"
+   "fetchedAt": "2026-12-19T17:07:32.165Z"
   },
   "devevent": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-19T12:12:33.187Z"
+   "fetchedAt": "2026-12-19T17:07:32.165Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-19T12:12:33.187Z"
+   "fetchedAt": "2026-12-19T17:07:32.165Z"
   }
  },
  "count": 78,
@@ -136,27 +136,29 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
-   "id": "hola:6b0e874b91095d76f6532a58",
-   "source": "hola",
+   "id": "linkareer:368058",
+   "source": "linkareer",
    "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
-   "host": "매일경제 / 고투엑스(GotoX)",
-   "url": "https://holaworld.io/hola-it/6b0e874b91095d76f6532a58",
-   "officialUrl": "https://challenge.vibe-x.app/entrys",
+   "host": "주식회사 고투엑스코리아",
+   "url": "https://linkareer.com/activity/368058",
+   "officialUrl": "https://challenge.aladdinx.app/int",
    "applyStart": "2026-12-01",
    "applyEnd": "2026-12-20",
-   "eventStart": null,
-   "eventEnd": null,
    "postedAt": "2026-12-01",
    "prize": null,
    "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
+   "target": "대상 제한 없음",
+   "sourceCategory": "광고/마케팅, 기획/아이디어",
    "tags": [
     "ai",
     "dev",
     "startup"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/368058"
+    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b0e874b91095d76f6532a58"
@@ -166,7 +168,7 @@
      "url": "https://challenge.vibe-x.app/entrys"
     }
    ],
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-20",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
