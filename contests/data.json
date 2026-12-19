@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-19T05:16:12.210Z",
+ "generatedAt": "2026-12-19T12:12:33.337Z",
  "today": "2026-12-19",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 37,
-   "fetchedAt": "2026-12-19T05:16:12.006Z"
+   "fetchedAt": "2026-12-19T12:12:33.187Z"
   },
   "hola": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-19T05:16:12.006Z"
+   "fetchedAt": "2026-12-19T12:12:33.187Z"
   },
   "wevity": {
    "ok": true,
-   "count": 30,
-   "fetchedAt": "2026-12-19T05:16:12.006Z"
+   "count": 31,
+   "fetchedAt": "2026-12-19T12:12:33.187Z"
   },
   "devevent": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-19T05:16:12.006Z"
+   "fetchedAt": "2026-12-19T12:12:33.187Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-19T05:16:12.006Z"
+   "fetchedAt": "2026-12-19T12:12:33.187Z"
   }
  },
- "count": 77,
+ "count": 78,
  "items": [
   {
    "id": "devevent:https://www.craftora.tech/hackathons/children-in-stem/",
@@ -1879,6 +1879,42 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "wevity:112965",
+   "source": "wevity",
+   "title": "왕건카레 AI 숏폼 공모전",
+   "host": "왕건카레",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112965",
+   "officialUrl": "https://www.instagram.com/wanggeon_curry/p/Dg87BG2JiQP/",
+   "applyStart": "2026-12-15",
+   "applyEnd": "2027-01-11",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 100만원",
+   "place": null,
+   "target": "제한없음",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112965",
+     "_detail": {
+      "applyStart": "2026-12-15",
+      "applyEnd": "2027-01-11",
+      "prize": "1천만원이하 · 1등 100만원",
+      "officialUrl": "https://www.instagram.com/wanggeon_curry/p/Dg87BG2JiQP/",
+      "target": "제한없음"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-19",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:372184",
