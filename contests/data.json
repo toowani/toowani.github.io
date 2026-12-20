@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-20T12:20:26.981Z",
- "today": "2026-12-20",
+ "generatedAt": "2026-12-20T21:38:28.831Z",
+ "today": "2026-12-21",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 38,
-   "fetchedAt": "2026-12-20T12:20:26.762Z"
+   "count": 33,
+   "fetchedAt": "2026-12-20T21:38:28.511Z"
   },
   "hola": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-20T12:20:26.762Z"
+   "fetchedAt": "2026-12-20T21:38:28.511Z"
   },
   "wevity": {
    "ok": true,
-   "count": 31,
-   "fetchedAt": "2026-12-20T12:20:26.762Z"
+   "count": 26,
+   "fetchedAt": "2026-12-20T21:38:28.511Z"
   },
   "devevent": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-20T12:20:26.762Z"
+   "fetchedAt": "2026-12-20T21:38:28.511Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-20T12:20:26.762Z"
+   "fetchedAt": "2026-12-20T21:38:28.511Z"
   }
  },
- "count": 78,
+ "count": 72,
  "items": [
   {
    "id": "devevent:https://www.craftora.tech/hackathons/children-in-stem/",
@@ -98,67 +98,27 @@
    "reasonText": "'서울' 지역 한정으로 보여요."
   },
   {
-   "id": "wevity:112629",
-   "source": "wevity",
-   "title": "[YBM] 수능 영어 부스터 AI영상 공모전",
-   "host": "YBM]",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112629",
-   "officialUrl": "https://www.ybmbooksam.com/s/i8g",
-   "applyStart": "2026-11-26",
-   "applyEnd": "2026-12-20",
-   "postedAt": null,
-   "prize": "1천만원이하 · 1등 100만원",
-   "place": null,
-   "target": "일반인, 대학생, 청소년",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112629",
-     "_detail": {
-      "applyStart": "2026-11-26",
-      "applyEnd": "2026-12-20",
-      "prize": "1천만원이하 · 1등 100만원",
-      "officialUrl": "https://www.ybmbooksam.com/s/i8g",
-      "target": "일반인, 대학생, 청소년"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
-  },
-  {
-   "id": "linkareer:368058",
-   "source": "linkareer",
+   "id": "hola:6b0e874b91095d76f6532a58",
+   "source": "hola",
    "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
-   "host": "주식회사 고투엑스코리아",
-   "url": "https://linkareer.com/activity/368058",
-   "officialUrl": "https://challenge.aladdinx.app/int",
+   "host": "매일경제 / 고투엑스(GotoX)",
+   "url": "https://holaworld.io/hola-it/6b0e874b91095d76f6532a58",
+   "officialUrl": "https://challenge.vibe-x.app/entrys",
    "applyStart": "2026-12-01",
    "applyEnd": "2026-12-20",
+   "eventStart": null,
+   "eventEnd": null,
    "postedAt": "2026-12-01",
    "prize": null,
    "place": "온라인",
-   "target": "대상 제한 없음",
-   "sourceCategory": "광고/마케팅, 기획/아이디어",
+   "target": null,
+   "sourceCategory": "공모전",
    "tags": [
     "ai",
     "dev",
     "startup"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368058"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b0e874b91095d76f6532a58"
@@ -168,243 +128,27 @@
      "url": "https://challenge.vibe-x.app/entrys"
     }
    ],
-   "firstSeen": "2026-12-20",
+   "firstSeen": "2026-12-21",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "wevity:112277",
-   "source": "wevity",
-   "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
-   "host": "saaskr",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112277",
-   "officialUrl": "https://game.saaskr.com/awards",
-   "applyStart": "2026-10-20",
-   "applyEnd": "2026-12-20",
-   "postedAt": null,
-   "prize": "다양한 혜택",
-   "place": null,
-   "target": "일반인, 대학생, 청소년",
-   "sourceCategory": "게임/소프트웨어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112277",
-     "_detail": {
-      "applyStart": "2026-10-20",
-      "applyEnd": "2026-12-20",
-      "prize": "다양한 혜택",
-      "officialUrl": "https://game.saaskr.com/awards",
-      "target": "일반인, 대학생, 청소년"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
-  },
-  {
-   "id": "linkareer:370362",
-   "source": "linkareer",
-   "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
-   "host": "호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
-   "url": "https://linkareer.com/activity/370362",
-   "officialUrl": "https://forms.gle/zziMGLmTNeZjZqwPA",
-   "applyStart": "2026-12-10",
-   "applyEnd": "2026-12-20",
-   "postedAt": "2026-12-10",
-   "prize": null,
-   "place": null,
-   "target": "대학생, 직장인/일반인",
-   "sourceCategory": "기획/아이디어, 과학/공학",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370362"
-    },
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370280"
-    }
-   ],
-   "firstSeen": "2026-12-10",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(랩·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:371730",
-   "source": "linkareer",
-   "title": "2027 K-IBC 대학생 국제 창업 경진대회",
-   "host": "국제지도자연합",
-   "url": "https://linkareer.com/activity/371730",
-   "officialUrl": null,
-   "applyStart": "2026-12-16",
-   "applyEnd": "2026-12-20",
-   "postedAt": "2026-12-16",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어, 창업",
-   "tags": [
-    "startup",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/371730"
-    }
-   ],
-   "firstSeen": "2026-12-17",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112810",
-   "source": "wevity",
-   "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
-   "host": "베이글코드",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
-   "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2026-12-20",
-   "postedAt": "2026-12-11",
-   "prize": "3천만원~1천만원 · 1등 500만원",
-   "place": "온라인",
-   "target": "기타",
-   "sourceCategory": "게임/소프트웨어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370690"
-    },
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b1c401c407cafc321be7327"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
-     "_detail": {
-      "applyStart": "2026-12-07",
-      "applyEnd": "2026-12-20",
-      "prize": "3천만원~1천만원 · 1등 500만원",
-      "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
-      "target": "기타"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "확인 필요",
-   "reasonTags": [
-    "분야 확인 필요"
-   ],
-   "reasonText": "'게임잼' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
-  },
-  {
-   "id": "linkareer:372080",
-   "source": "linkareer",
-   "title": "감다쌀 릴스 챌린지",
-   "host": "사단법인 한국쌀산업연합회",
-   "url": "https://linkareer.com/activity/372080",
-   "officialUrl": null,
-   "applyStart": "2026-12-18",
-   "applyEnd": "2026-12-20",
-   "postedAt": "2026-12-18",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "사진/영상/UCC",
-   "tags": [
-    "dev",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/372080"
-    }
-   ],
-   "firstSeen": "2026-12-18",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112685",
-   "source": "wevity",
-   "title": "더마드라이 AI디어 영상 광고 공모전",
-   "host": "(주)트루석세스헬스앤메디컬",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112685",
-   "officialUrl": "https://smartstore.naver.com/dermadry",
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-20",
-   "postedAt": "2026-12-02",
-   "prize": "1천만원이하 · 1등 200만원",
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368649"
-    },
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368456"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112685",
-     "_detail": {
-      "applyStart": "2026-12-02",
-      "applyEnd": "2026-12-20",
-      "prize": "1천만원이하 · 1등 200만원",
-      "officialUrl": "https://smartstore.naver.com/dermadry",
-      "target": "대학생"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112285",
-   "source": "wevity",
+   "id": "hola:6aff149a41142deba62794f0",
+   "source": "hola",
    "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
    "host": "세종사이버대학교",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112285",
+   "url": "https://holaworld.io/hola-it/6aff149a41142deba62794f0",
    "officialUrl": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "applyStart": "2026-11-23",
    "applyEnd": "2026-12-20",
+   "eventStart": null,
+   "eventEnd": null,
    "postedAt": "2026-11-20",
-   "prize": "1천만원이하 · 1등 200만원",
+   "prize": null,
    "place": "온라인",
-   "target": "제한없음",
-   "sourceCategory": "웹/모바일/IT",
+   "target": null,
+   "sourceCategory": "공모전",
    "tags": [
     "ai"
    ],
@@ -412,20 +156,9 @@
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6aff149a41142deba62794f0"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112285",
-     "_detail": {
-      "applyStart": "2026-11-23",
-      "applyEnd": "2026-12-20",
-      "prize": "1천만원이하 · 1등 200만원",
-      "officialUrl": "https://www.sjcu.ac.kr/aispark/main/index.asp",
-      "target": "제한없음"
-     }
     }
    ],
-   "firstSeen": "2026-12-19",
+   "firstSeen": "2026-12-21",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -753,6 +486,41 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:370690",
+   "source": "linkareer",
+   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+   "host": "베이글코드",
+   "url": "https://linkareer.com/activity/370690",
+   "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
+   "applyStart": "2026-12-07",
+   "applyEnd": "2026-12-27",
+   "postedAt": "2026-12-11",
+   "prize": null,
+   "place": "온라인",
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "캐릭터/만화/게임, 과학/공학",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/370690"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b1c401c407cafc321be7327"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "grade": "확인 필요",
+   "reasonTags": [
+    "분야 확인 필요"
+   ],
+   "reasonText": "'게임잼' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
   },
   {
    "id": "wevity:111222",
