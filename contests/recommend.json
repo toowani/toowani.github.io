@@ -1,80 +1,68 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "items": [
+  {
+   "id": "wevity:112945",
+   "score": 9,
+   "grade": "추천",
+   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 8일, 상금·지원금 안내 있음."
+  },
+  {
+   "id": "linkareer:371963",
+   "score": 8,
+   "grade": "추천",
+   "reasonText": "창업 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 12일."
+  },
   {
    "id": "wevity:112723",
    "score": 8,
    "grade": "추천",
-   "reasonText": "숏폼·AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 20일, 상금·지원금 안내 있음."
+   "reasonText": "숏폼·AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 19일, 상금·지원금 안내 있음."
   },
   {
    "id": "wevity:112965",
    "score": 8,
    "grade": "추천",
-   "reasonText": "숏폼·AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 21일, 상금·지원금 안내 있음."
+   "reasonText": "숏폼·AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 20일, 상금·지원금 안내 있음."
   },
   {
-   "id": "linkareer:371109",
-   "score": 8,
-   "grade": "추천",
-   "reasonText": "숏폼·AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 21일."
-  },
-  {
-   "id": "wevity:112853",
+   "id": "linkareer:368880",
    "score": 7,
    "grade": "추천",
-   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 상금·지원금 안내 있음."
-  },
-  {
-   "id": "linkareer:370823",
-   "score": 7,
-   "grade": "추천",
-   "reasonText": "작곡·AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 4일."
-  },
-  {
-   "id": "wevity:112961",
-   "score": 7,
-   "grade": "추천",
-   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 18일, 상금·지원금 안내 있음."
-  },
-  {
-   "id": "wevity:112817",
-   "score": 7,
-   "grade": "추천",
-   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 10일, 상금·지원금 안내 있음."
+   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 9일."
   },
   {
    "id": "wevity:112319",
    "score": 7,
    "grade": "추천",
-   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 10일, 상금·지원금 안내 있음."
+   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 9일, 상금·지원금 안내 있음."
   },
   {
-   "id": "linkareer:371069",
+   "id": "hola:6b2578f579cc89a667b492af",
    "score": 7,
    "grade": "추천",
-   "reasonText": "창업 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 20일."
+   "reasonText": "AI·해커톤 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 15일."
   },
   {
-   "id": "linkareer:369449",
+   "id": "wevity:112818",
    "score": 7,
    "grade": "추천",
-   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 20일."
+   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 9일, 상금·지원금 안내 있음."
+  },
+  {
+   "id": "wevity:112817",
+   "score": 7,
+   "grade": "추천",
+   "reasonText": "AI 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 9일, 상금·지원금 안내 있음."
+  },
+  {
+   "id": "linkareer:368430",
+   "score": 7,
+   "grade": "추천",
+   "reasonText": "해커톤 분야라 관심사와 맞고 지원 자격이 될 것 같아요. 마감까지 13일."
   }
  ],
  "history": {
-  "2026-12-18": [
-   "wevity:112961",
-   "wevity:112285",
-   "wevity:112945",
-   "linkareer:370697",
-   "linkareer:368880",
-   "linkareer:368430",
-   "linkareer:371394",
-   "wevity:112685",
-   "linkareer:371415",
-   "wevity:112319"
-  ],
   "2026-12-19": [
    "hola:6b2578f579cc89a667b492af",
    "linkareer:371712",
@@ -110,6 +98,18 @@
    "wevity:112319",
    "linkareer:371069",
    "linkareer:369449"
+  ],
+  "2026-12-22": [
+   "wevity:112945",
+   "linkareer:371963",
+   "wevity:112723",
+   "wevity:112965",
+   "linkareer:368880",
+   "wevity:112319",
+   "hola:6b2578f579cc89a667b492af",
+   "wevity:112818",
+   "wevity:112817",
+   "linkareer:368430"
   ]
  }
 }

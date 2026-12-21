@@ -1,102 +1,35 @@
 {
- "generatedAt": "2026-12-21T05:43:04.374Z",
- "today": "2026-12-21",
+ "generatedAt": "2026-12-21T15:27:11.378Z",
+ "today": "2026-12-22",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 34,
-   "fetchedAt": "2026-12-21T05:43:04.076Z"
+   "count": 33,
+   "fetchedAt": "2026-12-21T15:27:11.205Z"
   },
   "hola": {
    "ok": true,
-   "count": 19,
-   "fetchedAt": "2026-12-21T05:43:04.077Z"
+   "count": 18,
+   "fetchedAt": "2026-12-21T15:27:11.205Z"
   },
   "wevity": {
    "ok": true,
    "count": 26,
-   "fetchedAt": "2026-12-21T05:43:04.077Z"
+   "fetchedAt": "2026-12-21T15:27:11.205Z"
   },
   "devevent": {
    "ok": true,
-   "count": 19,
-   "fetchedAt": "2026-12-21T05:43:04.077Z"
+   "count": 17,
+   "fetchedAt": "2026-12-21T15:27:11.205Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-21T05:43:04.077Z"
+   "fetchedAt": "2026-12-21T15:27:11.205Z"
   }
  },
- "count": 72,
+ "count": 70,
  "items": [
-  {
-   "id": "devevent:https://www.craftora.tech/hackathons/children-in-stem/",
-   "source": "devevent",
-   "title": "Children in STEM · Online Hackathon",
-   "host": "Teen Build (Craftora)",
-   "url": "https://www.craftora.tech/hackathons/children-in-stem/",
-   "officialUrl": "https://www.craftora.tech/hackathons/children-in-stem/",
-   "applyStart": "2026-12-05",
-   "applyEnd": "2026-12-19",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "대회, 기술일반",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://www.craftora.tech/hackathons/children-in-stem/"
-    }
-   ],
-   "firstSeen": "2026-12-09",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6b10617253fa2d80aed075c7",
-   "source": "hola",
-   "title": "생성형 AI 레드팀(Red Team) 챌린지 - 과학기술정보통신부 장관상 / 300만원 상금 수여",
-   "host": "셀렉트스타",
-   "url": "https://holaworld.io/hola-it/6b10617253fa2d80aed075c7",
-   "officialUrl": "https://event-us.kr/selectstar/event/141606",
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-19",
-   "eventStart": "2026-12-22",
-   "eventEnd": "2026-12-22",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": "오프라인 · 그랜드 인터컨티넨탈 서울 파르나스 오키드홀 Hall 2",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b10617253fa2d80aed075c7"
-    },
-    {
-     "source": "devevent",
-     "url": "https://selectstar.ai/redteamchallenge/"
-    }
-   ],
-   "firstSeen": "2026-12-03",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
   {
    "id": "hola:6b0e874b91095d76f6532a58",
    "source": "hola",
@@ -199,28 +132,26 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:369171",
-   "source": "linkareer",
+   "id": "hola:6b1303ad53fa2d80aed6bc65",
+   "source": "hola",
    "title": "2026 LangChain Personal Agent Hackathon",
-   "host": "(주)인공지능팩토리",
-   "url": "https://linkareer.com/activity/369171",
-   "officialUrl": "https://aifactory.space/ko",
+   "host": "LangChain KR (랭체인코리아)",
+   "url": "https://holaworld.io/hola-it/6b1303ad53fa2d80aed6bc65",
+   "officialUrl": "https://aifactory.space/ko/competitions/9326",
    "applyStart": "2026-12-07",
    "applyEnd": "2026-12-21",
-   "postedAt": "2026-12-04",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-05",
    "prize": null,
    "place": "오프라인 · ",
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 과학/공학",
+   "target": null,
+   "sourceCategory": "해커톤",
    "tags": [
     "dev",
     "ai"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369171"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b1303ad53fa2d80aed6bc65"
@@ -230,10 +161,10 @@
      "url": "https://aifactory.space/ko/competitions/9326"
     }
    ],
-   "firstSeen": "2026-12-05",
+   "firstSeen": "2026-12-22",
    "grade": "추천",
    "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "devevent:https://bridge.eaq.events/",
@@ -264,65 +195,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:370751",
-   "source": "linkareer",
-   "title": "굿즈 창업 꿈나무 모집! 연무랑길 올빼미 굿즈 팝업",
-   "host": "맨땅에헤딩즈",
-   "url": "https://linkareer.com/activity/370751",
-   "officialUrl": null,
-   "applyStart": "2026-12-11",
-   "applyEnd": "2026-12-21",
-   "postedAt": "2026-12-11",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 광고/마케팅",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370751"
-    }
-   ],
-   "firstSeen": "2026-12-12",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:371971",
-   "source": "linkareer",
-   "title": "세종사이버대학교 유튜버학과 AI숏폼 공모전",
-   "host": "세종사이버대 유튜버학과",
-   "url": "https://linkareer.com/activity/371971",
-   "officialUrl": "https://ce.sjcu.ac.kr/youtuber/news/notice.do?articleNo=141682&mode=view&utm_source=chatgpt.com",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2026-12-21",
-   "postedAt": "2026-12-17",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/371971"
-    }
-   ],
-   "firstSeen": "2026-12-17",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
    "id": "wevity:112766",
@@ -1160,6 +1032,34 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
+   "id": "linkareer:371963",
+   "source": "linkareer",
+   "title": "EY한영-JA Growth to Professional 2027 대학생 참가자  모집",
+   "host": "사단법인제이에이코리아",
+   "url": "https://linkareer.com/activity/371963",
+   "officialUrl": "https://www.jakorea.org/?p=21",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2027-01-03",
+   "postedAt": "2026-12-17",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "기획/아이디어, 창업",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371963"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:368430",
    "source": "linkareer",
    "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
@@ -1691,19 +1591,19 @@
    "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:372184",
+   "id": "linkareer:372551",
    "source": "linkareer",
    "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
    "host": "부산앵커센터",
-   "url": "https://linkareer.com/activity/372184",
-   "officialUrl": "https://bs-anchor.re.kr/?lang=ko",
-   "applyStart": "2026-12-10",
+   "url": "https://linkareer.com/activity/372551",
+   "officialUrl": "https://bs-anchor.re.kr/bbs/104010/1701",
+   "applyStart": "2026-12-21",
    "applyEnd": "2027-01-15",
-   "postedAt": "2026-12-18",
+   "postedAt": "2026-12-21",
    "prize": null,
    "place": null,
    "target": "대학생",
-   "sourceCategory": "사진/영상/UCC, 광고/마케팅",
+   "sourceCategory": "사진/영상/UCC, 기타",
    "tags": [
     "ai",
     "video"
@@ -1711,10 +1611,14 @@
    "sources": [
     {
      "source": "linkareer",
+     "url": "https://linkareer.com/activity/372551"
+    },
+    {
+     "source": "linkareer",
      "url": "https://linkareer.com/activity/372184"
     }
    ],
-   "firstSeen": "2026-12-18",
+   "firstSeen": "2026-12-22",
    "grade": "비추천",
    "reasonTags": [
     "지역 불가"
@@ -1757,6 +1661,35 @@
     }
    ],
    "firstSeen": "2026-12-19",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:372611",
+   "source": "linkareer",
+   "title": "대성 AI영상광고 공모전",
+   "host": "대성히트에너시스",
+   "url": "https://linkareer.com/activity/372611",
+   "officialUrl": "https://aimk.ai/contest/4",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2027-01-17",
+   "postedAt": "2026-12-21",
+   "prize": null,
+   "place": null,
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "사진/영상/UCC",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/372611"
+    }
+   ],
+   "firstSeen": "2026-12-22",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
