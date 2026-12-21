@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-20T21:38:28.831Z",
+ "generatedAt": "2026-12-21T05:43:04.374Z",
  "today": "2026-12-21",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 33,
-   "fetchedAt": "2026-12-20T21:38:28.511Z"
+   "count": 34,
+   "fetchedAt": "2026-12-21T05:43:04.076Z"
   },
   "hola": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-20T21:38:28.511Z"
+   "fetchedAt": "2026-12-21T05:43:04.077Z"
   },
   "wevity": {
    "ok": true,
    "count": 26,
-   "fetchedAt": "2026-12-20T21:38:28.511Z"
+   "fetchedAt": "2026-12-21T05:43:04.077Z"
   },
   "devevent": {
    "ok": true,
    "count": 19,
-   "fetchedAt": "2026-12-20T21:38:28.511Z"
+   "fetchedAt": "2026-12-21T05:43:04.077Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-20T21:38:28.511Z"
+   "fetchedAt": "2026-12-21T05:43:04.077Z"
   }
  },
  "count": 72,
@@ -1621,7 +1621,7 @@
    "officialUrl": "https://vivid.ing/contest?utm_source=wevity&utm_medium=referral&utm_campaign=vivid_contest_2_5",
    "applyStart": "2026-12-21",
    "applyEnd": "2027-01-11",
-   "postedAt": null,
+   "postedAt": "2026-12-18",
    "prize": "1천만원이하 · 1등 50만원",
    "place": null,
    "target": "일반인, 대학생, 청소년",
@@ -1631,6 +1631,10 @@
     "video"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/372238"
+    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112993",
@@ -2147,7 +2151,7 @@
    "officialUrl": "https://contest.com2us.com/gamecontest/guide",
    "applyStart": "2026-12-23",
    "applyEnd": "2027-02-25",
-   "postedAt": "2026-12-18",
+   "postedAt": "2026-12-08",
    "prize": "5천만원~3천만원 · 1등 2,000만원",
    "place": "온라인",
    "target": "일반인, 대학생, 청소년, 기타",
@@ -2158,7 +2162,7 @@
    "sources": [
     {
      "source": "linkareer",
-     "url": "https://linkareer.com/activity/372077"
+     "url": "https://linkareer.com/activity/369913"
     },
     {
      "source": "hola",
