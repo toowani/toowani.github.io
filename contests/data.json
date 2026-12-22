@@ -1,101 +1,35 @@
 {
- "generatedAt": "2026-12-22T14:05:02.221Z",
- "today": "2026-12-22",
+ "generatedAt": "2026-12-22T23:09:05.709Z",
+ "today": "2026-12-23",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 34,
-   "fetchedAt": "2026-12-22T14:05:01.870Z"
+   "count": 33,
+   "fetchedAt": "2026-12-22T23:09:05.536Z"
   },
   "hola": {
    "ok": true,
-   "count": 18,
-   "fetchedAt": "2026-12-22T14:05:01.871Z"
+   "count": 17,
+   "fetchedAt": "2026-12-22T23:09:05.536Z"
   },
   "wevity": {
    "ok": true,
-   "count": 27,
-   "fetchedAt": "2026-12-22T14:05:01.871Z"
+   "count": 26,
+   "fetchedAt": "2026-12-22T23:09:05.536Z"
   },
   "devevent": {
    "ok": true,
-   "count": 17,
-   "fetchedAt": "2026-12-22T14:05:01.871Z"
+   "count": 16,
+   "fetchedAt": "2026-12-22T23:09:05.536Z"
   },
   "kstartup": {
    "ok": true,
    "count": 5,
-   "fetchedAt": "2026-12-22T14:05:01.871Z"
+   "fetchedAt": "2026-12-22T23:09:05.536Z"
   }
  },
- "count": 72,
+ "count": 69,
  "items": [
-  {
-   "id": "hola:6b0e874b91095d76f6532a58",
-   "source": "hola",
-   "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
-   "host": "매일경제 / 고투엑스(GotoX)",
-   "url": "https://holaworld.io/hola-it/6b0e874b91095d76f6532a58",
-   "officialUrl": "https://challenge.vibe-x.app/entrys",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-20",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-12-01",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev",
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b0e874b91095d76f6532a58"
-    },
-    {
-     "source": "devevent",
-     "url": "https://challenge.vibe-x.app/entrys"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6aff149a41142deba62794f0",
-   "source": "hola",
-   "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
-   "host": "세종사이버대학교",
-   "url": "https://holaworld.io/hola-it/6aff149a41142deba62794f0",
-   "officialUrl": "https://www.sjcu.ac.kr/aispark/main/index.asp",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-20",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-11-20",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6aff149a41142deba62794f0"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "hola:6adf16c0b2e45876ca66376b",
    "source": "hola",
@@ -195,46 +129,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112766",
-   "source": "wevity",
-   "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
-   "host": "전남대학교 앵커사업단",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112766",
-   "officialUrl": "https://www.g-riseon.or.kr/71/A06001/apply.do?q=YWN0JTNEdmlldyUyNnNjaF9jYXRlMSUzREEwNjAwMSUyNnNlcSUzRDk0",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2026-12-22",
-   "postedAt": "2026-12-07",
-   "prize": "1천만원이하 · 1등 100만원",
-   "place": null,
-   "target": "일반인, 대학생, 기타",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369682"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112766",
-     "_detail": {
-      "applyStart": "2026-12-07",
-      "applyEnd": "2026-12-22",
-      "prize": "1천만원이하 · 1등 100만원",
-      "officialUrl": "https://www.g-riseon.or.kr/71/A06001/apply.do?q=YWN0JTNEdmlldyUyNnNjaF9jYXRlMSUzREEwNjAwMSUyNnNlcSUzRDk0",
-      "target": "일반인, 대학생, 기타"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112295",
@@ -1084,7 +978,7 @@
    "applyEnd": "2027-01-03",
    "postedAt": "2026-12-22",
    "prize": null,
-   "place": null,
+   "place": "온라인",
    "target": "대학생, 직장인/일반인",
    "sourceCategory": "기획/아이디어, 창업",
    "tags": [
@@ -1096,6 +990,10 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/372944"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b2abea779cc89a667c3bde7"
     }
    ],
    "firstSeen": "2026-12-22",
