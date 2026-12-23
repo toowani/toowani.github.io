@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-23T06:03:13.164Z",
+ "generatedAt": "2026-12-23T13:52:03.559Z",
  "today": "2026-12-23",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 32,
-   "fetchedAt": "2026-12-23T06:03:12.977Z"
+   "fetchedAt": "2026-12-23T13:52:03.372Z"
   },
   "hola": {
    "ok": true,
    "count": 17,
-   "fetchedAt": "2026-12-23T06:03:12.977Z"
+   "fetchedAt": "2026-12-23T13:52:03.372Z"
   },
   "wevity": {
    "ok": true,
-   "count": 26,
-   "fetchedAt": "2026-12-23T06:03:12.977Z"
+   "count": 27,
+   "fetchedAt": "2026-12-23T13:52:03.372Z"
   },
   "devevent": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-23T06:03:12.977Z"
+   "fetchedAt": "2026-12-23T13:52:03.372Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-23T06:03:12.977Z"
+   "fetchedAt": "2026-12-23T13:52:03.372Z"
   }
  },
  "count": 68,
@@ -197,6 +197,45 @@
    "reasonText": "관심 분야(작곡·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "wevity:113064",
+   "source": "wevity",
+   "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
+   "host": "또봉이통닭",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113064",
+   "officialUrl": "https://www.instagram.com/ttobongee_official/p/DhMTSH7iSQQ/",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2026-12-27",
+   "postedAt": "2026-12-23",
+   "prize": "다양한 혜택",
+   "place": null,
+   "target": "제한없음",
+   "sourceCategory": "기획/아이디어",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373223"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113064",
+     "_detail": {
+      "applyStart": "2026-12-21",
+      "applyEnd": "2026-12-27",
+      "prize": "다양한 혜택",
+      "officialUrl": "https://www.instagram.com/ttobongee_official/p/DhMTSH7iSQQ/",
+      "target": "제한없음"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-23",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "kstartup:180017",
    "source": "kstartup",
    "title": "[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
@@ -341,36 +380,6 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
-   "id": "linkareer:368502",
-   "source": "linkareer",
-   "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
-   "host": "한국벤처투자",
-   "url": "https://linkareer.com/activity/368502",
-   "officialUrl": null,
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-29",
-   "postedAt": "2026-12-02",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "사진/영상/UCC, 과학/공학",
-   "tags": [
-    "ai",
-    "startup",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368502"
-    }
-   ],
-   "firstSeen": "2026-12-03",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
    "id": "wevity:112488",
    "source": "wevity",
    "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
@@ -448,6 +457,36 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:373174",
+   "source": "linkareer",
+   "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
+   "host": "남서울대학교 교양대학",
+   "url": "https://linkareer.com/activity/373174",
+   "officialUrl": "https://www.nsu.ac.kr",
+   "applyStart": "2026-12-08",
+   "applyEnd": "2026-12-31",
+   "postedAt": "2026-12-23",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "광고/마케팅, 디자인/순수미술/공예",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373174"
+    }
+   ],
+   "firstSeen": "2026-12-23",
+   "grade": "확인 필요",
+   "reasonTags": [
+    "분야 확인 필요"
+   ],
+   "reasonText": "'공예' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
   },
   {
    "id": "wevity:111800",
@@ -1633,35 +1672,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:371394",
-   "source": "linkareer",
-   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
-   "host": "키움증권",
-   "url": "https://linkareer.com/activity/371394",
-   "officialUrl": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0",
-   "applyStart": "2026-12-17",
-   "applyEnd": "2027-01-22",
-   "postedAt": "2026-12-15",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "과학/공학, 기획/아이디어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/371394"
-    }
-   ],
-   "firstSeen": "2026-12-17",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112714",
