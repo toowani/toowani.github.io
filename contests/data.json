@@ -1,173 +1,35 @@
 {
- "generatedAt": "2026-12-23T13:52:03.559Z",
- "today": "2026-12-23",
+ "generatedAt": "2026-12-23T22:59:35.077Z",
+ "today": "2026-12-24",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 32,
-   "fetchedAt": "2026-12-23T13:52:03.372Z"
+   "count": 31,
+   "fetchedAt": "2026-12-23T22:59:34.890Z"
   },
   "hola": {
    "ok": true,
-   "count": 17,
-   "fetchedAt": "2026-12-23T13:52:03.372Z"
+   "count": 16,
+   "fetchedAt": "2026-12-23T22:59:34.890Z"
   },
   "wevity": {
    "ok": true,
-   "count": 27,
-   "fetchedAt": "2026-12-23T13:52:03.372Z"
+   "count": 26,
+   "fetchedAt": "2026-12-23T22:59:34.890Z"
   },
   "devevent": {
    "ok": true,
-   "count": 16,
-   "fetchedAt": "2026-12-23T13:52:03.372Z"
+   "count": 13,
+   "fetchedAt": "2026-12-23T22:59:34.890Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-23T13:52:03.372Z"
+   "fetchedAt": "2026-12-23T22:59:34.890Z"
   }
  },
- "count": 68,
+ "count": 64,
  "items": [
-  {
-   "id": "hola:6adf16c0b2e45876ca66376b",
-   "source": "hola",
-   "title": "[데이콘]HAI(하이)! Hecto AI × Wallet Service Challenge(~12/21)",
-   "host": "헥토",
-   "url": "https://holaworld.io/hola-it/6adf16c0b2e45876ca66376b",
-   "officialUrl": "https://daker.ai/public/hackathons/2026-hai-hecto-ai-challenge",
-   "applyStart": "2026-10-26",
-   "applyEnd": "2026-12-21",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-10-26",
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "공모전",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6adf16c0b2e45876ca66376b"
-    },
-    {
-     "source": "devevent",
-     "url": "https://daker.ai/public/hackathons/2026-hai-hecto-ai-challenge"
-    }
-   ],
-   "firstSeen": "2026-10-29",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "hola:6b1303ad53fa2d80aed6bc65",
-   "source": "hola",
-   "title": "2026 LangChain Personal Agent Hackathon",
-   "host": "LangChain KR (랭체인코리아)",
-   "url": "https://holaworld.io/hola-it/6b1303ad53fa2d80aed6bc65",
-   "officialUrl": "https://aifactory.space/ko/competitions/9326",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2026-12-21",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": "2026-12-05",
-   "prize": null,
-   "place": "오프라인 · ",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b1303ad53fa2d80aed6bc65"
-    },
-    {
-     "source": "devevent",
-     "url": "https://aifactory.space/ko/competitions/9326"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "devevent:https://bridge.eaq.events/",
-   "source": "devevent",
-   "title": "Europe-Asia Quantum Bridge Hackathon 2027",
-   "host": "Beerantum · QKorea · SDT Quantum · HY-IQQ",
-   "url": "https://bridge.eaq.events/",
-   "officialUrl": "https://bridge.eaq.events/",
-   "applyStart": "2026-12-18",
-   "applyEnd": "2026-12-21",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "온라인",
-   "target": null,
-   "sourceCategory": "대회, 기술일반",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://bridge.eaq.events/"
-    }
-   ],
-   "firstSeen": "2026-12-18",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112295",
-   "source": "wevity",
-   "title": "[부산과학기술대학교·KNN] 2026 부산 미래 직업·평생교육 AI 영상 공모전",
-   "host": "부산과학기술대학교",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112295",
-   "officialUrl": "https://bit.ly/4A2mJ2J",
-   "applyStart": "2026-11-09",
-   "applyEnd": "2026-12-23",
-   "postedAt": null,
-   "prize": "1천만원이하 · 1등 100만원",
-   "place": null,
-   "target": "제한없음",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112295",
-     "_detail": {
-      "applyStart": "2026-11-09",
-      "applyEnd": "2026-12-23",
-      "prize": "1천만원이하 · 1등 100만원",
-      "officialUrl": "https://bit.ly/4A2mJ2J",
-      "target": "제한없음"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'부산' 지역 한정으로 보여요."
-  },
   {
    "id": "linkareer:370823",
    "source": "linkareer",
@@ -1318,6 +1180,37 @@
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "hola:6b2c102779cc89a667c679e1",
+   "source": "hola",
+   "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+   "host": "성균관대학교 앵커사업단",
+   "url": "https://holaworld.io/hola-it/6b2c102779cc89a667c679e1",
+   "officialUrl": "https://event-us.kr/m/141765/66839",
+   "applyStart": "2026-12-23",
+   "applyEnd": "2027-01-10",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-24",
+   "prize": null,
+   "place": "오프라인 · ",
+   "target": null,
+   "sourceCategory": "공모전",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b2c102779cc89a667c679e1"
+    }
+   ],
+   "firstSeen": "2026-12-24",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:112881",
    "source": "wevity",
    "title": "제 1회 에임무비 AI 영화 공모전",
@@ -1872,36 +1765,6 @@
     "분야 불일치"
    ],
    "reasonText": "제목·분야에 '공예' 키워드가 있어요."
-  },
-  {
-   "id": "linkareer:368790",
-   "source": "linkareer",
-   "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
-   "host": "GPY Korea",
-   "url": "https://linkareer.com/activity/368790",
-   "officialUrl": null,
-   "applyStart": "2026-12-01",
-   "applyEnd": "2027-01-31",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": null,
-   "target": "청소년, 대학생",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368790"
-    }
-   ],
-   "firstSeen": "2026-12-03",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "linkareer:372188",
