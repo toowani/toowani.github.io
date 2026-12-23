@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-22T23:09:05.709Z",
+ "generatedAt": "2026-12-23T06:03:13.164Z",
  "today": "2026-12-23",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 33,
-   "fetchedAt": "2026-12-22T23:09:05.536Z"
+   "count": 32,
+   "fetchedAt": "2026-12-23T06:03:12.977Z"
   },
   "hola": {
    "ok": true,
    "count": 17,
-   "fetchedAt": "2026-12-22T23:09:05.536Z"
+   "fetchedAt": "2026-12-23T06:03:12.977Z"
   },
   "wevity": {
    "ok": true,
    "count": 26,
-   "fetchedAt": "2026-12-22T23:09:05.536Z"
+   "fetchedAt": "2026-12-23T06:03:12.977Z"
   },
   "devevent": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-22T23:09:05.536Z"
+   "fetchedAt": "2026-12-23T06:03:12.977Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 5,
-   "fetchedAt": "2026-12-22T23:09:05.536Z"
+   "count": 4,
+   "fetchedAt": "2026-12-23T06:03:12.977Z"
   }
  },
- "count": 69,
+ "count": 68,
  "items": [
   {
    "id": "hola:6adf16c0b2e45876ca66376b",
@@ -167,34 +167,6 @@
     "지역 불가"
    ],
    "reasonText": "'부산' 지역 한정으로 보여요."
-  },
-  {
-   "id": "kstartup:180005",
-   "source": "kstartup",
-   "title": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집",
-   "host": "주식회사 내비온",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
-   "officialUrl": null,
-   "applyStart": "2026-12-16",
-   "applyEnd": "2026-12-23",
-   "postedAt": "2026-12-18",
-   "prize": null,
-   "place": null,
-   "target": null,
-   "sourceCategory": "민간, 행사ㆍ네트워크",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "kstartup",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005"
-    }
-   ],
-   "firstSeen": "2026-12-18",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:370823",
@@ -1030,28 +1002,26 @@
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:368430",
-   "source": "linkareer",
-   "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
-   "host": "데이콘 주식회사",
-   "url": "https://linkareer.com/activity/368430",
-   "officialUrl": "https://teaser.daker.ai/dacon-human-in-the-loop",
+   "id": "hola:6b1060fd53fa2d80aed074b8",
+   "source": "hola",
+   "title": "월간 해커톤: HUMAN IN THE LOOP",
+   "host": "데이콘(DACON)",
+   "url": "https://holaworld.io/hola-it/6b1060fd53fa2d80aed074b8",
+   "officialUrl": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
    "applyStart": "2026-12-02",
    "applyEnd": "2027-01-04",
-   "postedAt": "2026-12-02",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-03",
    "prize": null,
    "place": "온라인",
-   "target": "대상 제한 없음",
-   "sourceCategory": "과학/공학",
+   "target": null,
+   "sourceCategory": "해커톤",
    "tags": [
     "dev",
     "ai"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368430"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b1060fd53fa2d80aed074b8"
@@ -1061,7 +1031,7 @@
      "url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026"
     }
    ],
-   "firstSeen": "2026-12-03",
+   "firstSeen": "2026-12-23",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
