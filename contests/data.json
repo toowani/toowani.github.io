@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-24T06:08:52.785Z",
+ "generatedAt": "2026-12-24T13:55:56.881Z",
  "today": "2026-12-24",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 30,
-   "fetchedAt": "2026-12-24T06:08:52.539Z"
+   "count": 28,
+   "fetchedAt": "2026-12-24T13:55:56.777Z"
   },
   "hola": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-24T06:08:52.539Z"
+   "fetchedAt": "2026-12-24T13:55:56.778Z"
   },
   "wevity": {
    "ok": true,
-   "count": 26,
-   "fetchedAt": "2026-12-24T06:08:52.539Z"
+   "count": 28,
+   "fetchedAt": "2026-12-24T13:55:56.778Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-24T06:08:52.539Z"
+   "fetchedAt": "2026-12-24T13:55:56.778Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 4,
-   "fetchedAt": "2026-12-24T06:08:52.539Z"
+   "count": 5,
+   "fetchedAt": "2026-12-24T13:55:56.778Z"
   }
  },
- "count": 62,
+ "count": 63,
  "items": [
   {
    "id": "linkareer:370823",
@@ -240,6 +240,34 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "kstartup:180027",
+   "source": "kstartup",
+   "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
+   "host": "한국생산성본부",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027",
+   "officialUrl": null,
+   "applyStart": "2026-12-24",
+   "applyEnd": "2026-12-30",
+   "postedAt": "2026-12-24",
+   "prize": null,
+   "place": null,
+   "target": null,
+   "sourceCategory": "글로벌",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027"
+    }
+   ],
+   "firstSeen": "2026-12-24",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112488",
@@ -457,6 +485,43 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "wevity:111812",
+   "source": "wevity",
+   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+   "host": "교정의 신",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111812",
+   "officialUrl": "https://edit.modupub.com",
+   "applyStart": "2026-10-20",
+   "applyEnd": "2026-12-31",
+   "postedAt": null,
+   "prize": "다양한 혜택",
+   "place": null,
+   "target": "일반인, 대학생",
+   "sourceCategory": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111812",
+     "_detail": {
+      "applyStart": "2026-10-20",
+      "applyEnd": "2026-12-31",
+      "prize": "다양한 혜택",
+      "officialUrl": "https://edit.modupub.com",
+      "target": "일반인, 대학생"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-24",
+   "grade": "확인 필요",
+   "reasonTags": [
+    "분야 확인 필요"
+   ],
+   "reasonText": "'문학' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
   },
   {
    "id": "wevity:112330",
@@ -778,37 +843,6 @@
     "지역 불가"
    ],
    "reasonText": "'천안시' 지역 한정으로 보여요."
-  },
-  {
-   "id": "linkareer:369260",
-   "source": "linkareer",
-   "title": "ZENprep Global AI Marketing Challenge",
-   "host": "Zentryx",
-   "url": "https://linkareer.com/activity/369260",
-   "officialUrl": null,
-   "applyStart": "2026-12-04",
-   "applyEnd": "2027-01-02",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": null,
-   "target": "청소년, 대학생",
-   "sourceCategory": "광고/마케팅, 기획/아이디어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369260"
-    }
-   ],
-   "firstSeen": "2026-12-05",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "linkareer:372944",
@@ -1803,36 +1837,6 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:369097",
-   "source": "linkareer",
-   "title": "LOTTE Design Challenge 2027",
-   "host": "롯데지주",
-   "url": "https://linkareer.com/activity/369097",
-   "officialUrl": "https://www.lottedesignchallenge.com/",
-   "applyStart": "2027-01-18",
-   "applyEnd": "2027-02-03",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "건축/건설/인테리어, 디자인/순수미술/공예",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369097"
-    }
-   ],
-   "firstSeen": "2026-12-07",
-   "grade": "비추천",
-   "reasonTags": [
-    "분야 불일치"
-   ],
-   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
-  },
-  {
    "id": "wevity:112947",
    "source": "wevity",
    "title": "제3회 컴투스 글로벌 게임개발 공모전",
@@ -1955,6 +1959,42 @@
     "지역 불가"
    ],
    "reasonText": "'진도군' 지역 한정으로 보여요."
+  },
+  {
+   "id": "wevity:113085",
+   "source": "wevity",
+   "title": "우분투하우스 AI 영상 공모전",
+   "host": "주식회사 우분투하우스",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113085",
+   "officialUrl": "https://주택마련.com",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2027-03-10",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 100만원",
+   "place": null,
+   "target": "일반인, 대학생",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113085",
+     "_detail": {
+      "applyStart": "2026-12-21",
+      "applyEnd": "2027-03-10",
+      "prize": "1천만원이하 · 1등 100만원",
+      "officialUrl": "https://주택마련.com",
+      "target": "일반인, 대학생"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-24",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "devevent:https://hackon.kr/e/629ff289",
