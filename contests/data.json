@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-24T13:55:56.881Z",
- "today": "2026-12-24",
+ "generatedAt": "2026-12-24T22:57:26.805Z",
+ "today": "2026-12-25",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 28,
-   "fetchedAt": "2026-12-24T13:55:56.777Z"
+   "count": 29,
+   "fetchedAt": "2026-12-24T22:57:26.628Z"
   },
   "hola": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-24T13:55:56.778Z"
+   "fetchedAt": "2026-12-24T22:57:26.628Z"
   },
   "wevity": {
    "ok": true,
    "count": 28,
-   "fetchedAt": "2026-12-24T13:55:56.778Z"
+   "fetchedAt": "2026-12-24T22:57:26.628Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-24T13:55:56.778Z"
+   "fetchedAt": "2026-12-24T22:57:26.629Z"
   },
   "kstartup": {
    "ok": true,
    "count": 5,
-   "fetchedAt": "2026-12-24T13:55:56.778Z"
+   "fetchedAt": "2026-12-24T22:57:26.629Z"
   }
  },
- "count": 63,
+ "count": 64,
  "items": [
   {
    "id": "linkareer:370823",
@@ -843,6 +843,37 @@
     "지역 불가"
    ],
    "reasonText": "'천안시' 지역 한정으로 보여요."
+  },
+  {
+   "id": "linkareer:369260",
+   "source": "linkareer",
+   "title": "ZENprep Global AI Marketing Challenge",
+   "host": "Zentryx",
+   "url": "https://linkareer.com/activity/369260",
+   "officialUrl": null,
+   "applyStart": "2026-12-04",
+   "applyEnd": "2027-01-02",
+   "postedAt": "2026-12-04",
+   "prize": null,
+   "place": null,
+   "target": "청소년, 대학생",
+   "sourceCategory": "광고/마케팅, 기획/아이디어",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369260"
+    }
+   ],
+   "firstSeen": "2026-12-25",
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "linkareer:372944",
