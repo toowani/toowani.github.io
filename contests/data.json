@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-23T22:59:35.077Z",
+ "generatedAt": "2026-12-24T06:08:52.785Z",
  "today": "2026-12-24",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 31,
-   "fetchedAt": "2026-12-23T22:59:34.890Z"
+   "count": 30,
+   "fetchedAt": "2026-12-24T06:08:52.539Z"
   },
   "hola": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-23T22:59:34.890Z"
+   "fetchedAt": "2026-12-24T06:08:52.539Z"
   },
   "wevity": {
    "ok": true,
    "count": 26,
-   "fetchedAt": "2026-12-23T22:59:34.890Z"
+   "fetchedAt": "2026-12-24T06:08:52.539Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-23T22:59:34.890Z"
+   "fetchedAt": "2026-12-24T06:08:52.539Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-23T22:59:34.890Z"
+   "fetchedAt": "2026-12-24T06:08:52.539Z"
   }
  },
- "count": 64,
+ "count": 62,
  "items": [
   {
    "id": "linkareer:370823",
@@ -382,36 +382,6 @@
     }
    ],
    "firstSeen": "2026-12-19",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:368880",
-   "source": "linkareer",
-   "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
-   "host": "프롬프트뱅크",
-   "url": "https://linkareer.com/activity/368880",
-   "officialUrl": "https://www.aimusictown.com/",
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-31",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "예체능/패션, 사진/영상/UCC",
-   "tags": [
-    "ai",
-    "dev",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368880"
-    }
-   ],
-   "firstSeen": "2026-12-03",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -1180,26 +1150,28 @@
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "hola:6b2c102779cc89a667c679e1",
-   "source": "hola",
+   "id": "linkareer:373390",
+   "source": "linkareer",
    "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
-   "host": "성균관대학교 앵커사업단",
-   "url": "https://holaworld.io/hola-it/6b2c102779cc89a667c679e1",
+   "host": "makeitall",
+   "url": "https://linkareer.com/activity/373390",
    "officialUrl": "https://event-us.kr/m/141765/66839",
-   "applyStart": "2026-12-23",
+   "applyStart": "2026-12-22",
    "applyEnd": "2027-01-10",
-   "eventStart": null,
-   "eventEnd": null,
    "postedAt": "2026-12-24",
    "prize": null,
    "place": "오프라인 · ",
-   "target": null,
-   "sourceCategory": "공모전",
+   "target": "대학생",
+   "sourceCategory": "기획/아이디어, 과학/공학",
    "tags": [
     "ai",
     "dev"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373390"
+    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b2c102779cc89a667c679e1"
@@ -1668,34 +1640,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:369081",
-   "source": "linkareer",
-   "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
-   "host": "캠퍼스 불편수집소",
-   "url": "https://linkareer.com/activity/369081",
-   "officialUrl": null,
-   "applyStart": "2027-01-04",
-   "applyEnd": "2027-01-29",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369081"
-    }
-   ],
-   "firstSeen": "2026-12-04",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112066",
