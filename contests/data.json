@@ -1,63 +1,35 @@
 {
- "generatedAt": "2026-12-25T13:50:20.339Z",
- "today": "2026-12-25",
+ "generatedAt": "2026-12-25T22:57:35.828Z",
+ "today": "2026-12-26",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 29,
-   "fetchedAt": "2026-12-25T13:50:20.183Z"
+   "count": 30,
+   "fetchedAt": "2026-12-25T22:57:35.717Z"
   },
   "hola": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-25T13:50:20.183Z"
+   "fetchedAt": "2026-12-25T22:57:35.718Z"
   },
   "wevity": {
    "ok": true,
    "count": 28,
-   "fetchedAt": "2026-12-25T13:50:20.183Z"
+   "fetchedAt": "2026-12-25T22:57:35.718Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-25T13:50:20.183Z"
+   "fetchedAt": "2026-12-25T22:57:35.718Z"
   },
   "kstartup": {
    "ok": true,
    "count": 5,
-   "fetchedAt": "2026-12-25T13:50:20.183Z"
+   "fetchedAt": "2026-12-25T22:57:35.718Z"
   }
  },
- "count": 64,
+ "count": 65,
  "items": [
-  {
-   "id": "linkareer:370823",
-   "source": "linkareer",
-   "title": "AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전",
-   "host": "나인뮤직 아카데미",
-   "url": "https://linkareer.com/activity/370823",
-   "officialUrl": null,
-   "applyStart": "2026-12-11",
-   "applyEnd": "2026-12-25",
-   "postedAt": "2026-12-11",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "예체능/패션",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370823"
-    }
-   ],
-   "firstSeen": "2026-12-12",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(작곡·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
   {
    "id": "wevity:113064",
    "source": "wevity",
@@ -1707,6 +1679,34 @@
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:369081",
+   "source": "linkareer",
+   "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
+   "host": "캠퍼스 불편수집소",
+   "url": "https://linkareer.com/activity/369081",
+   "officialUrl": null,
+   "applyStart": "2027-01-04",
+   "applyEnd": "2027-01-29",
+   "postedAt": "2026-12-04",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "기획/아이디어",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369081"
+    }
+   ],
+   "firstSeen": "2026-12-26",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:112066",
    "source": "wevity",
    "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
@@ -1866,6 +1866,36 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:369097",
+   "source": "linkareer",
+   "title": "LOTTE Design Challenge 2027",
+   "host": "롯데지주",
+   "url": "https://linkareer.com/activity/369097",
+   "officialUrl": "https://www.lottedesignchallenge.com/",
+   "applyStart": "2027-01-18",
+   "applyEnd": "2027-02-03",
+   "postedAt": "2026-12-04",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "건축/건설/인테리어, 디자인/순수미술/공예",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/369097"
+    }
+   ],
+   "firstSeen": "2026-12-26",
+   "grade": "비추천",
+   "reasonTags": [
+    "분야 불일치"
+   ],
+   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
   },
   {
    "id": "wevity:112947",
