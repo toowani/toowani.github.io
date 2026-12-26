@@ -208,6 +208,7 @@ footer a:hover { color: var(--g900); }
   .ev > div { min-width: 0; }
 }
 @media (max-width: 480px) { .ev .nw { white-space: normal; } }
+@media (max-width: 359px) { .lede .nw { white-space: normal; } .facts { grid-template-columns: 1fr; } }
 
 /* ---------- 히어로 대표곡: 한 줄 플레이어 (사이트에 올린 mp3를 <audio>로, hub.js) ---------- */
 .track {
