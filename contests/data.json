@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-25T22:57:35.828Z",
+ "generatedAt": "2026-12-26T05:55:30.968Z",
  "today": "2026-12-26",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 30,
-   "fetchedAt": "2026-12-25T22:57:35.717Z"
+   "fetchedAt": "2026-12-26T05:55:30.803Z"
   },
   "hola": {
    "ok": true,
    "count": 16,
-   "fetchedAt": "2026-12-25T22:57:35.718Z"
+   "fetchedAt": "2026-12-26T05:55:30.803Z"
   },
   "wevity": {
    "ok": true,
    "count": 28,
-   "fetchedAt": "2026-12-25T22:57:35.718Z"
+   "fetchedAt": "2026-12-26T05:55:30.803Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-25T22:57:35.718Z"
+   "fetchedAt": "2026-12-26T05:55:30.803Z"
   },
   "kstartup": {
    "ok": true,
    "count": 5,
-   "fetchedAt": "2026-12-25T22:57:35.718Z"
+   "fetchedAt": "2026-12-26T05:55:30.803Z"
   }
  },
  "count": 65,
