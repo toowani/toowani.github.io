@@ -1,180 +1,35 @@
 {
- "generatedAt": "2026-12-27T13:21:06.818Z",
- "today": "2026-12-27",
+ "generatedAt": "2026-12-27T22:18:17.109Z",
+ "today": "2026-12-28",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 30,
-   "fetchedAt": "2026-12-27T13:21:06.521Z"
+   "count": 29,
+   "fetchedAt": "2026-12-27T22:18:16.804Z"
   },
   "hola": {
    "ok": true,
-   "count": 16,
-   "fetchedAt": "2026-12-27T13:21:06.521Z"
+   "count": 15,
+   "fetchedAt": "2026-12-27T22:18:16.804Z"
   },
   "wevity": {
    "ok": true,
-   "count": 28,
-   "fetchedAt": "2026-12-27T13:21:06.521Z"
+   "count": 27,
+   "fetchedAt": "2026-12-27T22:18:16.804Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-27T13:21:06.521Z"
+   "fetchedAt": "2026-12-27T22:18:16.805Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 5,
-   "fetchedAt": "2026-12-27T13:21:06.521Z"
+   "count": 4,
+   "fetchedAt": "2026-12-27T22:18:16.805Z"
   }
  },
- "count": 65,
+ "count": 64,
  "items": [
-  {
-   "id": "wevity:113064",
-   "source": "wevity",
-   "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
-   "host": "또봉이통닭",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113064",
-   "officialUrl": "https://www.instagram.com/ttobongee_official/p/DhMTSH7iSQQ/",
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-27",
-   "postedAt": "2026-12-23",
-   "prize": "다양한 혜택",
-   "place": null,
-   "target": "제한없음",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/373223"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113064",
-     "_detail": {
-      "applyStart": "2026-12-21",
-      "applyEnd": "2026-12-27",
-      "prize": "다양한 혜택",
-      "officialUrl": "https://www.instagram.com/ttobongee_official/p/DhMTSH7iSQQ/",
-      "target": "제한없음"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-23",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "kstartup:180017",
-   "source": "kstartup",
-   "title": "[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
-   "host": "서울시립대학교 창업지원단",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
-   "officialUrl": null,
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-27",
-   "postedAt": "2026-12-22",
-   "prize": null,
-   "place": null,
-   "target": null,
-   "sourceCategory": "시설ㆍ공간ㆍ보육",
-   "tags": [
-    "startup",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "kstartup",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
-   "id": "linkareer:371391",
-   "source": "linkareer",
-   "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
-   "host": "스마트크리에이터",
-   "url": "https://linkareer.com/activity/371391",
-   "officialUrl": null,
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-27",
-   "postedAt": "2026-12-15",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어, 창업",
-   "tags": [
-    "startup",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/371391"
-    }
-   ],
-   "firstSeen": "2026-12-15",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112810",
-   "source": "wevity",
-   "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼 (기간연장)",
-   "host": "베이글코드",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
-   "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2026-12-27",
-   "postedAt": "2026-12-11",
-   "prize": "3천만원~1천만원 · 1등 500만원",
-   "place": "온라인",
-   "target": "기타",
-   "sourceCategory": "게임/소프트웨어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370690"
-    },
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b1c401c407cafc321be7327"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
-     "_detail": {
-      "applyStart": "2026-12-07",
-      "applyEnd": "2026-12-27",
-      "prize": "3천만원~1천만원 · 1등 500만원",
-      "officialUrl": "https://bageljam-campus.bagelcode.ai/snu-2027",
-      "target": "기타"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "grade": "확인 필요",
-   "reasonTags": [
-    "분야 확인 필요"
-   ],
-   "reasonText": "'게임잼' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
-  },
   {
    "id": "wevity:111222",
    "source": "wevity",
@@ -321,6 +176,44 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "wevity:113051",
+   "source": "wevity",
+   "title": "제 1회 AI 숏폼 페스타",
+   "host": "전남광주통합특별시",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113051",
+   "officialUrl": "https://ai.vision337.com/",
+   "applyStart": "2026-12-21",
+   "applyEnd": "2026-12-30",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 200만원",
+   "place": null,
+   "target": "기타",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113051",
+     "_detail": {
+      "applyStart": "2026-12-21",
+      "applyEnd": "2026-12-30",
+      "prize": "1천만원이하 · 1등 200만원",
+      "officialUrl": "https://ai.vision337.com/",
+      "target": "기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-28",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'전남' 지역 한정으로 보여요."
+  },
+  {
    "id": "linkareer:373174",
    "source": "linkareer",
    "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
@@ -382,6 +275,36 @@
     }
    ],
    "firstSeen": "2026-12-19",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:368880",
+   "source": "linkareer",
+   "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
+   "host": "프롬프트뱅크",
+   "url": "https://linkareer.com/activity/368880",
+   "officialUrl": "https://www.aimusictown.com/",
+   "applyStart": "2026-12-14",
+   "applyEnd": "2026-12-31",
+   "postedAt": "2026-12-03",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "예체능/패션, 사진/영상/UCC",
+   "tags": [
+    "ai",
+    "dev",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/368880"
+    }
+   ],
+   "firstSeen": "2026-12-28",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -1774,6 +1697,36 @@
     "분야 불일치"
    ],
    "reasonText": "제목·분야에 '공예' 키워드가 있어요."
+  },
+  {
+   "id": "linkareer:368790",
+   "source": "linkareer",
+   "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
+   "host": "GPY Korea",
+   "url": "https://linkareer.com/activity/368790",
+   "officialUrl": null,
+   "applyStart": "2026-12-01",
+   "applyEnd": "2027-01-31",
+   "postedAt": "2026-12-03",
+   "prize": null,
+   "place": null,
+   "target": "청소년, 대학생",
+   "sourceCategory": "기획/아이디어",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/368790"
+    }
+   ],
+   "firstSeen": "2026-12-28",
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "linkareer:372188",
