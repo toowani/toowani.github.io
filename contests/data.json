@@ -1,73 +1,35 @@
 {
- "generatedAt": "2026-12-28T06:39:38.241Z",
- "today": "2026-12-28",
+ "generatedAt": "2026-12-28T22:29:57.369Z",
+ "today": "2026-12-29",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 32,
-   "fetchedAt": "2026-12-28T06:39:38.098Z"
+   "count": 34,
+   "fetchedAt": "2026-12-28T22:29:57.177Z"
   },
   "hola": {
    "ok": true,
-   "count": 15,
-   "fetchedAt": "2026-12-28T06:39:38.099Z"
+   "count": 16,
+   "fetchedAt": "2026-12-28T22:29:57.177Z"
   },
   "wevity": {
    "ok": true,
    "count": 27,
-   "fetchedAt": "2026-12-28T06:39:38.099Z"
+   "fetchedAt": "2026-12-28T22:29:57.177Z"
   },
   "devevent": {
    "ok": true,
-   "count": 13,
-   "fetchedAt": "2026-12-28T06:39:38.099Z"
+   "count": 23,
+   "fetchedAt": "2026-12-28T22:29:57.177Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-28T06:39:38.099Z"
+   "fetchedAt": "2026-12-28T22:29:57.177Z"
   }
  },
- "count": 66,
+ "count": 75,
  "items": [
-  {
-   "id": "wevity:111222",
-   "source": "wevity",
-   "title": "NEXMUSE AI Music Video Contest 2027",
-   "host": "주식회사 에이아이아트",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111222",
-   "officialUrl": "https://nexmuse.kr/",
-   "applyStart": "2026-09-21",
-   "applyEnd": "2026-12-28",
-   "postedAt": null,
-   "prize": "3천만원~1천만원 · 1등 1,000만원",
-   "place": null,
-   "target": "일반인, 대학생, 청소년",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111222",
-     "_detail": {
-      "applyStart": "2026-09-21",
-      "applyEnd": "2026-12-28",
-      "prize": "3천만원~1천만원 · 1등 1,000만원",
-      "officialUrl": "https://nexmuse.kr/",
-      "target": "일반인, 대학생, 청소년"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
-  },
   {
    "id": "kstartup:180027",
    "source": "kstartup",
@@ -380,6 +342,36 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:374092",
+   "source": "linkareer",
+   "title": "AI로 여는 새로운 건축의 상상",
+   "host": "한국여성건축가협회",
+   "url": "https://linkareer.com/activity/374092",
+   "officialUrl": null,
+   "applyStart": "2026-12-29",
+   "applyEnd": "2026-12-31",
+   "postedAt": "2026-12-29",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "건축/건설/인테리어, 디자인/순수미술/공예",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/374092"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "확인 필요",
+   "reasonTags": [
+    "분야 확인 필요"
+   ],
+   "reasonText": "'공예' 키워드가 있지만 관심 분야 키워드도 같이 있어요."
+  },
+  {
    "id": "wevity:111812",
    "source": "wevity",
    "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
@@ -563,6 +555,44 @@
    "reasonText": "'세종' 지역 한정으로 보여요."
   },
   {
+   "id": "wevity:113113",
+   "source": "wevity",
+   "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+   "host": "스마트플레이",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113113",
+   "officialUrl": "https://www.roboost.gg/winterjam/",
+   "applyStart": "2026-12-18",
+   "applyEnd": "2026-12-31",
+   "postedAt": null,
+   "prize": "다양한 혜택",
+   "place": null,
+   "target": "일반인, 대학생, 청소년",
+   "sourceCategory": "게임/소프트웨어",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113113",
+     "_detail": {
+      "applyStart": "2026-12-18",
+      "applyEnd": "2026-12-31",
+      "prize": "다양한 혜택",
+      "officialUrl": "https://www.roboost.gg/winterjam/",
+      "target": "일반인, 대학생, 청소년"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "비추천",
+   "reasonTags": [
+    "분야 불일치",
+    "대상 불가"
+   ],
+   "reasonText": "제목·분야에 '게임 개발' 키워드가 있어요. '청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
    "id": "wevity:112817",
    "source": "wevity",
    "title": "아르콘의 AI디어 어워즈",
@@ -738,37 +768,6 @@
    "reasonText": "'천안시' 지역 한정으로 보여요."
   },
   {
-   "id": "linkareer:369260",
-   "source": "linkareer",
-   "title": "ZENprep Global AI Marketing Challenge",
-   "host": "Zentryx",
-   "url": "https://linkareer.com/activity/369260",
-   "officialUrl": null,
-   "applyStart": "2026-12-04",
-   "applyEnd": "2027-01-02",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": null,
-   "target": "청소년, 대학생",
-   "sourceCategory": "광고/마케팅, 기획/아이디어",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369260"
-    }
-   ],
-   "firstSeen": "2026-12-25",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
-  },
-  {
    "id": "linkareer:372944",
    "source": "linkareer",
    "title": "[참가자 모집] CAU AI 창업 해커톤",
@@ -795,6 +794,10 @@
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b2abea779cc89a667c3bde7"
+    },
+    {
+     "source": "devevent",
+     "url": "https://event-us.kr/no1startrun/event/143187"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -829,6 +832,36 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:373954",
+   "source": "linkareer",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "host": "국립공주대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/373954",
+   "officialUrl": "https://forms.gle/Jy4CsFQ3Y6heQY8j6",
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-04",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "기획/아이디어, 창업",
+   "tags": [
+    "startup",
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373954"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b1060fd53fa2d80aed074b8",
@@ -1181,35 +1214,6 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:369449",
-   "source": "linkareer",
-   "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
-   "host": "꽃사자",
-   "url": "https://linkareer.com/activity/369449",
-   "officialUrl": "https://45000.co.kr/",
-   "applyStart": "2026-12-10",
-   "applyEnd": "2027-01-10",
-   "postedAt": "2026-12-07",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "사진/영상/UCC, 광고/마케팅",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369449"
-    }
-   ],
-   "firstSeen": "2026-12-07",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
    "id": "linkareer:371069",
    "source": "linkareer",
    "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
@@ -1393,6 +1397,41 @@
    "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "hola:6b32a7de5770fc36f2a4a7d2",
+   "source": "hola",
+   "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+   "host": "Cloud9 · JetBrains",
+   "url": "https://holaworld.io/hola-it/6b32a7de5770fc36f2a4a7d2",
+   "officialUrl": "https://cloud9.devpost.com/",
+   "applyStart": "2026-11-18",
+   "applyEnd": "2027-01-13",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-29",
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b32a7de5770fc36f2a4a7d2"
+    },
+    {
+     "source": "devevent",
+     "url": "https://cloud9.devpost.com/"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:373876",
    "source": "linkareer",
    "title": "[밸류파인더 X 한국투자신탁운용] 제1회 ACE ETF 대학생 리서치 챌린지 대회",
@@ -1413,6 +1452,10 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/373876"
+    },
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373621"
     }
    ],
    "firstSeen": "2026-12-28",
@@ -1525,6 +1568,63 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:371394",
+   "source": "linkareer",
+   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+   "host": "키움증권",
+   "url": "https://linkareer.com/activity/371394",
+   "officialUrl": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0",
+   "applyStart": "2026-12-17",
+   "applyEnd": "2027-01-22",
+   "postedAt": "2026-12-15",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "과학/공학, 기획/아이디어",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/371394"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:373580",
+   "source": "linkareer",
+   "title": "[감성사운드] AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+   "host": "감성사운드",
+   "url": "https://linkareer.com/activity/373580",
+   "officialUrl": "https://gamsungsound.com/aicontest",
+   "applyStart": "2026-12-24",
+   "applyEnd": "2027-01-24",
+   "postedAt": "2026-12-24",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "기획/아이디어, 예체능/패션",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373580"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(작곡·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:373868",
    "source": "linkareer",
    "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
@@ -1590,6 +1690,34 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
+   "id": "linkareer:374091",
+   "source": "linkareer",
+   "title": "홈앤쇼핑 2027년 중소기업 상품 오픈소싱",
+   "host": "홈앤쇼핑",
+   "url": "https://linkareer.com/activity/374091",
+   "officialUrl": null,
+   "applyStart": "2027-01-04",
+   "applyEnd": "2027-01-24",
+   "postedAt": "2026-12-29",
+   "prize": null,
+   "place": null,
+   "target": "직장인/일반인",
+   "sourceCategory": "기획/아이디어, 창업",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/374091"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:373897",
    "source": "linkareer",
    "title": "2027 코스노리 AI 영상 공모전",
@@ -1617,6 +1745,71 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "devevent:https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+   "source": "devevent",
+   "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
+   "host": "유타대학교 아시아캠퍼스",
+   "url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+   "officialUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+   "applyStart": null,
+   "applyEnd": "2027-01-29",
+   "eventStart": "2027-01-29",
+   "eventEnd": "2027-01-31",
+   "postedAt": null,
+   "prize": null,
+   "place": "오프라인(인천)",
+   "target": null,
+   "sourceCategory": "대회, 기술일반",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "비추천",
+   "reasonTags": [
+    "분야 불일치",
+    "지역 불가"
+   ],
+   "reasonText": "제목·분야에 '게임잼' 키워드가 있어요. '인천' 지역 한정으로 보여요."
+  },
+  {
+   "id": "devevent:https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+   "source": "devevent",
+   "title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
+   "host": "인디부",
+   "url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+   "officialUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+   "applyStart": null,
+   "applyEnd": "2027-01-29",
+   "eventStart": "2027-01-29",
+   "eventEnd": "2027-01-31",
+   "postedAt": null,
+   "prize": null,
+   "place": "오프라인(부산)",
+   "target": null,
+   "sourceCategory": "대회, 기술일반",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'부산' 지역 한정으로 보여요."
   },
   {
    "id": "devevent:https://hackon.kr/e/a197e855",
@@ -1683,34 +1876,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:369081",
-   "source": "linkareer",
-   "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
-   "host": "캠퍼스 불편수집소",
-   "url": "https://linkareer.com/activity/369081",
-   "officialUrl": null,
-   "applyStart": "2027-01-04",
-   "applyEnd": "2027-01-29",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369081"
-    }
-   ],
-   "firstSeen": "2026-12-26",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "wevity:112066",
@@ -1841,6 +2006,39 @@
    "reasonText": "'경남' 지역 한정으로 보여요."
   },
   {
+   "id": "linkareer:373981",
+   "source": "linkareer",
+   "title": "제1회 AI 문해력 경진대회",
+   "host": "국제AI실무자격검정원",
+   "url": "https://linkareer.com/activity/373981",
+   "officialUrl": "https://iapqb.org",
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-31",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": "온라인",
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "학술, 기타",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373981"
+    },
+    {
+     "source": "devevent",
+     "url": "https://iapqb.org/challenge/"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:371144",
    "source": "linkareer",
    "title": "첫선 — 제1회 AI 창작·메이커 등단전",
@@ -1872,36 +2070,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:369097",
-   "source": "linkareer",
-   "title": "LOTTE Design Challenge 2027",
-   "host": "롯데지주",
-   "url": "https://linkareer.com/activity/369097",
-   "officialUrl": "https://www.lottedesignchallenge.com/",
-   "applyStart": "2027-01-18",
-   "applyEnd": "2027-02-03",
-   "postedAt": "2026-12-04",
-   "prize": null,
-   "place": null,
-   "target": "대학생",
-   "sourceCategory": "건축/건설/인테리어, 디자인/순수미술/공예",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369097"
-    }
-   ],
-   "firstSeen": "2026-12-26",
-   "grade": "비추천",
-   "reasonTags": [
-    "분야 불일치"
-   ],
-   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
   },
   {
    "id": "wevity:112947",
@@ -1939,6 +2107,10 @@
       "officialUrl": "https://contest.com2us.com/gamecontest/guide",
       "target": "일반인, 대학생, 청소년, 기타"
      }
+    },
+    {
+     "source": "devevent",
+     "url": "https://contest.com2us.com/gamecontest/guide"
     }
    ],
    "firstSeen": "2026-12-19",
@@ -2051,6 +2223,10 @@
      "url": "https://linkareer.com/activity/373903"
     },
     {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373629"
+    },
+    {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113085",
      "_detail": {
@@ -2132,6 +2308,37 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "devevent:https://hackon.kr/e/1430a87b",
+   "source": "devevent",
+   "title": "HACK:ON 겨울 AI 해커톤 온라인 부문",
+   "host": "HACK:ON",
+   "url": "https://hackon.kr/e/1430a87b",
+   "officialUrl": "https://hackon.kr/e/1430a87b",
+   "applyStart": "2027-12-27",
+   "applyEnd": "2028-01-09",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "sourceCategory": "대회, AI",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://hackon.kr/e/1430a87b"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "devevent:https://bdai.co.kr/lectures/contest/18/",
    "source": "devevent",
    "title": "2027 제 2회 Superb AI X BDAI Vision AI Hackathon",
@@ -2163,6 +2370,38 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "devevent:https://holyshield2027.com/contest",
+   "source": "devevent",
+   "title": "HolyShield 2027 Contest (침투 테스트 대회)",
+   "host": "가톨릭대학교 CAT-Security",
+   "url": "https://holyshield2027.com/contest",
+   "officialUrl": "https://holyshield2027.com/contest",
+   "applyStart": "2027-12-18",
+   "applyEnd": "2028-01-11",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
+   "prize": null,
+   "place": "오프라인(경기 부천)",
+   "target": null,
+   "sourceCategory": "대회, 기술일반",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://holyshield2027.com/contest"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'경기' 지역 한정으로 보여요."
+  },
+  {
    "id": "devevent:https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
    "source": "devevent",
    "title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤",
@@ -2192,6 +2431,70 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "devevent:https://weggle-plus.co.kr/wegglethon/2027-01",
+   "source": "devevent",
+   "title": "위글톤 1월 · 작심삼일 해커톤",
+   "host": "Weggle-plus",
+   "url": "https://weggle-plus.co.kr/wegglethon/2027-01",
+   "officialUrl": "https://weggle-plus.co.kr/wegglethon/2027-01",
+   "applyStart": "2027-12-26",
+   "applyEnd": "2028-01-23",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
+   "prize": null,
+   "place": "오프라인(서울)",
+   "target": null,
+   "sourceCategory": "대회, AI",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://weggle-plus.co.kr/wegglethon/2027-01"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'서울' 지역 한정으로 보여요."
+  },
+  {
+   "id": "devevent:https://twilio.devpost.com/",
+   "source": "devevent",
+   "title": "Twilio Voice AI Hackathon",
+   "host": "Twilio",
+   "url": "https://twilio.devpost.com/",
+   "officialUrl": "https://twilio.devpost.com/",
+   "applyStart": "2027-12-02",
+   "applyEnd": "2028-01-26",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "sourceCategory": "대회, AI",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://twilio.devpost.com/"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b0972e5bd87a98d67156dbd",
