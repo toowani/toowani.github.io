@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-27T22:18:17.109Z",
+ "generatedAt": "2026-12-28T06:39:38.241Z",
  "today": "2026-12-28",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 29,
-   "fetchedAt": "2026-12-27T22:18:16.804Z"
+   "count": 32,
+   "fetchedAt": "2026-12-28T06:39:38.098Z"
   },
   "hola": {
    "ok": true,
    "count": 15,
-   "fetchedAt": "2026-12-27T22:18:16.804Z"
+   "fetchedAt": "2026-12-28T06:39:38.099Z"
   },
   "wevity": {
    "ok": true,
    "count": 27,
-   "fetchedAt": "2026-12-27T22:18:16.804Z"
+   "fetchedAt": "2026-12-28T06:39:38.099Z"
   },
   "devevent": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-27T22:18:16.805Z"
+   "fetchedAt": "2026-12-28T06:39:38.099Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-27T22:18:16.805Z"
+   "fetchedAt": "2026-12-28T06:39:38.099Z"
   }
  },
- "count": 64,
+ "count": 66,
  "items": [
   {
    "id": "wevity:111222",
@@ -214,6 +214,34 @@
    "reasonText": "'전남' 지역 한정으로 보여요."
   },
   {
+   "id": "linkareer:373896",
+   "source": "linkareer",
+   "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+   "host": "국립경국대학교",
+   "url": "https://linkareer.com/activity/373896",
+   "officialUrl": null,
+   "applyStart": "2026-12-28",
+   "applyEnd": "2026-12-31",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "학술",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373896"
+    }
+   ],
+   "firstSeen": "2026-12-28",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:373174",
    "source": "linkareer",
    "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
@@ -275,36 +303,6 @@
     }
    ],
    "firstSeen": "2026-12-19",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:368880",
-   "source": "linkareer",
-   "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
-   "host": "프롬프트뱅크",
-   "url": "https://linkareer.com/activity/368880",
-   "officialUrl": "https://www.aimusictown.com/",
-   "applyStart": "2026-12-14",
-   "applyEnd": "2026-12-31",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "예체능/패션, 사진/영상/UCC",
-   "tags": [
-    "ai",
-    "dev",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368880"
-    }
-   ],
-   "firstSeen": "2026-12-28",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -1215,10 +1213,10 @@
    "id": "linkareer:371069",
    "source": "linkareer",
    "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
-   "host": "청년장애인 창업공유대학(12개 대학) / 한경국립대학교, 충북대학교, 부산대학교",
+   "host": "한경국립대학교, 충북대학교, 부산대학교",
    "url": "https://linkareer.com/activity/371069",
    "officialUrl": "https://inclusive-startup.ai.studio/",
-   "applyStart": "2026-12-14",
+   "applyStart": "2026-12-11",
    "applyEnd": "2027-01-10",
    "postedAt": "2026-12-14",
    "prize": null,
@@ -1395,6 +1393,34 @@
    "reasonText": "관심 분야(숏폼·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:373876",
+   "source": "linkareer",
+   "title": "[밸류파인더 X 한국투자신탁운용] 제1회 ACE ETF 대학생 리서치 챌린지 대회",
+   "host": "밸류파인더",
+   "url": "https://linkareer.com/activity/373876",
+   "officialUrl": "https://valuefinder.co.kr",
+   "applyStart": "2026-12-24",
+   "applyEnd": "2027-01-14",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "학술",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373876"
+    }
+   ],
+   "firstSeen": "2026-12-28",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:372551",
    "source": "linkareer",
    "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
@@ -1499,6 +1525,34 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "linkareer:373868",
+   "source": "linkareer",
+   "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+   "host": "감성사운드",
+   "url": "https://linkareer.com/activity/373868",
+   "officialUrl": "https://gamsungsound.com",
+   "applyStart": "2026-12-24",
+   "applyEnd": "2027-01-24",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "예체능/패션, 기타",
+   "tags": [
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373868"
+    }
+   ],
+   "firstSeen": "2026-12-28",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(작곡·AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "wevity:112714",
    "source": "wevity",
    "title": "한국인공지능올림피아드 (KOAI) 2027",
@@ -1534,6 +1588,35 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
+  },
+  {
+   "id": "linkareer:373897",
+   "source": "linkareer",
+   "title": "2027 코스노리 AI 영상 공모전",
+   "host": "코스노리",
+   "url": "https://linkareer.com/activity/373897",
+   "officialUrl": "https://cosnori-ai-contest-2027.graceclub-9008.chatgpt.site/",
+   "applyStart": "2027-01-04",
+   "applyEnd": "2027-01-29",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "사진/영상/UCC",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373897"
+    }
+   ],
+   "firstSeen": "2026-12-28",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "devevent:https://hackon.kr/e/a197e855",
@@ -1697,36 +1780,6 @@
     "분야 불일치"
    ],
    "reasonText": "제목·분야에 '공예' 키워드가 있어요."
-  },
-  {
-   "id": "linkareer:368790",
-   "source": "linkareer",
-   "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
-   "host": "GPY Korea",
-   "url": "https://linkareer.com/activity/368790",
-   "officialUrl": null,
-   "applyStart": "2026-12-01",
-   "applyEnd": "2027-01-31",
-   "postedAt": "2026-12-03",
-   "prize": null,
-   "place": null,
-   "target": "청소년, 대학생",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/368790"
-    }
-   ],
-   "firstSeen": "2026-12-28",
-   "grade": "비추천",
-   "reasonTags": [
-    "대상 불가"
-   ],
-   "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
    "id": "linkareer:372188",
@@ -1983,7 +2036,7 @@
    "officialUrl": "https://주택마련.com",
    "applyStart": "2026-12-21",
    "applyEnd": "2027-03-10",
-   "postedAt": null,
+   "postedAt": "2026-12-28",
    "prize": "1천만원이하 · 1등 100만원",
    "place": null,
    "target": "일반인, 대학생",
@@ -1993,6 +2046,10 @@
     "video"
    ],
    "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373903"
+    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113085",
