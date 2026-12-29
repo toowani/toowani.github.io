@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-29T07:10:39.290Z",
- "today": "2026-12-29",
+ "generatedAt": "2026-12-29T19:59:08.477Z",
+ "today": "2026-12-30",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 34,
-   "fetchedAt": "2026-12-29T07:10:39.177Z"
+   "fetchedAt": "2026-12-29T19:59:08.213Z"
   },
   "hola": {
    "ok": true,
-   "count": 16,
-   "fetchedAt": "2026-12-29T07:10:39.177Z"
+   "count": 17,
+   "fetchedAt": "2026-12-29T19:59:08.213Z"
   },
   "wevity": {
    "ok": true,
-   "count": 27,
-   "fetchedAt": "2026-12-29T07:10:39.177Z"
+   "count": 29,
+   "fetchedAt": "2026-12-29T19:59:08.213Z"
   },
   "devevent": {
    "ok": true,
    "count": 23,
-   "fetchedAt": "2026-12-29T07:10:39.177Z"
+   "fetchedAt": "2026-12-29T19:59:08.213Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-29T07:10:39.177Z"
+   "fetchedAt": "2026-12-29T19:59:08.213Z"
   }
  },
- "count": 76,
+ "count": 78,
  "items": [
   {
    "id": "kstartup:180027",
@@ -1100,6 +1100,39 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "hola:6b3263ae5770fc36f2a426a0",
+   "source": "hola",
+   "title": "💳 목업 말고 실제 송금까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+   "host": "주식회사 스위그, 바이올렛페이 주식회사",
+   "url": "https://holaworld.io/hola-it/6b3263ae5770fc36f2a426a0",
+   "officialUrl": "https://bank-in-terminal.swyp.im",
+   "applyStart": null,
+   "applyEnd": "2027-01-10",
+   "eventStart": "2027-01-15",
+   "eventEnd": "2027-01-16",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": "오프라인 · 마루180 (서울 강남구 역삼로 180",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b3263ae5770fc36f2a426a0"
+    }
+   ],
+   "firstSeen": "2026-12-30",
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "'서울' 지역 한정으로 보여요."
+  },
+  {
    "id": "wevity:112723",
    "source": "wevity",
    "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
@@ -1565,6 +1598,42 @@
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "wevity:113102",
+   "source": "wevity",
+   "title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
+   "host": "대구국제개발협력센터",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113102",
+   "officialUrl": "https://dgidcc-mo2.imweb.me/8wl4491l/?idx=177436047&bmode=view",
+   "applyStart": "2026-12-29",
+   "applyEnd": "2027-01-17",
+   "postedAt": null,
+   "prize": "1천만원이하 · 1등 60만원",
+   "place": null,
+   "target": "기타",
+   "sourceCategory": "영상/UCC/사진",
+   "tags": [
+    "dev",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113102",
+     "_detail": {
+      "applyStart": "2026-12-29",
+      "applyEnd": "2027-01-17",
+      "prize": "1천만원이하 · 1등 60만원",
+      "officialUrl": "https://dgidcc-mo2.imweb.me/8wl4491l/?idx=177436047&bmode=view",
+      "target": "기타"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-30",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:372611",
    "source": "linkareer",
    "title": "대성 AI영상광고 공모전",
@@ -1744,19 +1813,19 @@
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "linkareer:373897",
-   "source": "linkareer",
+   "id": "wevity:113109",
+   "source": "wevity",
    "title": "2027 코스노리 AI 영상 공모전",
-   "host": "코스노리",
-   "url": "https://linkareer.com/activity/373897",
+   "host": "㈜코스노리",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113109",
    "officialUrl": "https://cosnori-ai-contest-2027.graceclub-9008.chatgpt.site/",
    "applyStart": "2027-01-04",
    "applyEnd": "2027-01-29",
    "postedAt": "2026-12-28",
-   "prize": null,
+   "prize": "3천만원~1천만원 · 1등 500만원",
    "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "사진/영상/UCC",
+   "target": "제한없음",
+   "sourceCategory": "영상/UCC/사진",
    "tags": [
     "ai",
     "video"
@@ -1765,9 +1834,20 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/373897"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113109",
+     "_detail": {
+      "applyStart": "2027-01-04",
+      "applyEnd": "2027-01-29",
+      "prize": "3천만원~1천만원 · 1등 500만원",
+      "officialUrl": "https://cosnori-ai-contest-2027.graceclub-9008.chatgpt.site/",
+      "target": "제한없음"
+     }
     }
    ],
-   "firstSeen": "2026-12-28",
+   "firstSeen": "2026-12-30",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
