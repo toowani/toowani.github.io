@@ -1,180 +1,35 @@
 {
- "generatedAt": "2026-12-30T06:32:37.268Z",
- "today": "2026-12-30",
+ "generatedAt": "2026-12-30T19:34:20.212Z",
+ "today": "2026-12-31",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 32,
-   "fetchedAt": "2026-12-30T06:32:37.126Z"
+   "count": 30,
+   "fetchedAt": "2026-12-30T19:34:20.090Z"
   },
   "hola": {
    "ok": true,
-   "count": 17,
-   "fetchedAt": "2026-12-30T06:32:37.127Z"
+   "count": 19,
+   "fetchedAt": "2026-12-30T19:34:20.090Z"
   },
   "wevity": {
    "ok": true,
-   "count": 29,
-   "fetchedAt": "2026-12-30T06:32:37.127Z"
+   "count": 27,
+   "fetchedAt": "2026-12-30T19:34:20.090Z"
   },
   "devevent": {
    "ok": true,
    "count": 23,
-   "fetchedAt": "2026-12-30T06:32:37.127Z"
+   "fetchedAt": "2026-12-30T19:34:20.090Z"
   },
   "kstartup": {
    "ok": true,
-   "count": 4,
-   "fetchedAt": "2026-12-30T06:32:37.127Z"
+   "count": 3,
+   "fetchedAt": "2026-12-30T19:34:20.090Z"
   }
  },
- "count": 77,
+ "count": 75,
  "items": [
-  {
-   "id": "kstartup:180027",
-   "source": "kstartup",
-   "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
-   "host": "한국생산성본부",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027",
-   "officialUrl": null,
-   "applyStart": "2026-12-24",
-   "applyEnd": "2026-12-30",
-   "postedAt": "2026-12-24",
-   "prize": null,
-   "place": null,
-   "target": null,
-   "sourceCategory": "글로벌",
-   "tags": [
-    "startup"
-   ],
-   "sources": [
-    {
-     "source": "kstartup",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027"
-    }
-   ],
-   "firstSeen": "2026-12-24",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112488",
-   "source": "wevity",
-   "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
-   "host": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112488",
-   "officialUrl": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko?s=179",
-   "applyStart": "2026-11-18",
-   "applyEnd": "2026-12-30",
-   "postedAt": null,
-   "prize": "다양한 혜택",
-   "place": null,
-   "target": "대학생, 기타",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112488",
-     "_detail": {
-      "applyStart": "2026-11-18",
-      "applyEnd": "2026-12-30",
-      "prize": "다양한 혜택",
-      "officialUrl": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko?s=179",
-      "target": "대학생, 기타"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:112945",
-   "source": "wevity",
-   "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
-   "host": "Dobogo (Fana AI)",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112945",
-   "officialUrl": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
-   "applyStart": "2026-12-04",
-   "applyEnd": "2026-12-30",
-   "postedAt": "2026-12-16",
-   "prize": "5천만원~3천만원 · 1등 15,000달러",
-   "place": null,
-   "target": "일반인, 대학생",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/371712"
-    },
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/371697"
-    },
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112945",
-     "_detail": {
-      "applyStart": "2026-12-04",
-      "applyEnd": "2026-12-30",
-      "prize": "5천만원~3천만원 · 1등 15,000달러",
-      "officialUrl": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
-      "target": "일반인, 대학생"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-19",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "wevity:113051",
-   "source": "wevity",
-   "title": "제 1회 AI 숏폼 페스타",
-   "host": "전남광주통합특별시",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113051",
-   "officialUrl": "https://ai.vision337.com/",
-   "applyStart": "2026-12-21",
-   "applyEnd": "2026-12-30",
-   "postedAt": null,
-   "prize": "1천만원이하 · 1등 200만원",
-   "place": null,
-   "target": "기타",
-   "sourceCategory": "영상/UCC/사진",
-   "tags": [
-    "ai",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "wevity",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113051",
-     "_detail": {
-      "applyStart": "2026-12-21",
-      "applyEnd": "2026-12-30",
-      "prize": "1천만원이하 · 1등 200만원",
-      "officialUrl": "https://ai.vision337.com/",
-      "target": "기타"
-     }
-    }
-   ],
-   "firstSeen": "2026-12-28",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'전남' 지역 한정으로 보여요."
-  },
   {
    "id": "linkareer:373896",
    "source": "linkareer",
@@ -447,34 +302,6 @@
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
   },
   {
-   "id": "linkareer:370102",
-   "source": "linkareer",
-   "title": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
-   "host": "봄날엔",
-   "url": "https://linkareer.com/activity/370102",
-   "officialUrl": "https://docs.google.com/forms/d/1H2bM69SiWAqEcrwGUfYUR5rCUge5iiE2X49j3bAEnto/viewform?edit_requested=true",
-   "applyStart": "2026-12-07",
-   "applyEnd": "2026-12-31",
-   "postedAt": "2026-12-09",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어",
-   "tags": [
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370102"
-    }
-   ],
-   "firstSeen": "2026-12-09",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
    "id": "wevity:112785",
    "source": "wevity",
    "title": "봄날엔 Ai런 맛 어때 공모전",
@@ -563,15 +390,19 @@
    "officialUrl": "https://www.roboost.gg/winterjam/",
    "applyStart": "2026-12-18",
    "applyEnd": "2026-12-31",
-   "postedAt": null,
+   "postedAt": "2026-12-30",
    "prize": "다양한 혜택",
-   "place": null,
+   "place": "온라인",
    "target": "일반인, 대학생, 청소년",
    "sourceCategory": "게임/소프트웨어",
    "tags": [
     "dev"
    ],
    "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b35149a5770fc36f2aaeb67"
+    },
     {
      "source": "wevity",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113113",
@@ -726,7 +557,7 @@
    "officialUrl": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
    "applyStart": "2026-12-08",
    "applyEnd": "2027-01-02",
-   "postedAt": "2026-12-09",
+   "postedAt": "2026-12-13",
    "prize": "1천만원이하 · 1등 150만원",
    "place": "오프라인 · ",
    "target": "대학생",
@@ -736,10 +567,6 @@
     "dev"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/370190"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b1e68fc1336cd6cca54adcf"
@@ -804,6 +631,46 @@
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "wevity:113157",
+   "source": "wevity",
+   "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
+   "host": "국립창원대학교 DRIVE 부트캠프사업단",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113157",
+   "officialUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113157",
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-03",
+   "postedAt": "2026-12-30",
+   "prize": "다양한 혜택",
+   "place": null,
+   "target": "대학생",
+   "sourceCategory": "기획/아이디어",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/374514"
+    },
+    {
+     "source": "wevity",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113157",
+     "_detail": {
+      "applyStart": "2026-12-28",
+      "applyEnd": "2027-01-03",
+      "prize": "다양한 혜택",
+      "officialUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113157",
+      "target": "대학생"
+     }
+    }
+   ],
+   "firstSeen": "2026-12-31",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:371963",
    "source": "linkareer",
    "title": "EY한영-JA Growth to Professional 2027 대학생 참가자  모집",
@@ -830,36 +697,6 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
-  },
-  {
-   "id": "linkareer:373954",
-   "source": "linkareer",
-   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
-   "host": "국립공주대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/373954",
-   "officialUrl": "https://forms.gle/Jy4CsFQ3Y6heQY8j6",
-   "applyStart": "2026-12-28",
-   "applyEnd": "2027-01-04",
-   "postedAt": "2026-12-28",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "기획/아이디어, 창업",
-   "tags": [
-    "startup",
-    "ai",
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/373954"
-    }
-   ],
-   "firstSeen": "2026-12-29",
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b1060fd53fa2d80aed074b8",
@@ -969,6 +806,34 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:374682",
+   "source": "linkareer",
+   "title": "평화시장 닭똥집명물거리 로컬창업자 모집",
+   "host": "(재)대구전통시장진흥재단",
+   "url": "https://linkareer.com/activity/374682",
+   "officialUrl": null,
+   "applyStart": "2026-12-30",
+   "applyEnd": "2027-01-06",
+   "postedAt": "2026-12-30",
+   "prize": null,
+   "place": null,
+   "target": "직장인/일반인",
+   "sourceCategory": "창업",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/374682"
+    }
+   ],
+   "firstSeen": "2026-12-31",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "linkareer:374129",
@@ -1096,6 +961,36 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "linkareer:373954",
+   "source": "linkareer",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "host": "국립공주대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/373954",
+   "officialUrl": "https://forms.gle/Jy4CsFQ3Y6heQY8j6",
+   "applyStart": "2026-12-28",
+   "applyEnd": "2027-01-10",
+   "postedAt": "2026-12-28",
+   "prize": null,
+   "place": null,
+   "target": "대상 제한 없음",
+   "sourceCategory": "기획/아이디어, 창업",
+   "tags": [
+    "startup",
+    "ai",
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/373954"
+    }
+   ],
+   "firstSeen": "2026-12-29",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI·창업)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b3263ae5770fc36f2a426a0",
@@ -1690,6 +1585,41 @@
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
+   "id": "hola:6b3516c15770fc36f2aaedda",
+   "source": "hola",
+   "title": "위글톤 1월 · 작심삼일 해커톤",
+   "host": "Weggle-plus",
+   "url": "https://holaworld.io/hola-it/6b3516c15770fc36f2aaedda",
+   "officialUrl": "https://weggle-plus.co.kr/wegglethon/2027-01",
+   "applyStart": "2026-12-26",
+   "applyEnd": "2027-01-23",
+   "eventStart": "2027-01-23",
+   "eventEnd": "2027-01-23",
+   "postedAt": "2026-12-30",
+   "prize": null,
+   "place": "오프라인 · ",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b3516c15770fc36f2aaedda"
+    },
+    {
+     "source": "devevent",
+     "url": "https://weggle-plus.co.kr/wegglethon/2027-01"
+    }
+   ],
+   "firstSeen": "2026-12-31",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
    "id": "linkareer:373580",
    "source": "linkareer",
    "title": "[감성사운드] AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
@@ -2153,7 +2083,7 @@
    "officialUrl": "https://contest.com2us.com/gamecontest/guide",
    "applyStart": "2026-12-23",
    "applyEnd": "2027-02-25",
-   "postedAt": "2026-12-08",
+   "postedAt": "2026-12-19",
    "prize": "5천만원~3천만원 · 1등 2,000만원",
    "place": "온라인",
    "target": "일반인, 대학생, 청소년, 기타",
@@ -2162,10 +2092,6 @@
     "dev"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369913"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b257a9b79cc89a667b4a890"
@@ -2180,10 +2106,6 @@
       "officialUrl": "https://contest.com2us.com/gamecontest/guide",
       "target": "일반인, 대학생, 청소년, 기타"
      }
-    },
-    {
-     "source": "devevent",
-     "url": "https://contest.com2us.com/gamecontest/guide"
     }
    ],
    "firstSeen": "2026-12-19",
@@ -2506,39 +2428,6 @@
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
   },
   {
-   "id": "devevent:https://weggle-plus.co.kr/wegglethon/2027-01",
-   "source": "devevent",
-   "title": "위글톤 1월 · 작심삼일 해커톤",
-   "host": "Weggle-plus",
-   "url": "https://weggle-plus.co.kr/wegglethon/2027-01",
-   "officialUrl": "https://weggle-plus.co.kr/wegglethon/2027-01",
-   "applyStart": "2027-12-26",
-   "applyEnd": "2028-01-23",
-   "eventStart": null,
-   "eventEnd": null,
-   "postedAt": null,
-   "prize": null,
-   "place": "오프라인(서울)",
-   "target": null,
-   "sourceCategory": "대회, AI",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "devevent",
-     "url": "https://weggle-plus.co.kr/wegglethon/2027-01"
-    }
-   ],
-   "firstSeen": "2026-12-29",
-   "grade": "비추천",
-   "reasonTags": [
-    "지역 불가"
-   ],
-   "reasonText": "'서울' 지역 한정으로 보여요."
-  },
-  {
    "id": "devevent:https://twilio.devpost.com/",
    "source": "devevent",
    "title": "Twilio Voice AI Hackathon",
@@ -2568,6 +2457,36 @@
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
+  },
+  {
+   "id": "devevent:https://contest.com2us.com/gamecontest/guide",
+   "source": "devevent",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "host": "컴투스",
+   "url": "https://contest.com2us.com/gamecontest/guide",
+   "officialUrl": "https://contest.com2us.com/gamecontest/guide",
+   "applyStart": "2027-12-23",
+   "applyEnd": "2028-02-25",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": null,
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "sourceCategory": "대회, 기술일반",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "devevent",
+     "url": "https://contest.com2us.com/gamecontest/guide"
+    }
+   ],
+   "firstSeen": "2026-12-31",
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요."
   },
   {
    "id": "hola:6b0972e5bd87a98d67156dbd",
