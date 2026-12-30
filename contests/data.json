@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-29T19:59:08.477Z",
+ "generatedAt": "2026-12-30T06:32:37.268Z",
  "today": "2026-12-30",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 34,
-   "fetchedAt": "2026-12-29T19:59:08.213Z"
+   "count": 32,
+   "fetchedAt": "2026-12-30T06:32:37.126Z"
   },
   "hola": {
    "ok": true,
    "count": 17,
-   "fetchedAt": "2026-12-29T19:59:08.213Z"
+   "fetchedAt": "2026-12-30T06:32:37.127Z"
   },
   "wevity": {
    "ok": true,
    "count": 29,
-   "fetchedAt": "2026-12-29T19:59:08.213Z"
+   "fetchedAt": "2026-12-30T06:32:37.127Z"
   },
   "devevent": {
    "ok": true,
    "count": 23,
-   "fetchedAt": "2026-12-29T19:59:08.213Z"
+   "fetchedAt": "2026-12-30T06:32:37.127Z"
   },
   "kstartup": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-29T19:59:08.213Z"
+   "fetchedAt": "2026-12-30T06:32:37.127Z"
   }
  },
- "count": 78,
+ "count": 77,
  "items": [
   {
    "id": "kstartup:180027",
@@ -768,29 +768,27 @@
    "reasonText": "'천안시' 지역 한정으로 보여요."
   },
   {
-   "id": "linkareer:372944",
-   "source": "linkareer",
+   "id": "hola:6b2abea779cc89a667c3bde7",
+   "source": "hola",
    "title": "[참가자 모집] CAU AI 창업 해커톤",
-   "host": "(주)스타트런",
-   "url": "https://linkareer.com/activity/372944",
-   "officialUrl": "http://www.startrun.co.kr/",
+   "host": "중앙대학교 캠퍼스타운",
+   "url": "https://holaworld.io/hola-it/6b2abea779cc89a667c3bde7",
+   "officialUrl": "https://forms.gle/1FFpjPvKxya1V4q1A",
    "applyStart": "2026-12-22",
    "applyEnd": "2027-01-03",
-   "postedAt": "2026-12-22",
+   "eventStart": null,
+   "eventEnd": null,
+   "postedAt": "2026-12-23",
    "prize": null,
    "place": "온라인",
-   "target": "대학생, 직장인/일반인",
-   "sourceCategory": "기획/아이디어, 창업",
+   "target": null,
+   "sourceCategory": "해커톤",
    "tags": [
-    "startup",
+    "dev",
     "ai",
-    "dev"
+    "startup"
    ],
    "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/372944"
-    },
     {
      "source": "hola",
      "url": "https://holaworld.io/hola-it/6b2abea779cc89a667c3bde7"
@@ -800,7 +798,7 @@
      "url": "https://event-us.kr/no1startrun/event/143187"
     }
    ],
-   "firstSeen": "2026-12-22",
+   "firstSeen": "2026-12-30",
    "grade": "추천",
    "reasonTags": [],
    "reasonText": "관심 분야(AI·해커톤)와 맞고 자격 조건에 걸리는 내용이 안 보여요."
@@ -2020,37 +2018,6 @@
     "대상 불가"
    ],
    "reasonText": "'청소년' 조건이라 지원 대상이 아니에요."
-  },
-  {
-   "id": "linkareer:369880",
-   "source": "linkareer",
-   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지 - 매주 최대 20명 상품권 증정!",
-   "host": "크리에이터클럽",
-   "url": "https://linkareer.com/activity/369880",
-   "officialUrl": "https://share.cre8orclub.com/event?go=weeklybest-linkareer",
-   "applyStart": "2026-12-08",
-   "applyEnd": "2027-01-31",
-   "postedAt": "2026-12-08",
-   "prize": null,
-   "place": null,
-   "target": "대상 제한 없음",
-   "sourceCategory": "디자인/순수미술/공예, 사진/영상/UCC",
-   "tags": [
-    "dev",
-    "video"
-   ],
-   "sources": [
-    {
-     "source": "linkareer",
-     "url": "https://linkareer.com/activity/369880"
-    }
-   ],
-   "firstSeen": "2026-12-12",
-   "grade": "비추천",
-   "reasonTags": [
-    "분야 불일치"
-   ],
-   "reasonText": "제목·분야에 '공예' 키워드가 있어요."
   },
   {
    "id": "linkareer:372188",
