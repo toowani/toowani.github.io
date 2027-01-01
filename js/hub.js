@@ -219,7 +219,7 @@ function stage(box, nowMs, play) {
       G.push([Math.max(0, pk[0][0][0] - LEAD), pk, mine.length ? mine : [emos[j % emos.length]]]);
     });
   }
-  const SEL = '.photo-box, .term, .hero h1, .lede, .mail, .socials .btn, .fact, .sec-head, .tl-head, .tl-year, .project-grid > *';
+  const SEL = '.photo-box, .term, .hero h1, .lede, .mail, .socials .btn, .fact, .sec-head, .tl-head, .tl-year, .award-grid > *, .project-grid > *';
   const TAU = Math.PI * 2, rnd = (a, b) => a + Math.random() * (b - a);
   const ease = (dt, r) => 1 - Math.exp(-dt * r);
   const back = (x) => { const c = 1.7; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; }; // 살짝 넘쳤다 돌아오는 등장 곡선

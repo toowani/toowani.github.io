@@ -110,6 +110,7 @@ section.block { padding: 64px 0 24px; scroll-margin-top: 40px; }
 .ev h3 a:hover, .ev p a:hover, .fact strong a:hover { color: var(--blue); text-decoration-color: var(--blue); }
 .ev p { margin-top: 2px; font-size: 14px; color: var(--g700); line-height: 1.55; }
 .ev .acts { margin-top: 10px; }
+.award-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .acts { display: flex; gap: 6px; }
 .ic {
   display: inline-flex; align-items: center; justify-content: center; gap: 4px;
@@ -159,13 +160,14 @@ footer a:hover { color: var(--g900); }
 /* ---------- 반응형 ---------- */
 @media (max-width: 860px) {
   .hero { padding: 40px 0 32px; }
-  .hero .wrap { grid-template-columns: 1fr; gap: 28px; }
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .photo-box { width: 160px; }
   .hero h1 { font-size: 38px; }
   .hero h1 small { font-size: 20px; }
   .lede { font-size: 17px; }
   .facts { grid-template-columns: repeat(2, 1fr); }
   .project-grid { grid-template-columns: 1fr; }
+  .award-grid { grid-template-columns: minmax(0, 1fr); }
   .tl::before, .tl-head { display: none; }
   .tl-year { grid-template-columns: 1fr; gap: 12px; }
   .tl-mark { order: -1; justify-content: flex-start; }
@@ -208,7 +210,11 @@ footer a:hover { color: var(--g900); }
   .ev > div { min-width: 0; }
 }
 @media (max-width: 480px) { .ev .nw { white-space: normal; } }
-@media (max-width: 359px) { .lede .nw { white-space: normal; } .facts { grid-template-columns: 1fr; } }
+@media (max-width: 430px) { /* 요약 칸 2열을 같은 너비로: 긴 낱말(전기전자컴퓨터공학)이 칸을 밀지 않게 */
+  .lede .nw { white-space: normal; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fact { padding: 18px 12px; } .fact strong { font-size: 15px; }
+}
+@media (max-width: 359px) { .auth-name { display: none; } .facts { grid-template-columns: 1fr; } }
 
 /* ---------- 히어로 대표곡: 한 줄 플레이어 (사이트에 올린 mp3를 <audio>로, hub.js) ---------- */
 .track {
