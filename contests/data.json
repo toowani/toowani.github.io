@@ -1,26 +1,26 @@
 {
- "generatedAt": "2027-01-01T16:19:00.363Z",
+ "generatedAt": "2027-01-01T16:37:03.506Z",
  "today": "2027-01-02",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 157,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "count": 158,
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "hola": {
    "ok": true,
    "count": 18,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "wevity": {
    "ok": true,
    "count": 101,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "devevent": {
    "ok": true,
    "count": 22,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "kstartup": {
    "ok": false,
@@ -32,32 +32,32 @@
   "contestkorea": {
    "ok": true,
    "count": 122,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "allcon": {
    "ok": true,
    "count": 45,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "aicontest": {
    "ok": true,
    "count": 241,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "devpost": {
    "ok": true,
    "count": 37,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "aifilm": {
    "ok": true,
    "count": 50,
-   "fetchedAt": "2027-01-01T16:18:59.394Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   },
   "hack123": {
    "ok": true,
    "count": 76,
-   "fetchedAt": "2027-01-01T16:18:59.395Z"
+   "fetchedAt": "2027-01-01T16:37:01.851Z"
   }
  },
  "count": 566,
@@ -5010,44 +5010,6 @@
    "score": 8
   },
   {
-   "id": "hola:6b3263ae5770fc36f2a426a0",
-   "source": "hola",
-   "title": "💳 목업 말고 실제 송금까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
-   "host": "주식회사 스위그, 바이올렛페이 주식회사",
-   "url": "https://holaworld.io/hola-it/6b3263ae5770fc36f2a426a0",
-   "officialUrl": "https://bank-in-terminal.swyp.im",
-   "applyStart": null,
-   "applyEnd": "2027-01-10",
-   "eventStart": "2027-01-15",
-   "eventEnd": "2027-01-16",
-   "postedAt": "2026-12-28",
-   "prize": null,
-   "place": "오프라인 · 마루180 (서울 강남구 역삼로 180",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev",
-    "ai"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b3263ae5770fc36f2a426a0"
-    }
-   ],
-   "firstSeen": "2026-12-30",
-   "scope": "domestic",
-   "kinds": [
-    "app"
-   ],
-   "grade": "확인 필요",
-   "reasonTags": [
-    "현장 참석"
-   ],
-   "reasonText": "현장 행사예요(마루180 (서울 강남구 역삼로 180). 갈 수 있는 날짜인지 확인하세요.",
-   "score": 7
-  },
-  {
    "id": "wevity:112723",
    "source": "wevity",
    "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
@@ -5626,6 +5588,53 @@
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요.",
    "score": 5
+  },
+  {
+   "id": "linkareer:374975",
+   "source": "linkareer",
+   "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+   "host": "(주)스위그",
+   "url": "https://linkareer.com/activity/374975",
+   "officialUrl": "https://bank-in-terminal.swyp.im",
+   "applyStart": "2027-01-02",
+   "applyEnd": "2027-01-10",
+   "postedAt": "2027-01-02",
+   "prize": null,
+   "place": "오프라인 · 마루180 (서울 강남구 역삼로 180",
+   "target": "대학생, 직장인/일반인",
+   "sourceCategory": "기획/아이디어, 과학/공학",
+   "tags": [
+    "ai",
+    "dev",
+    "idea"
+   ],
+   "sources": [
+    {
+     "source": "linkareer",
+     "url": "https://linkareer.com/activity/374975"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b3263ae5770fc36f2a426a0"
+    }
+   ],
+   "eventStart": "2027-01-15",
+   "eventEnd": "2027-01-16",
+   "ids": [
+    "linkareer:374975",
+    "hola:6b3263ae5770fc36f2a426a0"
+   ],
+   "firstSeen": "2026-12-30",
+   "scope": "domestic",
+   "kinds": [
+    "app"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "현장 참석"
+   ],
+   "reasonText": "현장 행사예요(마루180 (서울 강남구 역삼로 180). 갈 수 있는 날짜인지 확인하세요.",
+   "score": 7
   },
   {
    "id": "linkareer:365180",
