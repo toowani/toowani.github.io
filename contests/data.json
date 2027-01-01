@@ -1,26 +1,26 @@
 {
- "generatedAt": "2027-01-01T16:37:03.506Z",
+ "generatedAt": "2027-01-01T19:53:46.167Z",
  "today": "2027-01-02",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 158,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.926Z"
   },
   "hola": {
    "ok": true,
-   "count": 18,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "count": 20,
+   "fetchedAt": "2027-01-01T19:53:44.926Z"
   },
   "wevity": {
    "ok": true,
    "count": 101,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.926Z"
   },
   "devevent": {
    "ok": true,
    "count": 22,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.926Z"
   },
   "kstartup": {
    "ok": false,
@@ -32,35 +32,35 @@
   "contestkorea": {
    "ok": true,
    "count": 122,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.927Z"
   },
   "allcon": {
    "ok": true,
    "count": 45,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.927Z"
   },
   "aicontest": {
    "ok": true,
    "count": 241,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.927Z"
   },
   "devpost": {
    "ok": true,
    "count": 37,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.927Z"
   },
   "aifilm": {
    "ok": true,
    "count": 50,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.927Z"
   },
   "hack123": {
    "ok": true,
    "count": 76,
-   "fetchedAt": "2027-01-01T16:37:01.851Z"
+   "fetchedAt": "2027-01-01T19:53:44.927Z"
   }
  },
- "count": 566,
+ "count": 568,
  "items": [
   {
    "id": "contestkorea:202611270010",
@@ -5216,6 +5216,44 @@
    "score": 8
   },
   {
+   "id": "hola:6b37ee2d0765dd09261882e3",
+   "source": "hola",
+   "title": "Bank in Terminal - 개발자를 위한 금융 AI 해커톤",
+   "host": "스위프 SWYP",
+   "url": "https://holaworld.io/hola-it/6b37ee2d0765dd09261882e3",
+   "officialUrl": "https://event-us.kr/swypim/event/143906",
+   "applyStart": "2027-01-02",
+   "applyEnd": "2027-01-10",
+   "eventStart": "2027-01-15",
+   "eventEnd": "2027-01-16",
+   "postedAt": "2027-01-02",
+   "prize": null,
+   "place": "오프라인 · 서울/경기/인천",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b37ee2d0765dd09261882e3"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "domestic",
+   "kinds": [
+    "app"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "현장 참석"
+   ],
+   "reasonText": "현장 행사예요(서울/경기/인천). 갈 수 있는 날짜인지 확인하세요.",
+   "score": 7
+  },
+  {
    "id": "devpost:31222",
    "source": "devpost",
    "title": "checkpoint 1 — games for good",
@@ -7056,6 +7094,43 @@
    ],
    "reasonText": "해외 현장 참석이 조건이에요(Final in person in Bengaluru).",
    "score": 0
+  },
+  {
+   "id": "hola:6b37ee2e0765dd09261882f9",
+   "source": "hola",
+   "title": "Grok Build Hackathon Daejeon 참가자 모집",
+   "host": "One Degree Labs",
+   "url": "https://holaworld.io/hola-it/6b37ee2e0765dd09261882f9",
+   "officialUrl": "https://event-us.kr/onedegreelabs/event/143888",
+   "applyStart": "2027-01-01",
+   "applyEnd": "2027-01-12",
+   "eventStart": "2027-01-22",
+   "eventEnd": "2027-01-23",
+   "postedAt": "2027-01-02",
+   "prize": null,
+   "place": "오프라인 · 충청/대전/세종",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b37ee2e0765dd09261882f9"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "domestic",
+   "kinds": [
+    "app"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "현장 참석"
+   ],
+   "reasonText": "현장 행사예요(충청/대전/세종). 갈 수 있는 날짜인지 확인하세요.",
+   "score": 6
   },
   {
    "id": "aicontest:AIC-172",
