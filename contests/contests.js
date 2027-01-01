@@ -42,17 +42,27 @@
   save();
 
   /* ---------- 상수 ---------- */
-  var SOURCE_LABEL = { linkareer: "링커리어", hola: "홀라", wevity: "위비티", devevent: "Dev-Event", kstartup: "K-Startup" };
-  var TAG_LABEL = { ai: "AI", dev: "해커톤·개발", startup: "창업", video: "영상" };
+  var SOURCE_LABEL = { linkareer: "링커리어", hola: "홀라", wevity: "위비티", devevent: "Dev-Event", kstartup: "K-Startup", contestkorea: "콘테스트코리아", allcon: "올콘", aicontest: "aicontest.info", devpost: "Devpost", aifilm: "aifilmcontests", hack123: "hack123" };
+  var TAG_LABEL = { ai: "AI", dev: "해커톤·개발", startup: "창업", video: "영상", music: "음악", idea: "아이디어·기획", design: "디자인" };
+  var KIND_LABEL = { video: "영상", music: "음악", image: "이미지·디자인", app: "앱·서비스", text: "글·기획서", data: "데이터·모델", hardware: "하드웨어", game: "게임" };
   var KST = 9 * 60 * 60 * 1000;
   function todayKST() { return new Date(Date.now() + KST).toISOString().slice(0, 10); }
   function dayDiff(a, b) { return Math.round((Date.parse(a + "T00:00:00Z") - Date.parse(b + "T00:00:00Z")) / 86400000); }
   function fmtDate(d) { return d ? d.slice(2).replace(/-/g, ".") : "?"; }
+  /* 해외 대회는 마감 시각(UTC)을 한국 시각으로 바꿔 보여준다 */
+  function endTime(it) {
+    if (!it.applyEndAt) return "";
+    var t = new Date(Date.parse(it.applyEndAt) + KST).toISOString().slice(11, 16);
+    return t === "00:00" && it.scope === "domestic" ? "" : t;
+  }
 
   /* ---------- 필터 상태 ---------- */
   var filters = {
     q: "",
-    cats: { ai: true, dev: true, startup: true, video: true },
+    cats: { ai: true, dev: true, startup: true, video: true, music: true, idea: true, design: true },
+    kinds: {},
+    scope: { domestic: true, global: true },
+    noVenue: false, noAiBan: false,
     status: { open: true, upcoming: true, closed: false },
     sources: {},
     starOnly: false, hideApplied: false, showHidden: false, newOnly: false,
@@ -61,7 +71,11 @@
   if (state.filters) {
     try {
       var f = state.filters;
-      if (f.cats) filters.cats = f.cats;
+      // 나중에 생긴 분야는 저장된 필터에 없다 — 켜진 상태로 더한다
+      if (f.cats) Object.keys(f.cats).forEach(function (k) { filters.cats[k] = !!f.cats[k]; });
+      if (f.kinds) filters.kinds = f.kinds;
+      if (f.scope) filters.scope = f.scope;
+      filters.noVenue = !!f.noVenue; filters.noAiBan = !!f.noAiBan;
       if (f.status) filters.status = f.status;
       if (f.sources) filters.sources = f.sources;
       if (f.sort) filters.sort = f.sort;
@@ -69,7 +83,7 @@
     } catch (e) { /* ignore */ }
   }
   function persistFilters() {
-    state.filters = { cats: filters.cats, status: filters.status, sources: filters.sources, sort: filters.sort, hideApplied: filters.hideApplied };
+    state.filters = { cats: filters.cats, kinds: filters.kinds, scope: filters.scope, noVenue: filters.noVenue, noAiBan: filters.noAiBan, status: filters.status, sources: filters.sources, sort: filters.sort, hideApplied: filters.hideApplied };
     save();
   }
 
@@ -78,6 +92,14 @@
   var TODAY = todayKST();
 
   function enrich(it) {
+    // 병합으로 대표 id가 바뀌어도 관심·지원함·메모가 이어지게 옮긴다
+    (it.ids || []).forEach(function (id) {
+      if (id === it.id) return;
+      ["star", "applied", "hidden", "memo", "gradeOverride"].forEach(function (k) {
+        if (state[k][id] && !state[k][it.id]) { state[k][it.id] = state[k][id]; delete state[k][id]; }
+      });
+    });
+    it.scope = it.scope || "domestic";
     it._srcs = [];
     var seen = {};
     (it.sources || [{ source: it.source, url: it.url }]).forEach(function (s) {
@@ -91,7 +113,9 @@
       it._status = it.applyStart && dayDiff(it.applyStart, TODAY) > 0 ? "upcoming" : "open";
     }
     it._new = !!(prevVisit && it.firstSeen && it.firstSeen > prevVisit.slice(0, 10)) || (!prevVisit && false);
-    it._hay = [it.title, it.host, it.sourceCategory, it.target, it.place, it.prize].filter(Boolean).join(" ").toLowerCase();
+    it._venue = /^오프라인/.test(it.place || "") || (it.reasonTags || []).indexOf("현장 참석") >= 0;
+    it._aiBan = !!(it.notice && it.notice.ai === "ban");
+    it._hay = [it.title, it.host, it.sourceCategory, it.target, it.place, it.prize, it.summary].filter(Boolean).join(" ").toLowerCase();
     return it;
   }
 
@@ -109,6 +133,11 @@
     if (filters.newOnly && !it._new) return false;
     if (!filters.status[it._status]) return false;
     if (!it.tags.some(function (t) { return filters.cats[t]; })) return false;
+    if (!filters.scope[it.scope]) return false;
+    if (filters.noVenue && it._venue) return false;
+    if (filters.noAiBan && it._aiBan) return false;
+    var kindOn = Object.keys(filters.kinds).filter(function (k) { return filters.kinds[k]; });
+    if (kindOn.length && !(it.kinds || []).some(function (k) { return filters.kinds[k]; })) return false;
     var srcOn = Object.keys(filters.sources).filter(function (k) { return filters.sources[k]; });
     if (srcOn.length && !it._srcs.some(function (s) { return filters.sources[s.source]; })) return false;
     if (filters.q) {
@@ -120,6 +149,7 @@
 
   var SORTERS = {
     deadline: function (a, b) { return (a.applyEnd || "9999").localeCompare(b.applyEnd || "9999") || a.title.localeCompare(b.title); },
+    fit: function (a, b) { return (b.score || 0) - (a.score || 0) || SORTERS.deadline(a, b); },
     new: function (a, b) { return (b.firstSeen || "").localeCompare(a.firstSeen || "") || (b.postedAt || "").localeCompare(a.postedAt || "") || SORTERS.deadline(a, b); },
     start: function (a, b) { return (b.applyStart || "").localeCompare(a.applyStart || "") || SORTERS.deadline(a, b); },
     title: function (a, b) { return a.title.localeCompare(b.title, "ko"); },
@@ -167,7 +197,9 @@
     else {
       e.textContent = it._d === 0 ? "D-DAY" : "D-" + it._d;
       if (it._d <= 1) e.classList.add("d1"); else if (it._d <= 3) e.classList.add("d3"); else if (it._d <= 7) e.classList.add("d7");
-      small.textContent = fmtDate(it.applyEnd);
+      var at = endTime(it);
+      small.textContent = at ? fmtDate(it.applyEnd).slice(3) + " " + at : fmtDate(it.applyEnd);
+      if (at) e.title = "한국 시각 " + it.applyEnd + " " + at + " 마감";
     }
     e.appendChild(small);
     return e;
@@ -197,16 +229,27 @@
     if (it.host) sub.appendChild(el("span", "host", it.host));
     var period = el("span", "period");
     period.appendChild(document.createTextNode("접수 " + fmtDate(it.applyStart) + " ~ "));
-    period.appendChild(el("b", null, it.applyEnd ? fmtDate(it.applyEnd) : "?"));
+    period.appendChild(el("b", null, it.applyEnd ? fmtDate(it.applyEnd) + (endTime(it) ? " " + endTime(it) + " KST" : "") : "?"));
     sub.appendChild(period);
     if (it.eventStart && it.source !== "wevity") sub.appendChild(el("span", null, "행사 " + fmtDate(it.eventStart) + (it.eventEnd && it.eventEnd !== it.eventStart ? " ~ " + fmtDate(it.eventEnd) : "")));
     if (it.prize) sub.appendChild(el("span", null, "상금 " + it.prize));
     if (it.place) sub.appendChild(el("span", null, it.place));
+    if (it.fee && it.fee !== "무료") sub.appendChild(el("span", "fee", "참가비 " + it.fee));
     if (it.target) sub.appendChild(el("span", null, (/^대상/.test(it.target) ? "" : "대상 ") + it.target));
     main.appendChild(sub);
+    if (it.summary || it.eligibility) {
+      var sm = el("div", "summary-line", it.summary || "");
+      if (it.eligibility) sm.appendChild(el("span", "elig", (it.summary ? " · " : "") + "자격: " + it.eligibility));
+      main.appendChild(sm);
+    }
 
     var tags = el("div", "tags");
     it.tags.forEach(function (t) { tags.appendChild(el("span", "tag t-" + t, TAG_LABEL[t] || t)); });
+    if (it.notice && it.notice.ai) {
+      var rule = el("span", "tag ai-" + it.notice.ai, it._aiBan ? "AI 제한 문구" : "AI 사용 표기");
+      rule.title = it.notice.aiText || "";
+      tags.appendChild(rule);
+    }
     if (it.sourceCategory) tags.appendChild(el("span", "tag cat", it.sourceCategory));
     it._srcs.forEach(function (s) { tags.appendChild(link(s.url, "tag src", SOURCE_LABEL[s.source] || s.source, "출처 페이지 열기")); });
     if (it.reasonTags && it.reasonTags.length) it.reasonTags.forEach(function (t) { tags.appendChild(el("span", "tag reason", t)); });
@@ -411,6 +454,19 @@
       persistFilters(); render();
     });
   });
+  function bindMap(sel, attr, key) {
+    $$(sel + " .chip[data-" + attr + "]").forEach(function (b) {
+      var v = b.dataset[attr];
+      b.classList.toggle("on", !!filters[key][v]);
+      b.addEventListener("click", function () {
+        filters[key][v] = !filters[key][v];
+        b.classList.toggle("on", filters[key][v]);
+        persistFilters(); render();
+      });
+    });
+  }
+  bindMap("#chips-kind", "kind", "kinds");
+  bindMap("#chips-scope", "scope", "scope");
   function bindToggle(id, key, persist) {
     var b = $(id);
     b.classList.toggle("on", !!filters[key]);
@@ -423,6 +479,8 @@
   }
   bindToggle("#f-star", "starOnly");
   bindToggle("#f-hide-applied", "hideApplied", true);
+  bindToggle("#f-no-venue", "noVenue", true);
+  bindToggle("#f-no-aiban", "noAiBan", true);
   bindToggle("#f-show-hidden", "showHidden");
   bindToggle("#f-new", "newOnly");
 
@@ -473,6 +531,7 @@
     .then(function (d) {
       DATA = d;
       DATA.items = (d.items || []).map(enrich);
+      save(); // enrich에서 옮긴 표시를 저장
       // 마감된 지원함/관심 항목이 data에서 사라져도 상태는 남는다 — 정리는 사용자 몫(백업에 포함)
       renderSourceChips();
       renderMeta();
