@@ -1,66 +1,64 @@
 {
- "generatedAt": "2027-01-01T19:53:46.167Z",
+ "generatedAt": "2027-01-02T06:21:47.204Z",
  "today": "2027-01-02",
  "sources": {
   "linkareer": {
    "ok": true,
    "count": 158,
-   "fetchedAt": "2027-01-01T19:53:44.926Z"
+   "fetchedAt": "2027-01-02T06:21:45.429Z"
   },
   "hola": {
    "ok": true,
-   "count": 20,
-   "fetchedAt": "2027-01-01T19:53:44.926Z"
+   "count": 21,
+   "fetchedAt": "2027-01-02T06:21:45.429Z"
   },
   "wevity": {
    "ok": true,
    "count": 101,
-   "fetchedAt": "2027-01-01T19:53:44.926Z"
+   "fetchedAt": "2027-01-02T06:21:45.429Z"
   },
   "devevent": {
    "ok": true,
    "count": 22,
-   "fetchedAt": "2027-01-01T19:53:44.926Z"
+   "fetchedAt": "2027-01-02T06:21:45.429Z"
   },
   "kstartup": {
-   "ok": false,
-   "count": 0,
-   "error": "K-Startup 시스템 점검 중",
-   "fetchedAt": "2027-01-01T06:57:38.032Z",
-   "stale": true
+   "ok": true,
+   "count": 2,
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   },
   "contestkorea": {
    "ok": true,
    "count": 122,
-   "fetchedAt": "2027-01-01T19:53:44.927Z"
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   },
   "allcon": {
    "ok": true,
    "count": 45,
-   "fetchedAt": "2027-01-01T19:53:44.927Z"
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   },
   "aicontest": {
    "ok": true,
-   "count": 241,
-   "fetchedAt": "2027-01-01T19:53:44.927Z"
+   "count": 245,
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   },
   "devpost": {
    "ok": true,
    "count": 37,
-   "fetchedAt": "2027-01-01T19:53:44.927Z"
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   },
   "aifilm": {
    "ok": true,
-   "count": 50,
-   "fetchedAt": "2027-01-01T19:53:44.927Z"
+   "count": 51,
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   },
   "hack123": {
    "ok": true,
-   "count": 76,
-   "fetchedAt": "2027-01-01T19:53:44.927Z"
+   "count": 79,
+   "fetchedAt": "2027-01-02T06:21:45.430Z"
   }
  },
- "count": 568,
+ "count": 575,
  "items": [
   {
    "id": "contestkorea:202611270010",
@@ -908,11 +906,11 @@
    "score": 2
   },
   {
-   "id": "aifilm:omni-tokyo-2027",
+   "id": "aifilm:omni-international-ai-film-festival-2027",
    "source": "aifilm",
-   "title": "OMNI International AI Film Festival — Tokyo 2027 (First Edition)",
-   "host": "OMNI International AI Film Festival",
-   "url": "https://aifilmcontests.com/contests/omni-tokyo-2027",
+   "title": "OMNI International AI Film Festival Tokyo 2027",
+   "host": "OMNI AI Film Festival",
+   "url": "https://aifilmcontests.com/contests/omni-international-ai-film-festival-2027",
    "officialUrl": "https://www.omnitokyo.com/2027/",
    "applyStart": null,
    "applyEnd": "2027-01-01",
@@ -920,8 +918,8 @@
    "prize": "Total prize pool over ¥500,000 across short film, animation, commercial and sponsor/jury…",
    "place": "온라인",
    "target": null,
-   "summary": "Tokyo's first OMNI AI film festival: a one-day screening, awards ceremony and talks for AI-made short films, animation and 30-second commercials at Digital Hollywood University's…",
-   "sourceCategory": "AI 영상 · Short Film, Animation, Commercial",
+   "summary": "Make a short, animation or 30-second ad with AI; selected films screen in Tokyo. This festival celebrates innovative uses of AI in film and provides a platform for filmmakers to s…",
+   "sourceCategory": "AI 영상 · Short Film",
    "fee": "무료",
    "tags": [
     "ai",
@@ -930,16 +928,16 @@
    "sources": [
     {
      "source": "aifilm",
-     "url": "https://aifilmcontests.com/contests/omni-tokyo-2027"
+     "url": "https://aifilmcontests.com/contests/omni-international-ai-film-festival-2027"
     },
     {
      "source": "aifilm",
-     "url": "https://aifilmcontests.com/contests/omni-international-ai-film-festival-2027"
+     "url": "https://aifilmcontests.com/contests/omni-tokyo-2027"
     }
    ],
    "ids": [
-    "aifilm:omni-tokyo-2027",
-    "aifilm:omni-international-ai-film-festival-2027"
+    "aifilm:omni-international-ai-film-festival-2027",
+    "aifilm:omni-tokyo-2027"
    ],
    "firstSeen": "2027-01-02",
    "scope": "global",
@@ -1140,48 +1138,6 @@
    "score": 3
   },
   {
-   "id": "aicontest:AIC-226",
-   "source": "aicontest",
-   "title": "Xelta AI Global Creator Challenge 2026",
-   "host": "Xelta",
-   "url": "https://aicontest.info/contest/xelta-ai-global-creator-challenge-2026/",
-   "officialUrl": "https://xelta.ai/contest",
-   "applyStart": null,
-   "applyEnd": "2027-01-02",
-   "applyEndAt": "2027-01-01T23:59:00.000Z",
-   "submitEnd": null,
-   "postedAt": "2026-12-18",
-   "prize": "iPhone 18 Pro",
-   "place": "온라인",
-   "target": null,
-   "summary": "Make an original Xelta-branded video with any AI tools.",
-   "sourceCategory": "Video generation, AI film",
-   "tags": [
-    "ai",
-    "video",
-    "dev"
-   ],
-   "format": "Hackathon",
-   "eligibility": "The official site says it is open to creators worldwide who follow their local laws. No excluded regions are listed.",
-   "platformNote": null,
-   "sources": [
-    {
-     "source": "aicontest",
-     "url": "https://aicontest.info/contest/xelta-ai-global-creator-challenge-2026/"
-    }
-   ],
-   "firstSeen": "2027-01-02",
-   "scope": "global",
-   "kinds": [
-    "app",
-    "video"
-   ],
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요.",
-   "score": 6
-  },
-  {
    "id": "wevity:112736",
    "source": "wevity",
    "title": "ZENprep Global AI Marketing Challenge",
@@ -1342,7 +1298,7 @@
    "applyEnd": "2027-01-03",
    "postedAt": "2026-12-30",
    "prize": "다양한 혜택",
-   "place": null,
+   "place": "온라인",
    "target": "대학생",
    "sourceCategory": "기획/아이디어",
    "tags": [
@@ -1358,6 +1314,10 @@
     {
      "source": "linkareer",
      "url": "https://linkareer.com/activity/374514"
+    },
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b3881610765dd09261981f0"
     },
     {
      "source": "wevity",
@@ -1385,6 +1345,7 @@
    ],
    "ids": [
     "linkareer:374514",
+    "hola:6b3881610765dd09261981f0",
     "wevity:113157",
     "contestkorea:202612300007",
     "allcon:546623"
@@ -4608,6 +4569,42 @@
    "score": 6
   },
   {
+   "id": "aifilm:le-general-ai-ad-competition-2027",
+   "source": "aifilm",
+   "title": "Le Général 2027 AI Ad Competition",
+   "host": "AdArena (for Le Général)",
+   "url": "https://aifilmcontests.com/contests/le-general-ai-ad-competition-2027",
+   "officialUrl": "https://adarena.app/challenges/le-general",
+   "applyStart": null,
+   "applyEnd": "2027-01-08",
+   "postedAt": null,
+   "prize": "$15,000 cash across 30 winning ads",
+   "place": "온라인",
+   "target": null,
+   "summary": "Create an AI-generated vertical video ad picturing life at Le Général, a new seaside tower in Bat Yam, Israel. 30 winning ads split $15,000 cash, judged by AdArena's brand and AI…",
+   "sourceCategory": "AI 영상 · Advertising",
+   "fee": "무료",
+   "tags": [
+    "ai",
+    "video"
+   ],
+   "sources": [
+    {
+     "source": "aifilm",
+     "url": "https://aifilmcontests.com/contests/le-general-ai-ad-competition-2027"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "video"
+   ],
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요.",
+   "score": 9
+  },
+  {
    "id": "aicontest:AIC-145",
    "source": "aicontest",
    "title": "RAISE-27",
@@ -5904,6 +5901,10 @@
      }
     },
     {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992"
+    },
+    {
      "source": "contestkorea",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612250001"
     }
@@ -5911,6 +5912,7 @@
    "ids": [
     "linkareer:371069",
     "wevity:112862",
+    "kstartup:179992",
     "contestkorea:202612250001"
    ],
    "firstSeen": "2026-12-14",
@@ -7014,6 +7016,43 @@
    "score": 9
   },
   {
+   "id": "hola:6b372fc50765dd0926177281",
+   "source": "hola",
+   "title": "[참가자 모집] Grok Build Hackathon Daejeon (무료, 1월 12일 마감)",
+   "host": "Eric Kim (One Degree Labs)",
+   "url": "https://holaworld.io/hola-it/6b372fc50765dd0926177281",
+   "officialUrl": "https://luma.com/gfe51ypu?utm_source=holaworld",
+   "applyStart": "2027-01-01",
+   "applyEnd": "2027-01-12",
+   "eventStart": "2027-01-22",
+   "eventEnd": "2027-01-23",
+   "postedAt": "2027-01-01",
+   "prize": null,
+   "place": "오프라인 · 국립중앙과학관 (대전 유성구 대덕대로 481",
+   "target": null,
+   "sourceCategory": "해커톤",
+   "tags": [
+    "dev"
+   ],
+   "sources": [
+    {
+     "source": "hola",
+     "url": "https://holaworld.io/hola-it/6b372fc50765dd0926177281"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "domestic",
+   "kinds": [
+    "app"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "현장 참석"
+   ],
+   "reasonText": "현장 행사예요(국립중앙과학관 (대전 유성구 대덕대로 481). 갈 수 있는 날짜인지 확인하세요.",
+   "score": 6
+  },
+  {
    "id": "aicontest:AIC-212",
    "source": "aicontest",
    "title": "3rd MLIT Geospatial Data Challenge (Japan)",
@@ -7094,43 +7133,6 @@
    ],
    "reasonText": "해외 현장 참석이 조건이에요(Final in person in Bengaluru).",
    "score": 0
-  },
-  {
-   "id": "hola:6b37ee2e0765dd09261882f9",
-   "source": "hola",
-   "title": "Grok Build Hackathon Daejeon 참가자 모집",
-   "host": "One Degree Labs",
-   "url": "https://holaworld.io/hola-it/6b37ee2e0765dd09261882f9",
-   "officialUrl": "https://event-us.kr/onedegreelabs/event/143888",
-   "applyStart": "2027-01-01",
-   "applyEnd": "2027-01-12",
-   "eventStart": "2027-01-22",
-   "eventEnd": "2027-01-23",
-   "postedAt": "2027-01-02",
-   "prize": null,
-   "place": "오프라인 · 충청/대전/세종",
-   "target": null,
-   "sourceCategory": "해커톤",
-   "tags": [
-    "dev"
-   ],
-   "sources": [
-    {
-     "source": "hola",
-     "url": "https://holaworld.io/hola-it/6b37ee2e0765dd09261882f9"
-    }
-   ],
-   "firstSeen": "2027-01-02",
-   "scope": "domestic",
-   "kinds": [
-    "app"
-   ],
-   "grade": "확인 필요",
-   "reasonTags": [
-    "현장 참석"
-   ],
-   "reasonText": "현장 행사예요(충청/대전/세종). 갈 수 있는 날짜인지 확인하세요.",
-   "score": 6
   },
   {
    "id": "aicontest:AIC-172",
@@ -9872,6 +9874,42 @@
    "score": 0
   },
   {
+   "id": "hack123:bengaluru-hacks-2027",
+   "source": "hack123",
+   "title": "Bengaluru Hacks 2027",
+   "host": null,
+   "url": "https://hack123.henryht.sh/h/bengaluru-hacks-2027",
+   "officialUrl": null,
+   "applyStart": null,
+   "applyEnd": "2027-01-17",
+   "eventStart": "2027-01-02",
+   "postedAt": null,
+   "prize": null,
+   "place": "온라인",
+   "target": "Students in India",
+   "summary": null,
+   "sourceCategory": "AI, Software development",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hack123",
+     "url": "https://hack123.henryht.sh/h/bengaluru-hacks-2027"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [],
+   "grade": "비추천",
+   "reasonTags": [
+    "대상 불가"
+   ],
+   "reasonText": "참가 자격이 정해져 있어요(Students in India).",
+   "score": 0
+  },
+  {
    "id": "hack123:frontier-security-hackathon-2027",
    "source": "hack123",
    "title": "Frontier Security Hackathon 2027",
@@ -10827,8 +10865,8 @@
      "url": "https://hack123.henryht.sh/en/h/neighborhood-hacks-accessibility-challenge-2027"
     }
    ],
-   "eventStart": "2027-01-14",
-   "summary": "A global online hackathon for high school and college students (ages 13+) focused on building practical accessibility and assistive technology for people with disabilities.",
+   "eventStart": "2027-01-15",
+   "summary": "A global online hackathon for high school, undergraduate, and graduate students (ages 13+) focused on building practical accessibility and assistive technology for people with dis…",
    "ids": [
     "devpost:32455",
     "hack123:neighborhood-hacks-accessibility-challenge-2027"
@@ -13517,6 +13555,47 @@
    "score": 7
   },
   {
+   "id": "aicontest:AIC-407",
+   "source": "aicontest",
+   "title": "Asmongold AI Game Jam 2027",
+   "host": "Asmongold",
+   "url": "https://aicontest.info/contest/asmongold-ai-game-jam-2027/",
+   "officialUrl": "https://joinaigamejam.com/",
+   "applyStart": "2027-01-01",
+   "applyEnd": "2027-01-29",
+   "applyEndAt": "2027-01-29T05:59:00.000Z",
+   "submitEnd": null,
+   "postedAt": "2027-01-02",
+   "prize": "$100,000 · 1등 $50,000",
+   "place": "온라인",
+   "target": null,
+   "summary": "Build a free playable PC or browser game from scratch in 28 days with optional AI tools for $100,000.",
+   "sourceCategory": "Games, Coding",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "format": "Hackathon",
+   "eligibility": "Open globally to developers aged 18+ with a Discord account registered before December 1, 2026 linked to Twitch.",
+   "platformNote": null,
+   "sources": [
+    {
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/asmongold-ai-game-jam-2027/"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "app",
+    "game"
+   ],
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요.",
+   "score": 7
+  },
+  {
    "id": "devevent:https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
    "source": "devevent",
    "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
@@ -14768,6 +14847,41 @@
    "score": 7
   },
   {
+   "id": "kstartup:177113",
+   "source": "kstartup",
+   "title": "경남 수도권 투자유치 거점센터 (G-Space@TIPS) 2026 G-Demoday&G-Mentoring day",
+   "host": "(유)제피러스랩",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177113",
+   "officialUrl": null,
+   "applyStart": "2026-04-09",
+   "applyEnd": "2027-01-31",
+   "postedAt": "2026-04-09",
+   "prize": null,
+   "place": null,
+   "target": null,
+   "sourceCategory": "민간, 시설ㆍ공간ㆍ보육",
+   "tags": [
+    "startup"
+   ],
+   "sources": [
+    {
+     "source": "kstartup",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177113"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "domestic",
+   "kinds": [
+    "text"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "지역 확인 필요"
+   ],
+   "reasonText": "'경남' 이름이 있지만 거주·재학 조건 문구는 없어요. 공고에서 확인하세요.",
+   "score": 4
+  },
+  {
    "id": "linkareer:368355",
    "source": "linkareer",
    "title": "국민추천제 개편 누리집 탐정단 모집",
@@ -15798,40 +15912,47 @@
    "score": 7
   },
   {
-   "id": "aifilm:qynari-story-competition-2027",
-   "source": "aifilm",
-   "title": "Qynari Story Competition: Build a Story, Win $10,000",
-   "host": "Deep Real Inc. (Qynari)",
-   "url": "https://aifilmcontests.com/contests/qynari-story-competition-2027",
-   "officialUrl": "https://qynari.com/articles/Build-a-story-Win-$10000",
-   "applyStart": null,
+   "id": "aicontest:AIC-405",
+   "source": "aicontest",
+   "title": "Neurathon 2027",
+   "host": "NIT Silchar",
+   "url": "https://aicontest.info/contest/neurathon-2027/",
+   "officialUrl": "https://unstop.com/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995",
+   "applyStart": "2027-01-02",
    "applyEnd": "2027-02-01",
-   "postedAt": null,
-   "prize": "$10,000 grand prize plus five $500 category prizes ( $12,500 total)",
-   "place": "온라인",
-   "target": null,
-   "summary": "A free competition for interactive, branching stories published on Qynari, with a dedicated Best AI Artwork (film or stills) category alongside Best Story, Best Educational Use, B…",
-   "sourceCategory": "AI 영상 · Experimental",
-   "fee": "무료",
+   "applyEndAt": "2027-01-31T18:29:00.000Z",
+   "submitEnd": "2027-03-08",
+   "postedAt": "2027-01-02",
+   "prize": "₹70,000 · 1등 ₹35,000",
+   "place": "오프라인 포함",
+   "target": "Undergraduates only; in-person finals in India",
+   "summary": "Undergraduate teams build deployable AI/ML applications with online MVP rounds and on-site finals in India.",
+   "sourceCategory": "Coding, Machine Learning",
    "tags": [
     "ai",
-    "video"
+    "dev"
    ],
+   "format": "Hackathon",
+   "eligibility": "Open to undergraduate college students in teams of 2 to 4; in-person finals at NIT Silchar in India.",
+   "platformNote": null,
    "sources": [
     {
-     "source": "aifilm",
-     "url": "https://aifilmcontests.com/contests/qynari-story-competition-2027"
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/neurathon-2027/"
     }
    ],
    "firstSeen": "2027-01-02",
    "scope": "global",
    "kinds": [
-    "video"
+    "app",
+    "data"
    ],
-   "grade": "추천",
-   "reasonTags": [],
-   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요.",
-   "score": 7
+   "grade": "비추천",
+   "reasonTags": [
+    "지역 불가"
+   ],
+   "reasonText": "해외 현장 참석이 조건이에요(Undergraduates only; in-person finals in India).",
+   "score": 0
   },
   {
    "id": "devpost:32360",
@@ -16355,6 +16476,57 @@
    "score": 5
   },
   {
+   "id": "aicontest:AIC-411",
+   "source": "aicontest",
+   "title": "Qynari Story Competition",
+   "host": "Deep Real",
+   "url": "https://aicontest.info/contest/qynari-story-competition-2027/",
+   "officialUrl": "https://qynari.com/articles/Build-a-story-Win-$10000",
+   "applyStart": "2026-11-22",
+   "applyEnd": "2027-02-02",
+   "applyEndAt": "2027-02-01T23:59:00.000Z",
+   "submitEnd": null,
+   "postedAt": "2027-01-02",
+   "prize": "$12,500 · 1등 $10,000",
+   "place": "온라인",
+   "target": null,
+   "summary": "Create an original branching interactive video story on Qynari using AI or live-action assets for a $10,000 grand prize.",
+   "sourceCategory": "Film, Interactive Story",
+   "tags": [
+    "ai",
+    "video",
+    "dev"
+   ],
+   "format": "Hackathon",
+   "eligibility": "Open globally to entrants aged 18+ (or local age of majority), excluding Brazil, Italy, Russia, Belarus, Cuba, Iran, North Korea, Syria, Crimea, Donetsk, Luhansk, and US…",
+   "platformNote": null,
+   "sources": [
+    {
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/qynari-story-competition-2027/"
+    },
+    {
+     "source": "aifilm",
+     "url": "https://aifilmcontests.com/contests/qynari-story-competition-2027"
+    }
+   ],
+   "fee": "무료",
+   "ids": [
+    "aicontest:AIC-411",
+    "aifilm:qynari-story-competition-2027"
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "app",
+    "video"
+   ],
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "자격 조건에 걸리는 내용이 안 보여요.",
+   "score": 4
+  },
+  {
    "id": "linkareer:369097",
    "source": "linkareer",
    "title": "LOTTE Design Challenge 2027",
@@ -16869,6 +17041,42 @@
    "reasonTags": [],
    "reasonText": "자격 조건에 걸리는 내용이 안 보여요.",
    "score": 4
+  },
+  {
+   "id": "hack123:devsprint-india-hackathon-2027",
+   "source": "hack123",
+   "title": "DevSprint India Hackathon",
+   "host": null,
+   "url": "https://hack123.henryht.sh/h/devsprint-india-hackathon-2027",
+   "officialUrl": null,
+   "applyStart": null,
+   "applyEnd": "2027-02-06",
+   "eventStart": "2027-02-07",
+   "postedAt": null,
+   "prize": null,
+   "place": "온라인",
+   "target": null,
+   "summary": null,
+   "sourceCategory": "Software development, AI",
+   "tags": [
+    "dev",
+    "ai"
+   ],
+   "sources": [
+    {
+     "source": "hack123",
+     "url": "https://hack123.henryht.sh/h/devsprint-india-hackathon-2027"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "app"
+   ],
+   "grade": "추천",
+   "reasonTags": [],
+   "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요.",
+   "score": 6
   },
   {
    "id": "aicontest:AIC-401",
@@ -17800,48 +18008,6 @@
    "score": 7
   },
   {
-   "id": "aicontest:AIC-394",
-   "source": "aicontest",
-   "title": "Baidu DuMate Lead the Future AI App Innovation Contest",
-   "host": "Baidu",
-   "url": "https://aicontest.info/contest/lingjian-future-ai-app-contest-2027/",
-   "officialUrl": "https://mp.weixin.qq.com/s?__biz=MzA5NTQ5MzE5OQ==&mid=2653161776&idx=4&sn=83bc2399746b1ca673b00b041583365d",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2027-02-15",
-   "applyEndAt": "2027-02-14T15:59:00.000Z",
-   "submitEnd": null,
-   "postedAt": "2026-12-30",
-   "prize": "¥12,600 · 1등 ¥3,000",
-   "place": "온라인",
-   "target": null,
-   "summary": "Make an AI app in Baidu DuMate. Submit by January 15 to be in the running for prizes.",
-   "sourceCategory": "Coding, AI apps",
-   "tags": [
-    "ai",
-    "dev"
-   ],
-   "format": "Hackathon",
-   "eligibility": "Open to all ages. The article gives no regional limits. Registration requires phone verification by text message.",
-   "platformNote": "중국 플랫폼",
-   "sources": [
-    {
-     "source": "aicontest",
-     "url": "https://aicontest.info/contest/lingjian-future-ai-app-contest-2027/"
-    }
-   ],
-   "firstSeen": "2027-01-02",
-   "scope": "global",
-   "kinds": [
-    "app"
-   ],
-   "grade": "확인 필요",
-   "reasonTags": [
-    "가입 확인 필요"
-   ],
-   "reasonText": "중국 플랫폼에서 열려요. 해외 번호로 가입되는지 먼저 확인하세요.",
-   "score": 5
-  },
-  {
    "id": "aicontest:AIC-229",
    "source": "aicontest",
    "title": "HackRare 2027",
@@ -18010,7 +18176,7 @@
    "postedAt": null,
    "prize": null,
    "place": "온라인",
-   "target": null,
+   "target": "Students",
    "sourceCategory": "Databases, Web, Beginner Friendly",
    "tags": [
     "dev",
@@ -18020,7 +18186,17 @@
     {
      "source": "devpost",
      "url": "https://teens-in-ai.devpost.com/"
+    },
+    {
+     "source": "hack123",
+     "url": "https://hack123.henryht.sh/en/h/teens-in-ai-global-challenge-2027"
     }
+   ],
+   "eventStart": "2026-11-15",
+   "summary": "A global online AI hackathon for students aged 13+ hosted by Teens in AI on Devpost, running through February 15, 2027 (1:45 PM EST).",
+   "ids": [
+    "devpost:31905",
+    "hack123:teens-in-ai-global-challenge-2027"
    ],
    "firstSeen": "2027-01-02",
    "scope": "global",
@@ -18082,6 +18258,58 @@
    "reasonTags": [],
    "reasonText": "관심 분야(AI)와 맞고 자격 조건에 걸리는 내용이 안 보여요.",
    "score": 7
+  },
+  {
+   "id": "aicontest:AIC-408",
+   "source": "aicontest",
+   "title": "2027 Jiujiang Balihu AI Culture & Tourism Comic Drama Contest",
+   "host": "Jiujiang Balihu New District Management Committee",
+   "url": "https://aicontest.info/contest/jiujiang-balihu-ai-tourism-comic-drama-2027/",
+   "officialUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MjYxMTk2OA==&mid=2650311279&idx=1&sn=f07a47e887126a316cc205dc99ac1b77&chksm=bf785ce86a4d4e0915aac051894e39293fd71c4372b6965bc1c233e5687902659ce169b385bf&scene=126&sessionid=1798810459",
+   "applyStart": "2026-12-30",
+   "applyEnd": "2027-02-16",
+   "applyEndAt": "2027-02-15T15:59:00.000Z",
+   "submitEnd": null,
+   "postedAt": "2027-01-02",
+   "prize": "¥202,700 · 1등 ¥50,000",
+   "place": "온라인",
+   "target": null,
+   "summary": "Create a 1 to 5 minute AI short film or comic drama showcasing Jiujiang Balihu culture and tourism.",
+   "sourceCategory": "Film, AI Drama",
+   "tags": [
+    "ai",
+    "video",
+    "dev"
+   ],
+   "format": "Hackathon",
+   "eligibility": "Open to individual creators, teams, university students, faculty, and studios.",
+   "platformNote": "중국 플랫폼",
+   "sources": [
+    {
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/jiujiang-balihu-ai-tourism-comic-drama-2027/"
+    },
+    {
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/lingjian-future-ai-app-contest-2027/"
+    }
+   ],
+   "ids": [
+    "aicontest:AIC-408",
+    "aicontest:AIC-394"
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "video",
+    "app"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "가입 확인 필요"
+   ],
+   "reasonText": "중국 플랫폼에서 열려요. 해외 번호로 가입되는지 먼저 확인하세요.",
+   "score": 5
   },
   {
    "id": "wevity:113165",
@@ -19975,6 +20203,49 @@
     "참가비 확인"
    ],
    "reasonText": "참가비가 있을 수 있어요.",
+   "score": 5
+  },
+  {
+   "id": "aicontest:AIC-410",
+   "source": "aicontest",
+   "title": "eMerge AI Hackathon 2027",
+   "host": "Miami AI Hub",
+   "url": "https://aicontest.info/contest/emerge-ai-hackathon-2027/",
+   "officialUrl": "https://luma.com/ema27hack",
+   "applyStart": "2027-02-27",
+   "applyEnd": "2027-02-28",
+   "applyEndAt": "2027-02-27T23:00:00.000Z",
+   "submitEnd": null,
+   "postedAt": "2027-01-02",
+   "prize": "$4,000 · 1등 $2,500",
+   "place": "오프라인 포함",
+   "target": "In-person in Miami only",
+   "summary": "One-day in-person AI hackathon in Miami focused on enterprise AI agents and tourism.",
+   "sourceCategory": "Agent, Coding",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "format": "Hackathon",
+   "eligibility": "Open globally to developers and builders, subject to approval and in-person attendance in Miami, USA.",
+   "platformNote": null,
+   "sources": [
+    {
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/emerge-ai-hackathon-2027/"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "app"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "대상 확인 필요",
+    "현장 참석"
+   ],
+   "reasonText": "자격 조건을 확인하세요(In-person in Miami only). 현장 참석이 필요해 보여요. 장소와 날짜를 확인하세요.",
    "score": 5
   },
   {
@@ -22001,6 +22272,49 @@
    "score": 7
   },
   {
+   "id": "aicontest:AIC-406",
+   "source": "aicontest",
+   "title": "International Embodied Intelligence Competition Simulation Track (IEIC 2027)",
+   "host": "Shanghai Artificial Intelligence Industry Association",
+   "url": "https://aicontest.info/contest/ieic-simulation-2027/",
+   "officialUrl": "https://ieic.gdps.org.cn/en",
+   "applyStart": "2027-02-22",
+   "applyEnd": "2027-03-21",
+   "applyEndAt": "2027-03-20T15:59:00.000Z",
+   "submitEnd": null,
+   "postedAt": "2027-01-02",
+   "prize": "Cash prizes (amounts TBA)",
+   "place": "온라인",
+   "target": null,
+   "summary": "Compete in embodied AI robot manipulation tasks across industrial and service simulation environments.",
+   "sourceCategory": "Robotics, Embodied AI",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "format": "Hackathon",
+   "eligibility": "Open globally to universities, research institutes, embodied AI companies, and open-source teams.",
+   "platformNote": "중국 플랫폼",
+   "sources": [
+    {
+     "source": "aicontest",
+     "url": "https://aicontest.info/contest/ieic-simulation-2027/"
+    }
+   ],
+   "firstSeen": "2027-01-02",
+   "scope": "global",
+   "kinds": [
+    "app",
+    "hardware"
+   ],
+   "grade": "확인 필요",
+   "reasonTags": [
+    "가입 확인 필요"
+   ],
+   "reasonText": "중국 플랫폼에서 열려요. 해외 번호로 가입되는지 먼저 확인하세요.",
+   "score": 5
+  },
+  {
    "id": "hack123:vibehack-27-2027",
    "source": "hack123",
    "title": "VibeHack ’27",
@@ -22575,7 +22889,7 @@
     }
    ],
    "eventStart": "2027-01-01",
-   "summary": "Presented by Paramam on Devpost, MACHINE AGE is a three-month global online AI building competition running from January 1 to March 31, 2027.",
+   "summary": "Presented by Paramam on Devpost, MACHINE AGE is a three-month global online AI building competition running from January 1 (12:00am EST) to March 31, 2027 (5:00pm EDT).",
    "ids": [
     "devpost:31134",
     "hack123:machine-age-global-ai-challenge-2027"
